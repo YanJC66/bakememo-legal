@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="applicable-device" content="pc,mobile">
+  <meta http-equiv="Cache-Control" content="no-transform">
+  <title>Escalador de recetas: por raciones o por peso total · BakeMemo</title>
+  <meta name="description" content="Escalador gratuito de recetas de repostería: introduce cada ingrediente en gramos y escala por raciones (de 12 galletas a 30) o a un peso total objetivo. Todos los ingredientes usan el mismo factor. Funciona en tu navegador.">
+  <meta name="apple-itunes-app" content="app-id=6792324050">
+  <link rel="canonical" href="https://bakememo.cn/es/recipe-scaler/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/recipe-scaler/">
+  <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/recipe-scaler/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/recipe-scaler/">
+  <link rel="alternate" hreflang="ja" href="https://bakememo.cn/ja/recipe-scaler/">
+  <link rel="alternate" hreflang="ko" href="https://bakememo.cn/ko/recipe-scaler/">
+  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/recipe-scaler/">
+  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/recipe-scaler/">
+  <script>
+    /* 记住手动选择的语言。 */
+    try { if (/[?&]lang=es\b/.test(location.search)) localStorage.setItem("bm-lang", "es"); } catch (e) {}
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Escalador de recetas de repostería">
+  <meta property="og:description" content="Introduce cada ingrediente en gramos y escala por raciones o a un peso total objetivo.">
+  <meta property="og:url" content="https://bakememo.cn/es/recipe-scaler/">
+  <meta property="og:image" content="https://bakememo.cn/assets/img/og-en.png">
+  <link rel="icon" href="/assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/support.css">
+  <style>
+    .calc { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin: 8px 0 18px; }
+    .calc-head, .calc-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 5.5em 2.2em; gap: 8px; align-items: center; }
+    .calc-head { font-size: 13px; color: var(--muted); font-weight: 650; padding: 0 2px 6px; }
+    .calc-row { padding: 6px 0; border-top: 1px dashed var(--line); }
+    .calc input { font: inherit; font-size: 16px; width: 100%; min-width: 0; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); }
+    .calc .f { display: block; min-width: 0; } .calc .f span { display: none; }
+    .calc output { font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); }
+    .calc .del { border: 0; background: none; color: var(--muted); font-size: 1.3rem; cursor: pointer; padding: 4px; }
+    .calc .add { margin: 10px 0 4px; border: 1px dashed var(--brand); background: var(--brand-wash); color: var(--brand-deep); border-radius: 10px; padding: 9px 14px; font: inherit; font-weight: 650; cursor: pointer; }
+    .calc-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 6px; }
+    .calc-opts label { font-size: 14px; color: var(--muted); font-weight: 650; display: grid; gap: 6px; align-content: end; }
+    .calc-sum { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 14px 0 0; }
+    .calc-sum div { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+    .calc-sum dt { font-size: 12.5px; color: var(--muted); }
+    .calc-sum dd { margin: 2px 0 0; font-family: var(--serif); font-size: 1.35rem; color: var(--ink); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    @media (max-width: 760px) { .calc-sum { grid-template-columns: 1fr 1fr; } .calc-sum div:first-child { grid-column: 1 / -1; } }
+    @media (max-width: 640px) {
+      .calc-head { display: none; }
+      .calc-row { grid-template-columns: 1fr 1fr 2.2em; grid-template-areas: "name name del" "used price pack" "cost cost cost"; grid-template-columns: 1fr 1fr 1fr; }
+      .calc-row .c-name { grid-column: 1 / 3; } .calc-row .del { grid-column: 3; justify-self: end; }
+      .calc .f span { display: block; font-size: 12.5px; color: var(--muted); margin: 0 0 3px 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .calc-row .c-used { grid-area: used; } .calc-row .c-price { grid-area: price; }
+      .calc-row .c-pack { grid-area: pack; } .calc-row .c-cost { grid-area: cost; text-align: left; }
+      .calc-row output::before { content: attr(data-l) " "; color: var(--muted); font-size: 13px; }
+      .calc-opts { grid-template-columns: 1fr; }
+    }
+    .calc-opts.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } .calc-opts label[hidden] { display: none; } .calc-opts select { font: inherit; font-size: 16px; width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); }
+    .calc-sum.auto { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); } .calc-sum.auto div:first-child { grid-column: auto; }
+    .calc.rows .calc-head, .calc.rows .calc-row { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) 6em 2.2em; grid-template-areas: none; }
+    .calc.rows .calc-row .c-name { grid-column: auto; } .calc.rows .calc-row .del { grid-column: auto; }
+    @media (max-width: 640px) { .calc-opts.three { grid-template-columns: 1fr; } .calc.rows .calc-row { grid-template-columns: 1fr 1fr 2.2em; grid-template-areas: "name name del" "g sc sc"; } .calc.rows .calc-row .c-name { grid-area: name; } .calc.rows .calc-row .c-g { grid-area: g; } .calc.rows .calc-row .c-sc { grid-area: sc; text-align: left; align-self: end; padding-bottom: 10px; } .calc.rows .calc-row .del { grid-area: del; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"es","url":"https://bakememo.cn/es/recipe-scaler/","name":"Escalador de recetas de repostería","description":"Escalador gratuito de recetas de repostería: introduce cada ingrediente en gramos y escala por raciones (de 12 galletas a 30) o a un peso total objetivo. Todos los ingredientes usan el mismo factor. Funciona en tu navegador.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://bakememo.cn/es/"},{"@type":"ListItem","position":2,"name":"Escalador de recetas","item":"https://bakememo.cn/es/recipe-scaler/"}]}]}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="/es/" aria-label="BakeMemo"><img src="/assets/img/icon.webp" alt="" width="34" height="34">BakeMemo</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/es/">Inicio</a>
+        <a href="/bakememo/support/#en">Ayuda</a>
+        <a class="lang hide-s" href="/en/recipe-scaler/?lang=en" lang="en" hreflang="en">EN</a>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-scale-es-nav&amp;mt=8">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap help guide">
+    <article>
+      <section class="help-hero">
+        <p class="eyebrow">Herramienta de panadería</p>
+        <h1>Escalador de recetas de repostería</h1>
+        <p class="lede">La receta da 12 y necesitas 30, o quieres que la tanda llegue a un peso total redondo. Introduce cada ingrediente en gramos y escala por raciones o por peso objetivo.</p>
+      </section>
+
+      <section class="calc rows" id="calc" hidden aria-label="Escalador de recetas de repostería">
+        <div class="calc-head"><span>Ingrediente</span><span>Gramos</span><span style="text-align:right">Escalado</span><span></span></div>
+        <div class="calc-rows"></div>
+        <button type="button" class="add">+ Añadir ingrediente</button>
+        <div class="calc-opts three">
+          <label>La receta da (piezas / raciones)<input id="f-from" type="number" inputmode="decimal" step="any" value="12"></label>
+          <label>Quieres (piezas / raciones)<input id="f-to" type="number" inputmode="decimal" step="any" value="30"></label>
+          <label>O: peso total objetivo (g; se usa si lo rellenas)<input id="f-target" type="number" inputmode="decimal" step="any" value=""></label>
+        </div>
+        <dl class="calc-sum auto">
+          <div><dt>Factor</dt><dd id="o-f">–</dd></div>
+          <div><dt>Total original</dt><dd id="o-t0">–</dd></div>
+          <div><dt>Total escalado</dt><dd id="o-t1">–</dd></div>
+        </dl>
+      </section>
+      <noscript><p class="note">La calculadora necesita JavaScript. Las fórmulas de abajo también sirven a mano.</p></noscript>
+      <p class="note">Todo se calcula en tu navegador; no se sube ni se guarda nada. Ejemplo por defecto: una tanda de 12 galletas de mantequilla escalada a 30, factor 2,5.</p>
+
+      <h2>Cómo funciona</h2>
+      <p class="formula">Factor = raciones que quieres ÷ raciones de la receta　o　peso objetivo ÷ peso original</p><p>Todos los ingredientes se multiplican por el mismo factor, así que las proporciones no cambian. Si rellenas un peso objetivo, se usa ese y se ignoran las raciones.</p>
+
+      <h2>Qué vigilar después de escalar</h2>
+      <ul><li><b>Huevos</b>: si no sale un número entero de huevos, bátelos y pesa los gramos.</li><li><b>Moldes y bandejas</b>: con otra cantidad suele hacer falta otro molde; mira la <a href="/es/pan-calculator/">calculadora de conversión de moldes</a>.</li><li><b>Tiempos</b>: esta herramienta solo escala cantidades. Los tiempos de amasado, fermentación y horneado pueden cambiar con el tamaño de la tanda; guíate por las comprobaciones de tu receta.</li></ul>
+
+      <h2>Para pan</h2>
+      <p>Las fórmulas de pan son más fáciles en porcentaje panadero: la <a href="/es/calculator/">calculadora de porcentaje panadero</a> escala y además muestra la hidratación y la hidratación total con masa madre.</p>
+
+      <section class="inline-cta">
+        <h3>Escala y hornea directamente</h3>
+        <p>La ficha de receta de BakeMemo recalcula todos los ingredientes a un peso total objetivo en un paso, y se puede deshacer; la lista de compra calcula qué comprar según las tandas que planeas. Gratis para empezar: 62 recetas y tus 3 primeros horneados, sin cuenta.</p>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-scale-es-inline&amp;mt=8"><span class="two"><small>Descárgalo en el</small>App Store</span></a>
+      </section>
+      <nav class="related tools" aria-label="Más herramientas"><h2>Más herramientas</h2><ul><li><a href="/es/calculator/">Calculadora de porcentaje panadero</a></li><li><a href="/es/dough-temperature-calculator/">Temperatura de la masa</a></li><li><a href="/es/starter-calculator/">Alimentación de masa madre</a></li><li><a href="/es/pan-calculator/">Conversión de moldes</a></li><li><a href="/es/tools/">Todas las calculadoras</a></li></ul></nav>
+    </article>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 Jiahui Xu · BakeMemo</span>
+      <a href="/es/">Inicio</a>
+      <a href="/en/guide/">Guías de panadería (en inglés)</a>
+      <a href="/bakememo/support/#en">Ayuda</a>
+      <a href="/bakememo/privacy/#en">Política de privacidad</a>
+      <a class="sp" href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2026075524号</a>
+      <nav class="langs" aria-label="Language"><a href="/recipe-scaler/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/recipe-scaler/?lang=en" lang="en" hreflang="en">English</a><a href="/zh-hant/recipe-scaler/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/ja/recipe-scaler/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/recipe-scaler/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/es/recipe-scaler/?lang=es" lang="es" hreflang="es" aria-current="page">Español</a></nav>
+    </div>
+  </footer>
+
+  <div class="dock" role="complementary" aria-label="App Store">
+    <img src="/assets/img/icon.webp" alt="" width="40" height="40">
+    <div class="t"><b>BakeMemo</b><span>Gratis · escala por peso total</span></div>
+    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-scale-es-dock&amp;mt=8">App Store</a>
+  </div>
+  <script>
+    /* 只在本页计算，不发送、不保存任何数据。 */
+    (function () {
+      var root = document.getElementById("calc"); if (!root) return;
+      var T = {"name": "Ingrediente", "g": "Gramos", "sc": "Escalado", "dele": "Eliminar fila", "rows": [["Harina floja", 250], ["Mantequilla", 200], ["Azúcar", 100], ["Huevo", 50]]}, ALLOW0 = false;
+      function num(x) { var n = parseFloat(String(x).replace(",", ".")); return isFinite(n) && (ALLOW0 || n > 0) ? n : 0; }
+      function trim(s) { return s.indexOf(".") >= 0 ? s.replace(/\.?0+$/, "") : s; }
+      function g(n) { return trim(n.toFixed(n >= 100 ? 0 : 1)) + " g"; }
+      function n1(n) { return trim(n.toFixed(1)); }
+      function pct(n) { return trim(n.toFixed(1)) + "%"; }
+      function out(id, s) { document.getElementById("o-" + id).textContent = s; }
+      function show(id, on) { document.getElementById("f-" + id).parentNode.hidden = !on; }
+      var list = root.querySelector(".calc-rows");
+      function rows() { return list ? [].slice.call(list.querySelectorAll(".calc-row")) : []; }
+      function addRow(x) {
+        var r = document.createElement("div"); r.className = "calc-row";
+        r.innerHTML = '<input class="c-name" aria-label="' + T.name + '" placeholder="' + T.name + '"><label class="f c-g"><span>' + T.g + '</span><input type="number" inputmode="decimal" min="0" step="any" aria-label="' + T.g + '"></label>' +
+          '<output class="c-sc" data-l="' + T.sc + '"></output><button type="button" class="del" aria-label="' + T.dele + '">×</button>';
+        if (x) { r.querySelector(".c-name").value = x[0]; r.querySelector(".c-g input").value = x[1]; }
+        r.querySelector(".del").addEventListener("click", function () { r.remove(); calc(); });
+        list.appendChild(r);
+      }
+      function calc() {
+        var v = {}, raw = {}, S = {};
+        [].forEach.call(root.querySelectorAll("[id^=f-]"), function (e) { var k = e.id.slice(2); if (e.tagName === "SELECT") S[k] = e.value; else { raw[k] = e.value.trim(); v[k] = num(e.value); } });
+        var total = 0; rows().forEach(function (r) { total += num(r.querySelector(".c-g input").value); });
+      var f = v.target > 0 && total > 0 ? v.target / total : (v.from > 0 && v.to > 0 ? v.to / v.from : 0);
+      rows().forEach(function (r) { var w = num(r.querySelector(".c-g input").value); r.querySelector(".c-sc").value = f > 0 && w > 0 ? g(w * f) : "–"; });
+      out("f", f > 0 ? "× " + f.toFixed(2) : "–"); out("t0", total > 0 ? g(total) : "–"); out("t1", f > 0 && total > 0 ? g(total * f) : "–");
+      }
+      if (list) { T.rows.forEach(addRow); root.querySelector(".add").addEventListener("click", function () { addRow(null); calc(); list.lastChild.querySelector(".c-name").focus(); }); }
+      root.addEventListener("input", calc); root.addEventListener("change", calc);
+      root.hidden = false; calc();
+    })();
+  </script>
+</body>
+</html>
