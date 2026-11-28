@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="applicable-device" content="pc,mobile">
+  <meta http-equiv="Cache-Control" content="no-transform">
+  <title>焙可记 Mac 版：在电脑上整理配方和炉记 · 焙可记 BakeMemo</title>
+  <meta name="description" content="焙可记有原生 Mac 版（macOS 15 或更新）：大窗口里整理配方、复盘炉记，拖入照片导入配方，计时显示在菜单栏。App Store 免费下载，Pro 购买在 iPhone、iPad 和 Mac 之间通用。">
+  <meta name="apple-itunes-app" content="app-id=6792324050">
+  <link rel="canonical" href="https://bakememo.cn/mac/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/mac/">
+  <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/mac/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/mac/">
+  <link rel="alternate" hreflang="ja" href="https://bakememo.cn/ja/mac/">
+  <link rel="alternate" hreflang="ko" href="https://bakememo.cn/ko/mac/">
+  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/mac/">
+  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/mac/">
+  <script>
+    /* 按系统语言选页，规则与主页相同。 */
+    (function () {
+      /* 搜索引擎爬虫不跳转，各语言页面都能被收录（页面已用 hreflang 互相标注）。 */
+      if (/bot|crawl|spider|slurp|mediapartners|google|baidu|bing|yandex|sogou|360spider|bytespider|petalbot/i.test(navigator.userAgent || "")) return;
+      var pref = null, q = location.search;
+      try {
+        if (/[?&]lang=zh\b/.test(q)) localStorage.setItem("bm-lang", "zh");
+        pref = localStorage.getItem("bm-lang");
+      } catch (e) {}
+      if (/[?&]lang=zh\b/.test(q) || pref === "zh") return;
+      var first = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+      if (pref === "en" || !/^zh\b/i.test(first)) location.replace("/en/tools/" + location.hash);
+    })();
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="焙可记 Mac 版">
+  <meta property="og:description" content="焙可记有原生 Mac 版（macOS 15 或更新）：大窗口里整理配方、复盘炉记，拖入照片导入配方，计时显示在菜单栏。App Store 免费下载，Pro 购买在 iPhone、iPad 和 Mac 之间通用。">
+  <meta property="og:url" content="https://bakememo.cn/mac/">
+  <meta property="og:image" content="https://bakememo.cn/assets/img/og-zh.png">
+  <link rel="icon" href="/assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/support.css">
+  <style>
+    .mac-shot { margin: 8px 0 28px; } .mac-shot img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; background: var(--paper); }
+    .mac-shot figcaption { color: var(--ink-2); font-size: .92rem; margin-top: 8px; }
+    .guide kbd { font: inherit; font-size: .9em; padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); white-space: nowrap; }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","inLanguage":"zh-Hans","url":"https://bakememo.cn/mac/","name":"焙可记 Mac 版","description":"焙可记有原生 Mac 版（macOS 15 或更新）：大窗口里整理配方、复盘炉记，拖入照片导入配方，计时显示在菜单栏。App Store 免费下载，Pro 购买在 iPhone、iPad 和 Mac 之间通用。","primaryImageOfPage":"https://bakememo.cn/assets/img/mac-home-zh.webp"},{"@type":"SoftwareApplication","name":"BakeMemo","alternateName":"焙可记","operatingSystem":"macOS 15.0+","applicationCategory":"LifestyleApplication","url":"https://apps.apple.com/app/id6792324050","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"screenshot":["https://bakememo.cn/assets/img/mac-home-zh.webp","https://bakememo.cn/assets/img/mac-lineage-zh.webp","https://bakememo.cn/assets/img/mac-import-zh.webp"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mac 版要另外付费吗？","acceptedAnswer":{"@type":"Answer","text":"下载免费。焙可记在 App Store 上是同一个条目，Pro 一次购买在 iPhone、iPad 和 Mac 之间通用。"}},{"@type":"Question","name":"需要什么系统？","acceptedAnswer":{"@type":"Answer","text":"macOS 15 或更新。"}}]}]}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="焙可记 首页"><img src="/assets/img/icon.webp" alt="" width="34" height="34">焙可记 <small>BakeMemo</small></a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="/">主页</a>
+        <a class="hide-s" href="/guide/">烘焙指南</a>
+        <a href="/bakememo/support/">帮助</a>
+        <a class="lang" href="/en/mac/?lang=en" lang="en" hreflang="en">EN</a>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/cn/app/id6792324050?pt=129189349&amp;ct=web-mac-zh-nav&amp;mt=8">免费下载</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap help guide">
+    <section class="help-hero">
+      <p class="eyebrow">Mac 版</p>
+      <h1>焙可记 Mac 版</h1>
+      <p class="lede">同一本烘焙手记，做成了原生 Mac App。在大窗口里整理配方、看炉记的血脉链，把纸质配方从照片里导进来；在厨房里，也可以把笔记本当成步骤屏，计时显示在菜单栏。</p>
+    </section>
+    <figure class="mac-shot"><img src="/assets/img/mac-home-zh.webp" width="1440" height="900" fetchpriority="high" decoding="async" alt="焙可记 Mac 版首页：开始一炉、最近的炉记和食材"><figcaption>Mac 版首页。侧栏四栏：首页、食谱、食材、炉记。</figcaption></figure>
+    <article>
+      <h2>大窗口：列表和详情并排</h2>
+      <p>食谱和炉记在左边列表、右边详情。翻看同一条血脉链上的几炉，不用来回点进点出。</p>
+      <figure class="mac-shot"><img src="/assets/img/mac-lineage-zh.webp" width="1440" height="900" loading="lazy" decoding="async" alt="炉记页：左边是同一条血脉链的三炉，右边是这一炉的评分、备注和血脉链"><figcaption>炉记页：左边是同一条血脉链的三炉，右边是这一炉的结果和血脉链。</figcaption></figure>
+      <h2>把纸质配方收进来</h2>
+      <p>把配方照片拖进窗口，或者在「文件」菜单里用 iPhone 拍下纸质配方（连续互通相机）。读出来的名称、原料和克数先给你核对，确认后才存进「我的食谱」。</p>
+      <figure class="mac-shot"><img src="/assets/img/mac-import-zh.webp" width="1440" height="900" loading="lazy" decoding="async" alt="核对导入内容：配方名称、分类、每样原料和克数"><figcaption>导入后先核对：名称、分类、每样原料和克数。</figcaption></figure>
+      <h2>键盘快捷键</h2>
+      <ul><li><kbd>⌘N</kbd> 开始一炉</li><li><kbd>⌘⇧I</kbd> 导入食谱</li><li><kbd>⌘1</kbd>–<kbd>⌘4</kbd> 切换首页、食谱、食材、炉记</li><li><kbd>⌘,</kbd> 设置</li></ul>
+      <h2>计时在菜单栏</h2>
+      <p>记一炉时开的计时会出现在菜单栏，显示最早到点那一个还剩多久。点开能看到全部计时，点其中一条就回到那一炉的那一步。有计时在跑时，屏幕不会熄灭。</p>
+
+      <h2>常见问题</h2>
+      <h3>Mac 版要另外付费吗？</h3>
+      <p>下载免费。焙可记在 App Store 上是同一个条目，Pro 一次购买在 iPhone、iPad 和 Mac 之间通用。</p>
+      <h3>需要什么系统？</h3>
+      <p>macOS 15 或更新。</p>
+    </article>
+    <section class="inline-cta">
+      <h3>在 Mac 上安装焙可记</h3>
+      <p>免费下载。已经买过 Pro 的话，在 Mac 上同样可用。</p>
+      <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-mac-zh-inline&amp;mt=8"><span class="two"><small>前往</small>App Store</span></a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 Jiahui Xu · 焙可记 BakeMemo</span>
+      <a href="/">主页</a>
+      <a href="/guide/">烘焙指南</a>
+      <a href="/cost-calculator/">烘焙成本计算器</a>
+      <a href="/tools/">烘焙计算器</a>
+      <a href="/calculator/">烘焙百分比计算器</a>
+      <a href="/mac/">Mac 版</a>
+      <a href="/bakememo/support/">帮助</a>
+      <a href="/bakememo/privacy/">隐私政策</a>
+      <a class="sp" href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2026075524号</a>
+      <nav class="langs" aria-label="Language"><a href="/mac/?lang=zh" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="/en/mac/?lang=en" lang="en" hreflang="en">English</a><a href="/zh-hant/mac/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/ja/mac/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/mac/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/es/mac/?lang=es" lang="es" hreflang="es">Español</a></nav>
+    </div>
+  </footer>
+
+  <div class="dock" role="complementary" aria-label="下载">
+    <img src="/assets/img/icon.webp" alt="" width="40" height="40">
+    <div class="t"><b>焙可记</b><span>免费 · 原生 Mac 版</span></div>
+    <a class="btn btn-primary" href="https://apps.apple.com/cn/app/id6792324050?pt=129189349&amp;ct=web-mac-zh-dock&amp;mt=8">获取</a>
+  </div>
+</body>
+</html>

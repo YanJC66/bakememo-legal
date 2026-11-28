@@ -137,7 +137,7 @@
 
   <div class="dock" role="complementary" aria-label="App Store">
     <img src="/assets/img/icon.webp" alt="" width="40" height="40">
-    <div class="t"><b>BakeMemo</b><span>Gratis · escala por peso total</span></div>
+    <div class="t"><b>BakeMemo</b><span>Gratis · por peso</span></div>
     <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-scale-es-dock&amp;mt=8">App Store</a>
   </div>
   <script>
@@ -150,7 +150,8 @@
       function g(n) { return trim(n.toFixed(n >= 100 ? 0 : 1)) + " g"; }
       function n1(n) { return trim(n.toFixed(1)); }
       function pct(n) { return trim(n.toFixed(1)) + "%"; }
-      function out(id, s) { document.getElementById("o-" + id).textContent = s; }
+      function dc(s) { return String(s).replace(/(\d)\.(\d)/g, "$1,$2"); }
+      function out(id, s) { document.getElementById("o-" + id).textContent = dc(s); }
       function show(id, on) { document.getElementById("f-" + id).parentNode.hidden = !on; }
       var list = root.querySelector(".calc-rows");
       function rows() { return list ? [].slice.call(list.querySelectorAll(".calc-row")) : []; }
@@ -167,7 +168,7 @@
         [].forEach.call(root.querySelectorAll("[id^=f-]"), function (e) { var k = e.id.slice(2); if (e.tagName === "SELECT") S[k] = e.value; else { raw[k] = e.value.trim(); v[k] = num(e.value); } });
         var total = 0; rows().forEach(function (r) { total += num(r.querySelector(".c-g input").value); });
       var f = v.target > 0 && total > 0 ? v.target / total : (v.from > 0 && v.to > 0 ? v.to / v.from : 0);
-      rows().forEach(function (r) { var w = num(r.querySelector(".c-g input").value); r.querySelector(".c-sc").value = f > 0 && w > 0 ? g(w * f) : "–"; });
+      rows().forEach(function (r) { var w = num(r.querySelector(".c-g input").value); r.querySelector(".c-sc").value = f > 0 && w > 0 ? dc(g(w * f)) : "–"; });
       out("f", f > 0 ? "× " + f.toFixed(2) : "–"); out("t0", total > 0 ? g(total) : "–"); out("t1", f > 0 && total > 0 ? g(total * f) : "–");
       }
       if (list) { T.rows.forEach(addRow); root.querySelector(".add").addEventListener("click", function () { addRow(null); calc(); list.lastChild.querySelector(".c-name").focus(); }); }

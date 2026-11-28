@@ -139,7 +139,7 @@
 
   <div class="dock" role="complementary" aria-label="App Store">
     <img src="/assets/img/icon.webp" alt="" width="40" height="40">
-    <div class="t"><b>BakeMemo</b><span>Gratis · escala por peso total</span></div>
+    <div class="t"><b>BakeMemo</b><span>Gratis · por peso</span></div>
     <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-pan-es-dock&amp;mt=8">App Store</a>
   </div>
   <script>
@@ -152,7 +152,8 @@
       function g(n) { return trim(n.toFixed(n >= 100 ? 0 : 1)) + " g"; }
       function n1(n) { return trim(n.toFixed(1)); }
       function pct(n) { return trim(n.toFixed(1)) + "%"; }
-      function out(id, s) { document.getElementById("o-" + id).textContent = s; }
+      function dc(s) { return String(s).replace(/(\d)\.(\d)/g, "$1,$2"); }
+      function out(id, s) { document.getElementById("o-" + id).textContent = dc(s); }
       function show(id, on) { document.getElementById("f-" + id).parentNode.hidden = !on; }
       var list = root.querySelector(".calc-rows");
       function rows() { return list ? [].slice.call(list.querySelectorAll(".calc-row")) : []; }
