@@ -13,21 +13,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/guide/starter-feeding/">
   <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/guide/starter-feeding/">
   <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/guide/starter-feeding/">
-  <script>
-    /* 按系统语言选页，规则与主页相同。 */
-    (function () {
-      /* 搜索引擎爬虫不跳转，各语言页面都能被收录（页面已用 hreflang 互相标注）。 */
-      if (/bot|crawl|spider|slurp|mediapartners|google|baidu|bing|yandex|sogou|360spider|bytespider|petalbot/i.test(navigator.userAgent || "")) return;
-      var pref = null, q = location.search;
-      try {
-        if (/[?&]lang=zh\b/.test(q)) localStorage.setItem("bm-lang", "zh");
-        pref = localStorage.getItem("bm-lang");
-      } catch (e) {}
-      if (/[?&]lang=zh\b/.test(q) || pref === "zh") return;
-      var first = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-      if (pref === "en" || !/^zh\b/i.test(first)) location.replace("/en/guide/starter-feeding/" + location.hash);
-    })();
-  </script>
+  <script src="/assets/lang.js"></script>
   <meta property="og:type" content="article">
   <meta property="og:title" content="天然酵种怎么喂养？">
   <meta property="og:description" content="喂养比例按重量写成「旧酵种 : 面粉 : 水」。1:1:1 到峰最快（当天用、室温低），1:2:2 适合日常，1:5:5 或更高到峰慢、酸味轻（天热、隔夜用）。粉水相等就是 100% 水合酵种。">
@@ -54,7 +40,6 @@
       <nav class="nav-links" aria-label="主导航">
         <a href="/">主页</a>
         <a href="/bakememo/support/">帮助</a>
-        <a class="lang" href="/en/guide/starter-feeding/?lang=en" lang="en" hreflang="en">EN</a>
         <a class="btn btn-primary btn-sm" href="https://apps.apple.com/cn/app/id6792324050?pt=129189349&amp;ct=web-guide-starter-zh-nav&amp;mt=8">免费下载</a>
       </nav>
     </div>
@@ -119,6 +104,7 @@
       <a href="/bakememo/support/">帮助</a>
       <a href="/bakememo/privacy/">隐私政策</a>
       <a class="sp" href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2026075524号</a>
+      <nav class="langs" aria-label="Language"><a href="/guide/starter-feeding/?lang=zh" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="/en/guide/starter-feeding/?lang=en" lang="en" hreflang="en">English</a></nav>
     </div>
   </footer>
 

@@ -20,21 +20,7 @@
   <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/guide/bakers-percentage/">
   <link rel="alternate" hreflang="ru" href="https://bakememo.cn/ru/guide/bakers-percentage/">
   <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/guide/bakers-percentage/">
-  <script>
-    /* 按系统语言选页，规则与主页相同。 */
-    (function () {
-      /* 搜索引擎爬虫不跳转，各语言页面都能被收录（页面已用 hreflang 互相标注）。 */
-      if (/bot|crawl|spider|slurp|mediapartners|google|baidu|bing|yandex|sogou|360spider|bytespider|petalbot/i.test(navigator.userAgent || "")) return;
-      var pref = null, q = location.search;
-      try {
-        if (/[?&]lang=zh\b/.test(q)) localStorage.setItem("bm-lang", "zh");
-        pref = localStorage.getItem("bm-lang");
-      } catch (e) {}
-      if (/[?&]lang=zh\b/.test(q) || pref === "zh") return;
-      var first = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-      if (pref === "en" || !/^zh\b/i.test(first)) location.replace("/en/guide/bakers-percentage/" + location.hash);
-    })();
-  </script>
+  <script src="/assets/lang.js"></script>
   <meta property="og:type" content="article">
   <meta property="og:title" content="烘焙百分比怎么算？">
   <meta property="og:description" content="烘焙百分比把面粉重量定为 100%，其他原料都写成占面粉的百分之几：原料重量 ÷ 面粉总重 × 100%。500 g 面粉配 350 g 水，水就是 70%，配方可以任意放大缩小。">
@@ -61,7 +47,6 @@
       <nav class="nav-links" aria-label="主导航">
         <a href="/">主页</a>
         <a href="/bakememo/support/">帮助</a>
-        <a class="lang" href="/en/guide/bakers-percentage/?lang=en" lang="en" hreflang="en">EN</a>
         <a class="btn btn-primary btn-sm" href="https://apps.apple.com/cn/app/id6792324050?pt=129189349&amp;ct=web-guide-bp-zh-nav&amp;mt=8">免费下载</a>
       </nav>
     </div>

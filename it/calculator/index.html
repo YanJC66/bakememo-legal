@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="applicable-device" content="pc,mobile">
+  <meta http-equiv="Cache-Control" content="no-transform">
+  <title>Calcolatore di percentuali del panettiere e idratazione · BakeMemo</title>
+  <meta name="description" content="Calcolatore gratuito: inserisci i grammi e ottieni percentuali del panettiere, idratazione e idratazione totale con il lievito madre, e riscala su qualsiasi peso d’impasto.">
+  <meta name="apple-itunes-app" content="app-id=6792324050">
+  <link rel="canonical" href="https://bakememo.cn/it/calculator/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/calculator/">
+  <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/calculator/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/calculator/">
+  <link rel="alternate" hreflang="ja" href="https://bakememo.cn/ja/calculator/">
+  <link rel="alternate" hreflang="ko" href="https://bakememo.cn/ko/calculator/">
+  <link rel="alternate" hreflang="de" href="https://bakememo.cn/de/calculator/">
+  <link rel="alternate" hreflang="fr" href="https://bakememo.cn/fr/calculator/">
+  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/calculator/">
+  <link rel="alternate" hreflang="ru" href="https://bakememo.cn/ru/calculator/">
+  <link rel="alternate" hreflang="it" href="https://bakememo.cn/it/calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://bakememo.cn/pt-br/calculator/">
+  <link rel="alternate" hreflang="nl" href="https://bakememo.cn/nl/calculator/">
+  <link rel="alternate" hreflang="pl" href="https://bakememo.cn/pl/calculator/">
+  <link rel="alternate" hreflang="tr" href="https://bakememo.cn/tr/calculator/">
+  <link rel="alternate" hreflang="ar" href="https://bakememo.cn/ar/calculator/">
+  <link rel="alternate" hreflang="vi" href="https://bakememo.cn/vi/calculator/">
+  <link rel="alternate" hreflang="th" href="https://bakememo.cn/th/calculator/">
+  <link rel="alternate" hreflang="id" href="https://bakememo.cn/id/calculator/">
+  <link rel="alternate" hreflang="sv" href="https://bakememo.cn/sv/calculator/">
+  <link rel="alternate" hreflang="da" href="https://bakememo.cn/da/calculator/">
+  <link rel="alternate" hreflang="nb" href="https://bakememo.cn/nb/calculator/">
+  <link rel="alternate" hreflang="uk" href="https://bakememo.cn/uk/calculator/">
+  <link rel="alternate" hreflang="cs" href="https://bakememo.cn/cs/calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/en/calculator/">
+  <script src="/assets/lang.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Calcolatore di percentuali del panettiere">
+  <meta property="og:description" content="Calcolatore gratuito: inserisci i grammi e ottieni percentuali del panettiere, idratazione e idratazione totale con il lievito madre, e riscala su qualsiasi peso d’impasto.">
+  <meta property="og:url" content="https://bakememo.cn/it/calculator/">
+  <meta property="og:image" content="https://bakememo.cn/assets/img/og-en.png">
+  <link rel="icon" href="/assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/support.css">
+  <style>
+    .calc { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin: 8px 0 18px; }
+    .calc-head, .calc-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr) 5em 5.5em 2.2em; gap: 8px; align-items: center; }
+    .calc-head { font-size: 13px; color: var(--muted); font-weight: 650; padding: 0 2px 6px; }
+    .calc-row { padding: 6px 0; border-top: 1px dashed var(--line); }
+    .calc input, .calc select { font: inherit; font-size: 16px; width: 100%; min-width: 0; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); }
+    .calc output { font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); }
+    .calc .del { border: 0; background: none; color: var(--muted); font-size: 1.3rem; cursor: pointer; padding: 4px; }
+    .calc .add { margin: 10px 0 4px; border: 1px dashed var(--brand); background: var(--brand-wash); color: var(--brand-deep); border-radius: 10px; padding: 9px 14px; font: inherit; font-weight: 650; cursor: pointer; }
+    .calc-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 6px; }
+    .calc-opts label { font-size: 14px; color: var(--muted); font-weight: 650; display: grid; gap: 6px; }
+    .calc-sum { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 14px 0 0; }
+    .calc-sum div { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+    .calc-sum dt { font-size: 12.5px; color: var(--muted); }
+    .calc-sum dd { margin: 2px 0 0; font-family: var(--serif); font-size: 1.35rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+    @media (max-width: 640px) {
+      .calc-head { display: none; }
+      .calc-row { grid-template-columns: 1fr 1fr 2.2em; grid-template-areas: "name name del" "g kind kind" "pct sc sc"; }
+      .calc-row .c-name { grid-area: name; } .calc-row .c-g { grid-area: g; } .calc-row .c-kind { grid-area: kind; }
+      .calc-row .c-pct { grid-area: pct; text-align: left; } .calc-row .c-sc { grid-area: sc; text-align: left; } .calc-row .del { grid-area: del; }
+      .calc-row output::before { content: attr(data-l) " "; color: var(--muted); font-size: 13px; }
+      .calc-opts, .calc-sum { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"it","url":"https://bakememo.cn/it/calculator/","name":"Calcolatore di percentuali del panettiere","description":"Calcolatore gratuito: inserisci i grammi e ottieni percentuali del panettiere, idratazione e idratazione totale con il lievito madre, e riscala su qualsiasi peso d’impasto.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bakememo.cn/it/"},{"@type":"ListItem","position":2,"name":"Calcolatore di percentuali del panettiere","item":"https://bakememo.cn/it/calculator/"}]}]}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="/it/" aria-label="BakeMemo"><img src="/assets/img/icon.webp" alt="" width="34" height="34">BakeMemo</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/it/">Home</a>
+        <a href="/bakememo/support/#en">Aiuto</a>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-calc-it-nav&amp;mt=8">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap help guide">
+    <article>
+      <section class="help-hero">
+        <p class="eyebrow">Strumento</p>
+        <h1>Calcolatore di percentuali del panettiere</h1>
+        <p class="lede">Inserisci ogni ingrediente in grammi: ottieni percentuali del panettiere, idratazione e idratazione totale con il lievito madre. Indica un peso d’impasto e ogni ingrediente viene riscalato.</p>
+      </section>
+
+      <section class="calc" id="calc" hidden aria-label="Calcolatore di percentuali del panettiere">
+        <div class="calc-head"><span>Ingrediente</span><span>Grammi</span><span>Tipo</span><span style="text-align:right">% panettiere</span><span style="text-align:right">Riscalato</span><span></span></div>
+        <div class="calc-rows"></div>
+        <button type="button" class="add">+ Aggiungi ingrediente</button>
+        <div class="calc-opts">
+          <label>Idratazione del lievito madre (%)<input id="sh" type="number" inputmode="decimal" min="0" step="any" value="100"></label>
+          <label>Peso d’impasto desiderato (g, facoltativo)<input id="target" type="number" inputmode="decimal" min="0" step="any" placeholder="es. 1600"></label>
+        </div>
+        <dl class="calc-sum">
+          <div><dt>Farina totale (100%)</dt><dd id="o-flour">–</dd></div>
+          <div><dt>Peso dell’impasto</dt><dd id="o-total">–</dd></div>
+          <div><dt>Idratazione (acqua aggiunta)</dt><dd id="o-hyd">–</dd></div>
+          <div><dt>Idratazione totale (con lievito madre)</dt><dd id="o-thyd">–</dd></div>
+        </dl>
+      </section>
+      <noscript><p class="note">Il calcolatore richiede JavaScript. Le formule qui sotto funzionano anche a mano.</p></noscript>
+      <p class="note">Tutto viene calcolato nel tuo browser; nulla viene caricato o salvato. Esempio: 500 g di farina + 350 g d’acqua + 100 g di lievito madre (dalle basi di BakeMemo) più 10 g di sale.</p>
+
+      <h2>Come si calcola</h2>
+      <p class="formula">% panettiere = peso dell’ingrediente ÷ farina totale × 100%</p>
+      <ul>
+        <li><b>Farina totale</b> somma solo le righe «Farina»; più farine insieme fanno 100%. La farina del lievito madre qui non conta, come nella maggior parte delle ricette.</li>
+        <li><b>Idratazione</b> = tutta l’«Acqua» ÷ farina totale.</li>
+        <li><b>Idratazione totale</b> divide prima il lievito madre in farina e acqua secondo la sua idratazione (farina nel lievito = lievito ÷ (1 + idratazione)), poi calcola (acqua + acqua del lievito) ÷ (farina + farina del lievito).</li>
+        <li><b>Riscalare</b>: fattore = peso desiderato ÷ peso attuale, applicato a ogni ingrediente così le proporzioni restano uguali. Prevedi il 2–3% in più per le perdite.</li>
+      </ul>
+      <p>Latte, uova e burro contengono acqua: qui contano come «Altro» e non entrano nell’idratazione; se serve, calcola tu la loro parte d’acqua.</p>
+
+      <h2>Per approfondire</h2>
+      <p><a href="/en/guide/bakers-percentage/" hreflang="en">Percentuali del panettiere</a> e <a href="/en/guide/hydration/" hreflang="en">idratazione dell’impasto</a> spiegano formule ed esempi (in inglese).</p>
+
+      <section class="inline-cta">
+        <h3>Ogni ricetta su iPhone, iPad e Mac</h3>
+        <p>Nuovo diario di forno: fotografa ogni infornata, scegli un tono pellicola, aggiungi sticker e timbro dati. La modalità laboratorio unisce costi, piano e scorte.</p>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-calc-it-inline&amp;mt=8"><span class="two"><small>Scarica su</small>App Store</span></a>
+      </section>
+    </article>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 Jiahui Xu · BakeMemo</span>
+      <a href="/it/">Home</a>
+      <a href="/en/guide/">Guide di panificazione (in inglese)</a>
+      <a href="/bakememo/support/#en">Aiuto</a>
+      <a href="/bakememo/privacy/#en">Informativa sulla privacy</a>
+      <a class="sp" href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2026075524号</a>
+      <nav class="langs" aria-label="Language"><a href="/calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/zh-hant/calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/ja/calculator/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/calculator/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/de/calculator/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/fr/calculator/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/es/calculator/?lang=es" lang="es" hreflang="es">Español</a><a href="/ru/calculator/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/it/calculator/?lang=it" lang="it" hreflang="it" aria-current="page">Italiano</a><a href="/pt-br/calculator/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/nl/calculator/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pl/calculator/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/tr/calculator/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/calculator/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/vi/calculator/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/th/calculator/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/id/calculator/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/sv/calculator/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/da/calculator/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/nb/calculator/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/uk/calculator/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/cs/calculator/?lang=cs" lang="cs" hreflang="cs">Čeština</a></nav>
+    </div>
+  </footer>
+
+  <div class="dock" role="complementary" aria-label="App Store">
+    <img src="/assets/img/icon.webp" alt="" width="40" height="40">
+    <div class="t"><b>BakeMemo</b><span>Ricette pane e food cost</span></div>
+    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-calc-it-dock&amp;mt=8">App Store</a>
+  </div>
+  <script>
+    /* 烘焙百分比计算器：只在本页计算，不发送、不保存任何数据。 */
+    (function () {
+      var root = document.getElementById("calc"); if (!root) return;
+      var T = {"name": "Ingrediente", "grams": "Grammi", "pct": "% panettiere", "sc": "Riscalato", "del": "Rimuovi riga", "dec": ",", "kinds": [["flour", "Farina"], ["water", "Acqua"], ["starter", "Lievito madre"], ["other", "Altro"]], "rows": [["Farina", 500, "flour"], ["Acqua", 350, "water"], ["Sale", 10, "other"], ["Lievito madre", 100, "starter"]]};
+      var list = root.querySelector(".calc-rows");
+      function num(v) { var n = parseFloat(String(v).replace(",", ".")); return isFinite(n) && n > 0 ? n : 0; }
+      function fmt(n, d) { if (!isFinite(n)) return "–"; var s = n.toFixed(d); s = s.indexOf(".") >= 0 ? s.replace(/\.?0+$/, "") : s; return s.replace(".", T.dec); }
+      function g(n) { return n >= 100 ? fmt(n, 0) : n >= 10 ? fmt(n, 1) : fmt(n, 2); }
+      function addRow(name, grams, kind) {
+        var r = document.createElement("div"); r.className = "calc-row";
+        var opts = T.kinds.map(function (k) { return '<option value="' + k[0] + '"' + (k[0] === kind ? " selected" : "") + ">" + k[1] + "</option>"; }).join("");
+        r.innerHTML = '<input class="c-name" aria-label="' + T.name + '">' +
+          '<input class="c-g" type="number" inputmode="decimal" min="0" step="any" aria-label="' + T.grams + '">' +
+          '<select class="c-kind" aria-label="' + T.name + '">' + opts + "</select>" +
+          '<output class="c-pct" data-l="' + T.pct + '"></output><output class="c-sc" data-l="' + T.sc + '"></output>' +
+          '<button type="button" class="del" aria-label="' + T.del + '">×</button>';
+        r.querySelector(".c-name").value = name; r.querySelector(".c-g").value = grams === "" ? "" : grams;
+        r.querySelector(".del").addEventListener("click", function () { r.remove(); calc(); });
+        list.appendChild(r);
+      }
+      function calc() {
+        var rows = [].slice.call(list.querySelectorAll(".calc-row"));
+        var sh = num(document.getElementById("sh").value) / 100, target = num(document.getElementById("target").value);
+        var flour = 0, water = 0, starter = 0, total = 0;
+        rows.forEach(function (r) {
+          var w = num(r.querySelector(".c-g").value), k = r.querySelector(".c-kind").value; total += w;
+          if (k === "flour") flour += w; else if (k === "water") water += w; else if (k === "starter") starter += w;
+        });
+        var sFlour = starter / (1 + sh), sWater = starter - sFlour, f = target > 0 && total > 0 ? target / total : 1;
+        rows.forEach(function (r) {
+          var w = num(r.querySelector(".c-g").value);
+          r.querySelector(".c-pct").value = flour > 0 && w > 0 ? fmt(w / flour * 100, 1) + "%" : "–";
+          r.querySelector(".c-sc").value = w > 0 ? g(w * f) + " g" : "–";
+        });
+        document.getElementById("o-flour").textContent = flour > 0 ? g(flour) + " g" : "–";
+        document.getElementById("o-total").textContent = total > 0 ? g(total * f) + " g" : "–";
+        document.getElementById("o-hyd").textContent = flour > 0 ? fmt(water / flour * 100, 1) + "%" : "–";
+        document.getElementById("o-thyd").textContent = flour + sFlour > 0 ? fmt((water + sWater) / (flour + sFlour) * 100, 1) + "%" : "–";
+      }
+      T.rows.forEach(function (x) { addRow(x[0], x[1], x[2]); });
+      root.querySelector(".add").addEventListener("click", function () { addRow("", "", "other"); calc(); list.lastChild.querySelector(".c-name").focus(); });
+      root.addEventListener("input", calc); root.addEventListener("change", calc);
+      root.hidden = false; calc();
+    })();
+  </script>
+<script src="/assets/a.js" defer></script>
+</body>
+</html>

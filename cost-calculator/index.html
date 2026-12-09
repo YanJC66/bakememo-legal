@@ -13,21 +13,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/cost-calculator/">
   <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/cost-calculator/">
   <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/cost-calculator/">
-  <script>
-    /* 按系统语言选页，规则与主页相同。 */
-    (function () {
-      /* 搜索引擎爬虫不跳转，各语言页面都能被收录（页面已用 hreflang 互相标注）。 */
-      if (/bot|crawl|spider|slurp|mediapartners|google|baidu|bing|yandex|sogou|360spider|bytespider|petalbot/i.test(navigator.userAgent || "")) return;
-      var pref = null, q = location.search;
-      try {
-        if (/[?&]lang=zh\b/.test(q)) localStorage.setItem("bm-lang", "zh");
-        pref = localStorage.getItem("bm-lang");
-      } catch (e) {}
-      if (/[?&]lang=zh\b/.test(q) || pref === "zh") return;
-      var first = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-      if (pref === "en" || !/^zh\b/i.test(first)) location.replace("/en/cost-calculator/" + location.hash);
-    })();
-  </script>
+  <script src="/assets/lang.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="烘焙成本计算器">
   <meta property="og:description" content="一炉的原料成本、每个多少钱、按成本占比反推参考售价。">
@@ -75,7 +61,6 @@
         <a href="/">主页</a>
         <a class="hide-s" href="/guide/">烘焙指南</a>
         <a href="/bakememo/support/">帮助</a>
-        <a class="lang" href="/en/cost-calculator/?lang=en" lang="en" hreflang="en">EN</a>
         <a class="btn btn-primary btn-sm" href="https://apps.apple.com/cn/app/id6792324050?pt=129189349&amp;ct=web-cost-zh-nav&amp;mt=8">免费下载</a>
       </nav>
     </div>

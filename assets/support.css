@@ -52,3 +52,7 @@
 .guide-list a { text-decoration: none; }
 .guide-list b { font-family: var(--serif); font-size: 1.25rem; color: var(--ink); display: block; margin-bottom: 4px; }
 .guide-list span { color: var(--muted); font-size: 15px; display: block; }
+
+/* 页脚语言列表（与 home.css 相同） */
+.langs { display: flex; flex-wrap: wrap; gap: 6px 16px; width: 100%; }
+.langs a[aria-current] { color: var(--ink); text-decoration: none; }
