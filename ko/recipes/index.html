@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="content-language" content="ko">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>무료 베이킹 레시피 (그램 표기 · 베이커스 퍼센트) · BakeMemo</title>
+  <meta name="description" content="BakeMemo 앱에 들어 있는 무료 레시피 62개: 빵, 케이크, 쿠키, 디저트. 모든 배합은 그램으로, 빵은 베이커스 퍼센트까지 적었고, 단계마다 ‘완성 기준’과 ‘흔한 실수’를 담았습니다.">
+  <meta name="apple-itunes-app" content="app-id=6792324050">
+  <link rel="canonical" href="https://bakememo.cn/ko/recipes/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/recipes/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/recipes/">
+  <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/recipes/">
+  <link rel="alternate" hreflang="ja" href="https://bakememo.cn/ja/recipes/">
+  <link rel="alternate" hreflang="ko" href="https://bakememo.cn/ko/recipes/">
+  <link rel="alternate" hreflang="de" href="https://bakememo.cn/de/recipes/">
+  <link rel="alternate" hreflang="fr" href="https://bakememo.cn/fr/recipes/">
+  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/recipes/">
+  <link rel="alternate" hreflang="ru" href="https://bakememo.cn/ru/recipes/">
+  <link rel="alternate" hreflang="it" href="https://bakememo.cn/it/recipes/">
+  <link rel="alternate" hreflang="pt-BR" href="https://bakememo.cn/pt-br/recipes/">
+  <link rel="alternate" hreflang="nl" href="https://bakememo.cn/nl/recipes/">
+  <link rel="alternate" hreflang="pl" href="https://bakememo.cn/pl/recipes/">
+  <link rel="alternate" hreflang="tr" href="https://bakememo.cn/tr/recipes/">
+  <link rel="alternate" hreflang="ar" href="https://bakememo.cn/ar/recipes/">
+  <link rel="alternate" hreflang="vi" href="https://bakememo.cn/vi/recipes/">
+  <link rel="alternate" hreflang="th" href="https://bakememo.cn/th/recipes/">
+  <link rel="alternate" hreflang="id" href="https://bakememo.cn/id/recipes/">
+  <link rel="alternate" hreflang="sv" href="https://bakememo.cn/sv/recipes/">
+  <link rel="alternate" hreflang="da" href="https://bakememo.cn/da/recipes/">
+  <link rel="alternate" hreflang="nb" href="https://bakememo.cn/nb/recipes/">
+  <link rel="alternate" hreflang="uk" href="https://bakememo.cn/uk/recipes/">
+  <link rel="alternate" hreflang="cs" href="https://bakememo.cn/cs/recipes/">
+  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/en/recipes/">
+  <script src="/assets/lang.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="무료 베이킹 레시피 (그램 표기 · 베이커스 퍼센트) · BakeMemo">
+  <meta property="og:description" content="BakeMemo 앱에 들어 있는 무료 레시피 62개: 빵, 케이크, 쿠키, 디저트. 모든 배합은 그램으로, 빵은 베이커스 퍼센트까지 적었고, 단계마다 ‘완성 기준’과 ‘흔한 실수’를 담았습니다.">
+  <meta property="og:url" content="https://bakememo.cn/ko/recipes/">
+  <meta property="og:image" content="https://bakememo.cn/assets/img/og-en.png">
+  <link rel="icon" href="/assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/support.css">
+  <style>
+    .answer { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 16px; padding: 18px 22px; margin: 4px 0 28px; }
+    [dir="rtl"] .answer { border-left: 1px solid var(--line); border-right: 4px solid var(--brand); }
+    .answer .k { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brand); margin: 0 0 6px; }
+    .answer p.a { margin: 0 0 10px; font-size: 1.06rem; color: var(--ink); }
+    .answer ul { margin: 0; padding-inline-start: 1.2em; }
+    .answer li { margin: 4px 0; }
+    .answer .src { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+    .rc-facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: -6px 0 22px; font-size: 14px; color: var(--muted); }
+    .rc-facts b { color: var(--ink-2); font-weight: 600; }
+    .rc-steps { padding-inline-start: 1.3em; }
+    .rc-steps > li { margin: 0 0 16px; }
+    .rc-steps .ck, .rc-steps .pf { display: block; font-size: 14.5px; margin-top: 4px; }
+    .rc-steps .ck::before { content: "✓ "; color: var(--brand); }
+    .rc-steps .pf { color: var(--muted); }
+    .rc-steps .pf::before { content: "✗ "; }
+    .rc-hub h2 { margin-top: 34px; }
+    .rc-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .rc-list a { display: block; height: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--ink); }
+    .rc-list a:hover { border-color: var(--brand); }
+    .rc-list b { display: block; font-size: 1.02rem; }
+    .rc-list span { display: block; font-size: 14px; color: var(--muted); margin-top: 4px; }
+    .qa-meta { font-size: 13.5px; color: var(--muted); margin: 18px 0 22px; }
+    td.n { text-align: end; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://bakememo.cn/#organization","name":"BakeMemo","alternateName":["焙可记"],"url":"https://bakememo.cn/en/","logo":"https://bakememo.cn/assets/img/icon.webp"},{"@type":"CollectionPage","@id":"https://bakememo.cn/ko/recipes/#page","name":"무료 베이킹 레시피","description":"BakeMemo 앱에 들어 있는 무료 레시피 62개: 빵, 케이크, 쿠키, 디저트. 모든 배합은 그램으로, 빵은 베이커스 퍼센트까지 적었고, 단계마다 ‘완성 기준’과 ‘흔한 실수’를 담았습니다.","inLanguage":"ko","url":"https://bakememo.cn/ko/recipes/","publisher":{"@id":"https://bakememo.cn/#organization"},"mainEntity":{"@type":"ItemList","numberOfItems":62,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://bakememo.cn/ko/recipes/no-knead-rustic-boule/","name":"무반죽 컨트리 브레드"},{"@type":"ListItem","position":2,"url":"https://bakememo.cn/ko/recipes/whole-wheat-rustic-boule/","name":"통밀 컨트리 브레드"},{"@type":"ListItem","position":3,"url":"https://bakememo.cn/ko/recipes/butter-dinner-rolls/","name":"버터 모닝롤"},{"@type":"ListItem","position":4,"url":"https://bakememo.cn/ko/recipes/classic-focaccia/","name":"클래식 포카치아"},{"@type":"ListItem","position":5,"url":"https://bakememo.cn/ko/recipes/pita-bread/","name":"피타 브레드"},{"@type":"ListItem","position":6,"url":"https://bakememo.cn/ko/recipes/naan/","name":"난"},{"@type":"ListItem","position":7,"url":"https://bakememo.cn/ko/recipes/steamed-buns-mantou/","name":"만터우(중국식 찐빵)"},{"@type":"ListItem","position":8,"url":"https://bakememo.cn/ko/recipes/whole-wheat-sandwich-bread/","name":"통밀 식빵"},{"@type":"ListItem","position":9,"url":"https://bakememo.cn/ko/recipes/burger-buns/","name":"햄버거 번"},{"@type":"ListItem","position":10,"url":"https://bakememo.cn/ko/recipes/classic-pound-cake/","name":"클래식 파운드 케이크"},{"@type":"ListItem","position":11,"url":"https://bakememo.cn/ko/recipes/classic-cupcake/","name":"기본 컵케이크"},{"@type":"ListItem","position":12,"url":"https://bakememo.cn/ko/recipes/american-pancakes/","name":"미국식 팬케이크"},{"@type":"ListItem","position":13,"url":"https://bakememo.cn/ko/recipes/marble-pound-cake/","name":"마블 파운드 케이크"},{"@type":"ListItem","position":14,"url":"https://bakememo.cn/ko/recipes/banana-walnut-cake/","name":"바나나 호두 케이크"},{"@type":"ListItem","position":15,"url":"https://bakememo.cn/ko/recipes/carrot-walnut-cake/","name":"당근 호두 케이크"},{"@type":"ListItem","position":16,"url":"https://bakememo.cn/ko/recipes/brussels-waffles/","name":"브뤼셀 와플"},{"@type":"ListItem","position":17,"url":"https://bakememo.cn/ko/recipes/french-crepes/","name":"프렌치 크레이프"},{"@type":"ListItem","position":18,"url":"https://bakememo.cn/ko/recipes/cherry-clafoutis/","name":"체리 클라푸티"},{"@type":"ListItem","position":19,"url":"https://bakememo.cn/ko/recipes/dutch-baby/","name":"더치 베이비 팬케이크"},{"@type":"ListItem","position":20,"url":"https://bakememo.cn/ko/recipes/dorayaki/","name":"도라야키"},{"@type":"ListItem","position":21,"url":"https://bakememo.cn/ko/recipes/banana-oat-pancake/","name":"바나나 오트밀 팬케이크"},{"@type":"ListItem","position":22,"url":"https://bakememo.cn/ko/recipes/chocolate-chip-cookies/","name":"초콜릿 칩 쿠키"},{"@type":"ListItem","position":23,"url":"https://bakememo.cn/ko/recipes/cranberry-crunch-cookies/","name":"크랜베리 쇼트브레드 쿠키"},{"@type":"ListItem","position":24,"url":"https://bakememo.cn/ko/recipes/scottish-shortbread/","name":"스코티시 쇼트브레드"},{"@type":"ListItem","position":25,"url":"https://bakememo.cn/ko/recipes/oatmeal-raisin-cookies/","name":"오트밀 건포도 쿠키"},{"@type":"ListItem","position":26,"url":"https://bakememo.cn/ko/recipes/matcha-slice-cookies/","name":"말차 슬라이스 쿠키"},{"@type":"ListItem","position":27,"url":"https://bakememo.cn/ko/recipes/peanut-butter-cookies/","name":"땅콩버터 쿠키"},{"@type":"ListItem","position":28,"url":"https://bakememo.cn/ko/recipes/chocolate-crinkle-cookies/","name":"초콜릿 크링클 쿠키"},{"@type":"ListItem","position":29,"url":"https://bakememo.cn/ko/recipes/double-chocolate-cookies/","name":"더블 초콜릿 쿠키"},{"@type":"ListItem","position":30,"url":"https://bakememo.cn/ko/recipes/chocolate-slice-cookies/","name":"초콜릿 슬라이스 쿠키"},{"@type":"ListItem","position":31,"url":"https://bakememo.cn/ko/recipes/thumbprint-jam-cookies/","name":"잼 썸프린트 쿠키"},{"@type":"ListItem","position":32,"url":"https://bakememo.cn/ko/recipes/snowball-cookies/","name":"눈덩이 쿠키"},{"@type":"ListItem","position":33,"url":"https://bakememo.cn/ko/recipes/coconut-macaroons/","name":"코코넛 마카롱"},{"@type":"ListItem","position":34,"url":"https://bakememo.cn/ko/recipes/rustic-fruit-galette/","name":"과일 갈레트"},{"@type":"ListItem","position":35,"url":"https://bakememo.cn/ko/recipes/croissant/","name":"크로와상"},{"@type":"ListItem","position":36,"url":"https://bakememo.cn/ko/recipes/choux-a-la-creme/","name":"클래식 슈크림"},{"@type":"ListItem","position":37,"url":"https://bakememo.cn/ko/recipes/burnt-basque-cheesecake/","name":"바스크 치즈케이크"},{"@type":"ListItem","position":38,"url":"https://bakememo.cn/ko/recipes/bread-pudding/","name":"빵 푸딩"},{"@type":"ListItem","position":39,"url":"https://bakememo.cn/ko/recipes/french-toast/","name":"프렌치 토스트"},{"@type":"ListItem","position":40,"url":"https://bakememo.cn/ko/recipes/baked-rice-pudding/","name":"구운 라이스 푸딩"},{"@type":"ListItem","position":41,"url":"https://bakememo.cn/ko/recipes/baked-yogurt/","name":"구운 요구르트"},{"@type":"ListItem","position":42,"url":"https://bakememo.cn/ko/recipes/steamed-milk-custard/","name":"우유 달걀찜 푸딩"},{"@type":"ListItem","position":43,"url":"https://bakememo.cn/ko/recipes/vanilla-custard-cup/","name":"바닐라 커스터드 컵"},{"@type":"ListItem","position":44,"url":"https://bakememo.cn/ko/recipes/chocolate-custard-cup/","name":"초콜릿 커스터드 컵"},{"@type":"ListItem","position":45,"url":"https://bakememo.cn/ko/recipes/panna-cotta/","name":"판나코타"},{"@type":"ListItem","position":46,"url":"https://bakememo.cn/ko/recipes/coconut-milk-jelly/","name":"코코넛 밀크 젤리"},{"@type":"ListItem","position":47,"url":"https://bakememo.cn/ko/recipes/mango-pudding/","name":"망고 푸딩"},{"@type":"ListItem","position":48,"url":"https://bakememo.cn/ko/recipes/no-bake-cheesecake/","name":"노베이크 치즈케이크"},{"@type":"ListItem","position":49,"url":"https://bakememo.cn/ko/recipes/matcha-panna-cotta/","name":"말차 판나코타"},{"@type":"ListItem","position":50,"url":"https://bakememo.cn/ko/recipes/earl-grey-panna-cotta/","name":"얼그레이 판나코타"},{"@type":"ListItem","position":51,"url":"https://bakememo.cn/ko/recipes/almond-tofu/","name":"행인두부(살구씨 푸딩)"},{"@type":"ListItem","position":52,"url":"https://bakememo.cn/ko/recipes/papaya-coconut-pudding/","name":"파파야 코코넛 밀크 젤리"},{"@type":"ListItem","position":53,"url":"https://bakememo.cn/ko/recipes/coffee-mousse/","name":"커피 무스"},{"@type":"ListItem","position":54,"url":"https://bakememo.cn/ko/recipes/yogurt-mousse/","name":"요구르트 무스"},{"@type":"ListItem","position":55,"url":"https://bakememo.cn/ko/recipes/mango-mousse-cup/","name":"망고 무스 컵"},{"@type":"ListItem","position":56,"url":"https://bakememo.cn/ko/recipes/chestnut-mousse/","name":"밤 무스"},{"@type":"ListItem","position":57,"url":"https://bakememo.cn/ko/recipes/coffee-jelly/","name":"커피 젤리"},{"@type":"ListItem","position":58,"url":"https://bakememo.cn/ko/recipes/jasmine-tea-jelly/","name":"자스민 차 젤리"},{"@type":"ListItem","position":59,"url":"https://bakememo.cn/ko/recipes/osmanthus-jelly/","name":"계화 젤리"},{"@type":"ListItem","position":60,"url":"https://bakememo.cn/ko/recipes/red-bean-yokan/","name":"팥양갱"},{"@type":"ListItem","position":61,"url":"https://bakememo.cn/ko/recipes/fresh-orange-jelly/","name":"생오렌지 젤리"},{"@type":"ListItem","position":62,"url":"https://bakememo.cn/ko/recipes/coconut-sago-jelly/","name":"코코넛 밀크 사고 젤리"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bakememo.cn/ko/"},{"@type":"ListItem","position":2,"name":"레시피","item":"https://bakememo.cn/ko/recipes/"}]}]}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="/ko/" aria-label="BakeMemo"><img src="/assets/img/icon.webp" alt="" width="34" height="34">BakeMemo</a>
+      <nav class="nav-links" aria-label="Main">
+        <a class="hide-s" href="/ko/">홈</a>
+        <a href="/ko/recipes/">레시피</a>
+        <a class="hide-s" href="/ko/calculator/">계산기</a>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-rcp-ko-nav&amp;mt=8">무료 다운로드</a>
+      </nav>
+      <details class="lang-menu"><summary aria-label="Language / 语言"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>한국어</span></summary><div class="lang-list"><a href="/recipes/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/zh-hant/recipes/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/en/recipes/?lang=en" lang="en" hreflang="en">English</a><a href="/ja/recipes/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/recipes/?lang=ko" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="/de/recipes/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/fr/recipes/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/es/recipes/?lang=es" lang="es" hreflang="es">Español</a><a href="/ru/recipes/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/it/recipes/?lang=it" lang="it" hreflang="it">Italiano</a><a href="/pt-br/recipes/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/nl/recipes/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pl/recipes/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/tr/recipes/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/recipes/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/vi/recipes/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/th/recipes/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/id/recipes/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/sv/recipes/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/da/recipes/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/nb/recipes/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/uk/recipes/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/cs/recipes/?lang=cs" lang="cs" hreflang="cs">Čeština</a></div></details>
+    </div>
+  </header>
+
+  <main class="wrap help guide">
+    <article class="rc-hub">
+      <section class="help-hero">
+        <p class="eyebrow">BakeMemo · 레시피</p>
+        <h1>무료 베이킹 레시피</h1>
+      </section>
+      <section class="answer" aria-label="한눈에 보기">
+        <p class="a"><strong>BakeMemo 앱에 들어 있는 무료 레시피 62개: 빵, 케이크, 쿠키, 디저트. 모든 배합은 그램으로, 빵은 베이커스 퍼센트까지 적었고, 단계마다 ‘완성 기준’과 ‘흔한 실수’를 담았습니다.</strong></p>
+        <p class="src">출처: BakeMemo 앱 기본 레시피 (무료 레시피).</p>
+      </section>
+      <h2>빵 · 발효 반죽</h2>
+      <ul class="rc-list"><li><a href="/ko/recipes/no-knead-rustic-boule/"><b>무반죽 컨트리 브레드</b><span>고가수율 무반죽 빵. 무쇠 냄비로 바삭한 크러스트와 큰 기공을 만듭니다</span></a></li><li><a href="/ko/recipes/whole-wheat-rustic-boule/"><b>통밀 컨트리 브레드</b><span>통밀이 절반, 고소한 밀 향이 진하고 초보자도 만들기 쉬움</span></a></li><li><a href="/ko/recipes/butter-dinner-rolls/"><b>버터 모닝롤</b><span>손으로 떼면 바로 갈라지는 우유 향 폭신한 모닝빵. 입문용 리치 반죽이라 실패할 일이 거의 없음</span></a></li><li><a href="/ko/recipes/classic-focaccia/"><b>클래식 포카치아</b><span>올리브 오일을 듬뿍 머금고 손가락 자국 위에 바다 소금과 로즈메리를 뿌림</span></a></li><li><a href="/ko/recipes/pita-bread/"><b>피타 브레드</b><span>고온에서 부풀어 속이 빈 주머니가 되고 30분이면 완성</span></a></li><li><a href="/ko/recipes/naan/"><b>난</b><span>요구르트로 부드럽고 쫄깃하게, 팬에 구워 그을린 자국과 기포를 내고 마늘 버터를 발라 향을 더함</span></a></li><li><a href="/ko/recipes/steamed-buns-mantou/"><b>만터우(중국식 찐빵)</b><span>하얗고 폭신하며 밀 향이 은은한 중국식 주식. 쪄서 색이 나지 않으니 충분한 반죽과 2차 발효가 관건</span></a></li><li><a href="/ko/recipes/whole-wheat-sandwich-bread/"><b>통밀 식빵</b><span>통밀로도 폭신한 식빵, 샌드위치에 딱</span></a></li><li><a href="/ko/recipes/burger-buns/"><b>햄버거 번</b><span>부드럽고 살짝 달콤한 둥근 빵으로, 패티와 소스를 든든히 받쳐 줍니다.</span></a></li></ul>
+      <h2>케이크 · 반죽</h2>
+      <ul class="rc-list"><li><a href="/ko/recipes/classic-pound-cake/"><b>클래식 파운드 케이크</b><span>버터, 설탕, 달걀, 가루를 같은 양으로 넣어 겉은 바삭하고 속은 촉촉합니다.</span></a></li><li><a href="/ko/recipes/classic-cupcake/"><b>기본 컵케이크</b><span>작게 구운 파운드케이크, 종이컵에 담아 한입에</span></a></li><li><a href="/ko/recipes/american-pancakes/"><b>미국식 팬케이크</b><span>베이킹파우더로 두툼하게 부푼 팬케이크, 메이플 시럽을 뿌린 주말</span></a></li><li><a href="/ko/recipes/marble-pound-cake/"><b>마블 파운드 케이크</b><span>코코아 반죽과 플레인 반죽을 번갈아 넣어, 자를 때마다 다른 무늬</span></a></li><li><a href="/ko/recipes/banana-walnut-cake/"><b>바나나 호두 케이크</b><span>푹 익은 바나나가 바탕, 식용유로 섞기만 하는 휘핑 없는 반죽</span></a></li><li><a href="/ko/recipes/carrot-walnut-cake/"><b>당근 호두 케이크</b><span>채 썬 당근이 촉촉함을, 시나몬과 호두가 향을 더합니다</span></a></li><li><a href="/ko/recipes/brussels-waffles/"><b>브뤼셀 와플</b><span>이스트로 발효한 와플, 겉은 바삭 속은 폭신하고 진주 설탕이 캐러멜 알갱이로</span></a></li><li><a href="/ko/recipes/french-crepes/"><b>프렌치 크레이프</b><span>종이처럼 얇지만 쫄깃하며, 초콜릿 스프레드나 레몬 설탕과 함께</span></a></li><li><a href="/ko/recipes/cherry-clafoutis/"><b>체리 클라푸티</b><span>체리를 깔고 묽은 반죽을 부은, 푸딩과 케이크 사이</span></a></li><li><a href="/ko/recipes/dutch-baby/"><b>더치 베이비 팬케이크</b><span>묽은 반죽을 뜨겁게 달군 무쇠 팬에 부으면 고온에 황금빛 큰 파도가 솟음</span></a></li><li><a href="/ko/recipes/dorayaki/"><b>도라야키</b><span>꿀 반죽을 꿀빛으로 구워 팥앙금을 넣음</span></a></li><li><a href="/ko/recipes/banana-oat-pancake/"><b>바나나 오트밀 팬케이크</b><span>익은 바나나로 달콤하게, 귀리로 고소하게, 부담 적은 아침</span></a></li></ul>
+      <h2>쿠키 · 타르트 · 파이</h2>
+      <ul class="rc-list"><li><a href="/ko/recipes/chocolate-chip-cookies/"><b>초콜릿 칩 쿠키</b><span>미국식 정통 소프트 쿠키, 버터와 흑설탕 반죽에 반쯤 녹은 초콜릿칩이 가득, 겉은 바삭 속은 촉촉</span></a></li><li><a href="/ko/recipes/cranberry-crunch-cookies/"><b>크랜베리 쇼트브레드 쿠키</b><span>막대 모양으로 냉장해 썰어 굽는, 새콤달콤한 크랜베리 바삭 쿠키</span></a></li><li><a href="/ko/recipes/scottish-shortbread/"><b>스코티시 쇼트브레드</b><span>설탕, 버터, 밀가루를 1:2:3으로, 순수한 버터 풍미</span></a></li><li><a href="/ko/recipes/oatmeal-raisin-cookies/"><b>오트밀 건포도 쿠키</b><span>오트밀 건포도 쿠키, 씹는 맛이 있고 곡물 향이 풍부합니다.</span></a></li><li><a href="/ko/recipes/matcha-slice-cookies/"><b>말차 슬라이스 쿠키</b><span>말차 반죽을 냉장해 썰어 굽는 쿠키, 은은한 쌉쌀함이 버터의 단맛과 균형을 이룹니다</span></a></li><li><a href="/ko/recipes/peanut-butter-cookies/"><b>땅콩버터 쿠키</b><span>땅콩버터 쿠키, 포크로 십자 무늬를 내고 달콤 짭짤하게</span></a></li><li><a href="/ko/recipes/chocolate-crinkle-cookies/"><b>초콜릿 크링클 쿠키</b><span>코코아 반죽을 슈가파우더에 굴려 구우면 하얀 균열 무늬가 생깁니다</span></a></li><li><a href="/ko/recipes/double-chocolate-cookies/"><b>더블 초콜릿 쿠키</b><span>코코아 반죽에 다크 초콜릿 조각을 듬뿍, 두 배로 진하게</span></a></li><li><a href="/ko/recipes/chocolate-slice-cookies/"><b>초콜릿 슬라이스 쿠키</b><span>코코아 반죽을 냉장해 썰어 굽는, 반듯하고 바삭한 쿠키</span></a></li><li><a href="/ko/recipes/thumbprint-jam-cookies/"><b>잼 썸프린트 쿠키</b><span>버터 반죽에 엄지로 홈을 내 잼을 채운, 새콤달콤한 짝꿍</span></a></li><li><a href="/ko/recipes/snowball-cookies/"><b>눈덩이 쿠키</b><span>호두를 넣은 버터 반죽을 따뜻할 때 슈가파우더에 굴려 눈처럼 하얗게</span></a></li><li><a href="/ko/recipes/coconut-macaroons/"><b>코코넛 마카롱</b><span>코코넛 가루, 흰자, 설탕 세 가지로 겉은 바삭 속은 촉촉</span></a></li><li><a href="/ko/recipes/rustic-fruit-galette/"><b>과일 갈레트</b><span>틀도 블라인드 베이킹도 필요 없는, 손으로 접는 자유로운 과일 파이</span></a></li></ul>
+      <h2>페이스트리</h2>
+      <ul class="rc-list"><li><a href="/ko/recipes/croissant/"><b>크로와상</b><span>버터를 감싸 접어 27겹을 만듭니다. 인내와 저온이 결을 만듭니다.</span></a></li></ul>
+      <h2>슈 반죽</h2>
+      <ul class="rc-list"><li><a href="/ko/recipes/choux-a-la-creme/"><b>클래식 슈크림</b><span>속이 빈 슈에 크림을 가득 채워, 한입에 톡</span></a></li></ul>
+      <h2>구운 푸딩 · 치즈케이크</h2>
+      <ul class="rc-list"><li><a href="/ko/recipes/burnt-basque-cheesecake/"><b>바스크 치즈케이크</b><span>스페인의 명물, 겉은 그을리고 속은 촉촉하며 실패 걱정이 없습니다.</span></a></li><li><a href="/ko/recipes/bread-pudding/"><b>빵 푸딩</b><span>하루 지난 빵에 달걀물을 적셔 폭신하고 노릇하게 구움</span></a></li><li><a href="/ko/recipes/french-toast/"><b>프렌치 토스트</b><span>두툼한 식빵에 달걀물과 시나몬을 적셔 버터에 노릇하게 구움</span></a></li><li><a href="/ko/recipes/baked-rice-pudding/"><b>구운 라이스 푸딩</b><span>생쌀과 우유를 두 시간 천천히 구워 위에 고소한 우유 막을 올림</span></a></li><li><a href="/ko/recipes/baked-yogurt/"><b>구운 요구르트</b><span>요구르트, 생크림, 연유 세 가지를 중탕으로 구운 새콤한 푸딩</span></a></li><li><a href="/ko/recipes/steamed-milk-custard/"><b>우유 달걀찜 푸딩</b><span>달걀과 우유를 쪄 거울처럼 매끈한 푸딩으로, 광둥식 디저트의 고전</span></a></li><li><a href="/ko/recipes/vanilla-custard-cup/"><b>바닐라 커스터드 컵</b><span>노른자와 옥수수 전분으로 걸쭉하고 부드럽게 끓인 커스터드, 냉장하면 푸딩 같습니다.</span></a></li><li><a href="/ko/recipes/chocolate-custard-cup/"><b>초콜릿 커스터드 컵</b><span>뜨거운 커스터드에 다크 초콜릿을 녹인, 굽지 않는 부드러운 푸딩</span></a></li></ul>
+      <h2>굽지 않는 냉장 디저트</h2>
+      <ul class="rc-list"><li><a href="/ko/recipes/panna-cotta/"><b>판나코타</b><span>우유와 생크림을 젤라틴으로 차갑게 굳히기만 하면 됩니다. 매끄럽고 느끼하지 않아 과일 소스와 찰떡궁합입니다.</span></a></li><li><a href="/ko/recipes/coconut-milk-jelly/"><b>코코넛 밀크 젤리</b><span>코코넛 밀크와 우유를 굳힌 탱글탱글 상큼한 큐브</span></a></li><li><a href="/ko/recipes/mango-pudding/"><b>망고 푸딩</b><span>망고와 우유를 굳혀 주황빛 과일 향이 가득한, 홍콩식 스테디셀러</span></a></li><li><a href="/ko/recipes/no-bake-cheesecake/"><b>노베이크 치즈케이크</b><span>젤라틴으로 굳히는 굽지 않는 치즈케이크, 차갑고 가볍습니다</span></a></li><li><a href="/ko/recipes/matcha-panna-cotta/"><b>말차 판나코타</b><span>말차 판나코타, 짙은 초록빛에 매끄럽고 팥을 곁들여 일본풍으로</span></a></li><li><a href="/ko/recipes/earl-grey-panna-cotta/"><b>얼그레이 판나코타</b><span>얼그레이를 우유에 우려 향을 담은, 베르가못 향의 매끄러운 판나코타</span></a></li><li><a href="/ko/recipes/almond-tofu/"><b>행인두부(살구씨 푸딩)</b><span>살구씨 우유 젤리를 얼음설탕 시럽에 담가 산뜻하게 더위를 식힘</span></a></li><li><a href="/ko/recipes/papaya-coconut-pudding/"><b>파파야 코코넛 밀크 젤리</b><span>코코넛 밀크 젤리에 파파야를 넣어 열대 과일 향과 코코넛 향이 어우러짐</span></a></li><li><a href="/ko/recipes/coffee-mousse/"><b>커피 무스</b><span>에스프레소를 크림으로 감싼, 숟가락으로 먹는 라테</span></a></li><li><a href="/ko/recipes/yogurt-mousse/"><b>요구르트 무스</b><span>생크림의 절반을 요구르트로 바꿔 새콤하고 느끼하지 않은, 입문용으로 제격</span></a></li><li><a href="/ko/recipes/mango-mousse-cup/"><b>망고 무스 컵</b><span>망고 퓌레를 바탕으로 젤리로 덮은, 두 겹의 식감</span></a></li><li><a href="/ko/recipes/chestnut-mousse/"><b>밤 무스</b><span>부드럽고 달콤한 밤 퓌레에 럼을 더한 가을·겨울 한정 디저트</span></a></li><li><a href="/ko/recipes/coffee-jelly/"><b>커피 젤리</b><span>쌉쌀한 커피 젤리를 깍둑썰어 크림을 뿌린, 일본 다방 스타일</span></a></li><li><a href="/ko/recipes/jasmine-tea-jelly/"><b>자스민 차 젤리</b><span>갓 우린 재스민차를 바로 굳힌 젤리, 꽃향기에 꿀을 곁들여</span></a></li><li><a href="/ko/recipes/osmanthus-jelly/"><b>계화 젤리</b><span>한천으로 투명하게 굳힌 계화 떡, 얼음설탕의 맑은 단맛</span></a></li><li><a href="/ko/recipes/red-bean-yokan/"><b>팥양갱</b><span>팥앙금과 한천을 졸여 촘촘한 진홍빛으로 굳힌, 차와 딱 어울리는 양갱</span></a></li><li><a href="/ko/recipes/fresh-orange-jelly/"><b>생오렌지 젤리</b><span>갓 짠 오렌지 주스를 저온에서 젤라틴과 섞어 껍질에 다시 담아 손님상에</span></a></li><li><a href="/ko/recipes/coconut-sago-jelly/"><b>코코넛 밀크 사고 젤리</b><span>사고를 코코넛 밀크 젤리에 넣어, 차갑게 먹으면 더위가 싹 가십니다.</span></a></li></ul>
+      <section class="inline-cta">
+        <h3>이 레시피는 BakeMemo에 들어 있습니다</h3>
+        <p>BakeMemo에서 열면 목표 무게에 맞춰 분량을 바꾸고, 타이머와 함께 단계를 따라가고, 결과를 기록할 수 있습니다. 다음에는 한 가지만 바꿔 두 번의 평가를 비교해 보세요. iPhone, iPad, Mac 지원, 무료로 시작.</p>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-rcp-ko-hub&amp;mt=8">App Store</a>
+      </section>
+      <p class="qa-meta">글: Jiahui Xu (BakeMemo 개발자) · 배합은 BakeMemo 기본 레시피 · 업데이트 2026-12-10</p>
+    </article>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 Jiahui Xu · BakeMemo</span>
+      <a href="/ko/">홈</a>
+      <a href="/ko/recipes/">전체 레시피</a>
+      <a href="/ko/calculator/">베이커스 퍼센트 계산기</a>
+      <a href="/bakememo/support/#en">도움말</a>
+      <a href="/bakememo/privacy/#en">Privacy</a>
+      <a class="sp" href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2026075524号</a>
+      <nav class="langs" aria-label="Language"><a href="/recipes/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/zh-hant/recipes/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/en/recipes/?lang=en" lang="en" hreflang="en">English</a><a href="/ja/recipes/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/recipes/?lang=ko" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="/de/recipes/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/fr/recipes/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/es/recipes/?lang=es" lang="es" hreflang="es">Español</a><a href="/ru/recipes/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/it/recipes/?lang=it" lang="it" hreflang="it">Italiano</a><a href="/pt-br/recipes/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/nl/recipes/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pl/recipes/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/tr/recipes/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/recipes/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/vi/recipes/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/th/recipes/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/id/recipes/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/sv/recipes/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/da/recipes/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/nb/recipes/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/uk/recipes/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/cs/recipes/?lang=cs" lang="cs" hreflang="cs">Čeština</a></nav>
+    </div>
+  </footer>
+
+  <div class="dock" role="complementary" aria-label="Download">
+    <img src="/assets/img/icon.webp" alt="" width="40" height="40">
+    <div class="t"><b>BakeMemo</b><span>iPhone · iPad · Mac</span></div>
+    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-rcp-ko-dock&amp;mt=8">App Store</a>
+  </div>
+<script src="/assets/a.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="content-language" content="zh-Hans">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>免费烘焙食谱（克数 + 烘焙百分比） · 焙可记</title>
+  <meta name="description" content="焙可记 App 内置的 62 道免费食谱：面包、蛋糕、饼干和甜点。每道都按克数给出配方，面包附烘焙百分比；每一步都写了「做到什么样」和「最容易错在哪」。">
+  <meta name="apple-itunes-app" content="app-id=6792324050">
+  <link rel="canonical" href="https://bakememo.cn/recipes/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/recipes/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/recipes/">
+  <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/recipes/">
+  <link rel="alternate" hreflang="ja" href="https://bakememo.cn/ja/recipes/">
+  <link rel="alternate" hreflang="ko" href="https://bakememo.cn/ko/recipes/">
+  <link rel="alternate" hreflang="de" href="https://bakememo.cn/de/recipes/">
+  <link rel="alternate" hreflang="fr" href="https://bakememo.cn/fr/recipes/">
+  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/recipes/">
+  <link rel="alternate" hreflang="ru" href="https://bakememo.cn/ru/recipes/">
+  <link rel="alternate" hreflang="it" href="https://bakememo.cn/it/recipes/">
+  <link rel="alternate" hreflang="pt-BR" href="https://bakememo.cn/pt-br/recipes/">
+  <link rel="alternate" hreflang="nl" href="https://bakememo.cn/nl/recipes/">
+  <link rel="alternate" hreflang="pl" href="https://bakememo.cn/pl/recipes/">
+  <link rel="alternate" hreflang="tr" href="https://bakememo.cn/tr/recipes/">
+  <link rel="alternate" hreflang="ar" href="https://bakememo.cn/ar/recipes/">
+  <link rel="alternate" hreflang="vi" href="https://bakememo.cn/vi/recipes/">
+  <link rel="alternate" hreflang="th" href="https://bakememo.cn/th/recipes/">
+  <link rel="alternate" hreflang="id" href="https://bakememo.cn/id/recipes/">
+  <link rel="alternate" hreflang="sv" href="https://bakememo.cn/sv/recipes/">
+  <link rel="alternate" hreflang="da" href="https://bakememo.cn/da/recipes/">
+  <link rel="alternate" hreflang="nb" href="https://bakememo.cn/nb/recipes/">
+  <link rel="alternate" hreflang="uk" href="https://bakememo.cn/uk/recipes/">
+  <link rel="alternate" hreflang="cs" href="https://bakememo.cn/cs/recipes/">
+  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/en/recipes/">
+  <script src="/assets/lang.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="免费烘焙食谱（克数 + 烘焙百分比） · 焙可记">
+  <meta property="og:description" content="焙可记 App 内置的 62 道免费食谱：面包、蛋糕、饼干和甜点。每道都按克数给出配方，面包附烘焙百分比；每一步都写了「做到什么样」和「最容易错在哪」。">
+  <meta property="og:url" content="https://bakememo.cn/recipes/">
+  <meta property="og:image" content="https://bakememo.cn/assets/img/og-zh.png">
+  <link rel="icon" href="/assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/support.css">
+  <style>
+    .answer { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 16px; padding: 18px 22px; margin: 4px 0 28px; }
+    [dir="rtl"] .answer { border-left: 1px solid var(--line); border-right: 4px solid var(--brand); }
+    .answer .k { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brand); margin: 0 0 6px; }
+    .answer p.a { margin: 0 0 10px; font-size: 1.06rem; color: var(--ink); }
+    .answer ul { margin: 0; padding-inline-start: 1.2em; }
+    .answer li { margin: 4px 0; }
+    .answer .src { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+    .rc-facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: -6px 0 22px; font-size: 14px; color: var(--muted); }
+    .rc-facts b { color: var(--ink-2); font-weight: 600; }
+    .rc-steps { padding-inline-start: 1.3em; }
+    .rc-steps > li { margin: 0 0 16px; }
+    .rc-steps .ck, .rc-steps .pf { display: block; font-size: 14.5px; margin-top: 4px; }
+    .rc-steps .ck::before { content: "✓ "; color: var(--brand); }
+    .rc-steps .pf { color: var(--muted); }
+    .rc-steps .pf::before { content: "✗ "; }
+    .rc-hub h2 { margin-top: 34px; }
+    .rc-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .rc-list a { display: block; height: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--ink); }
+    .rc-list a:hover { border-color: var(--brand); }
+    .rc-list b { display: block; font-size: 1.02rem; }
+    .rc-list span { display: block; font-size: 14px; color: var(--muted); margin-top: 4px; }
+    .qa-meta { font-size: 13.5px; color: var(--muted); margin: 18px 0 22px; }
+    td.n { text-align: end; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://bakememo.cn/#organization","name":"BakeMemo","alternateName":["焙可记"],"url":"https://bakememo.cn/en/","logo":"https://bakememo.cn/assets/img/icon.webp"},{"@type":"CollectionPage","@id":"https://bakememo.cn/recipes/#page","name":"免费烘焙食谱","description":"焙可记 App 内置的 62 道免费食谱：面包、蛋糕、饼干和甜点。每道都按克数给出配方，面包附烘焙百分比；每一步都写了「做到什么样」和「最容易错在哪」。","inLanguage":"zh-Hans","url":"https://bakememo.cn/recipes/","publisher":{"@id":"https://bakememo.cn/#organization"},"mainEntity":{"@type":"ItemList","numberOfItems":62,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://bakememo.cn/recipes/no-knead-rustic-boule/","name":"免揉乡村欧包"},{"@type":"ListItem","position":2,"url":"https://bakememo.cn/recipes/whole-wheat-rustic-boule/","name":"乡村全麦圆包"},{"@type":"ListItem","position":3,"url":"https://bakememo.cn/recipes/butter-dinner-rolls/","name":"黄油软餐包"},{"@type":"ListItem","position":4,"url":"https://bakememo.cn/recipes/classic-focaccia/","name":"经典佛卡夏"},{"@type":"ListItem","position":5,"url":"https://bakememo.cn/recipes/pita-bread/","name":"中东皮塔口袋饼"},{"@type":"ListItem","position":6,"url":"https://bakememo.cn/recipes/naan/","name":"印度馕"},{"@type":"ListItem","position":7,"url":"https://bakememo.cn/recipes/steamed-buns-mantou/","name":"基础馒头"},{"@type":"ListItem","position":8,"url":"https://bakememo.cn/recipes/whole-wheat-sandwich-bread/","name":"全麦三明治吐司"},{"@type":"ListItem","position":9,"url":"https://bakememo.cn/recipes/burger-buns/","name":"美式汉堡包胚"},{"@type":"ListItem","position":10,"url":"https://bakememo.cn/recipes/classic-pound-cake/","name":"经典磅蛋糕"},{"@type":"ListItem","position":11,"url":"https://bakememo.cn/recipes/classic-cupcake/","name":"基础杯子蛋糕"},{"@type":"ListItem","position":12,"url":"https://bakememo.cn/recipes/american-pancakes/","name":"美式松饼"},{"@type":"ListItem","position":13,"url":"https://bakememo.cn/recipes/marble-pound-cake/","name":"大理石磅蛋糕"},{"@type":"ListItem","position":14,"url":"https://bakememo.cn/recipes/banana-walnut-cake/","name":"香蕉核桃蛋糕"},{"@type":"ListItem","position":15,"url":"https://bakememo.cn/recipes/carrot-walnut-cake/","name":"胡萝卜核桃蛋糕"},{"@type":"ListItem","position":16,"url":"https://bakememo.cn/recipes/brussels-waffles/","name":"布鲁塞尔华夫饼"},{"@type":"ListItem","position":17,"url":"https://bakememo.cn/recipes/french-crepes/","name":"法式可丽饼"},{"@type":"ListItem","position":18,"url":"https://bakememo.cn/recipes/cherry-clafoutis/","name":"樱桃克拉芙缇"},{"@type":"ListItem","position":19,"url":"https://bakememo.cn/recipes/dutch-baby/","name":"荷兰宝贝松饼"},{"@type":"ListItem","position":20,"url":"https://bakememo.cn/recipes/dorayaki/","name":"铜锣烧"},{"@type":"ListItem","position":21,"url":"https://bakememo.cn/recipes/banana-oat-pancake/","name":"香蕉燕麦松饼"},{"@type":"ListItem","position":22,"url":"https://bakememo.cn/recipes/chocolate-chip-cookies/","name":"巧克力碎曲奇"},{"@type":"ListItem","position":23,"url":"https://bakememo.cn/recipes/cranberry-crunch-cookies/","name":"蔓越莓酥脆饼干"},{"@type":"ListItem","position":24,"url":"https://bakememo.cn/recipes/scottish-shortbread/","name":"苏格兰黄油酥饼"},{"@type":"ListItem","position":25,"url":"https://bakememo.cn/recipes/oatmeal-raisin-cookies/","name":"燕麦葡萄干曲奇"},{"@type":"ListItem","position":26,"url":"https://bakememo.cn/recipes/matcha-slice-cookies/","name":"抹茶切片饼干"},{"@type":"ListItem","position":27,"url":"https://bakememo.cn/recipes/peanut-butter-cookies/","name":"花生酱曲奇"},{"@type":"ListItem","position":28,"url":"https://bakememo.cn/recipes/chocolate-crinkle-cookies/","name":"巧克力裂纹曲奇"},{"@type":"ListItem","position":29,"url":"https://bakememo.cn/recipes/double-chocolate-cookies/","name":"双重巧克力曲奇"},{"@type":"ListItem","position":30,"url":"https://bakememo.cn/recipes/chocolate-slice-cookies/","name":"巧克力切片饼干"},{"@type":"ListItem","position":31,"url":"https://bakememo.cn/recipes/thumbprint-jam-cookies/","name":"拇指果酱曲奇"},{"@type":"ListItem","position":32,"url":"https://bakememo.cn/recipes/snowball-cookies/","name":"雪球饼干"},{"@type":"ListItem","position":33,"url":"https://bakememo.cn/recipes/coconut-macaroons/","name":"椰蓉蛋白饼"},{"@type":"ListItem","position":34,"url":"https://bakememo.cn/recipes/rustic-fruit-galette/","name":"法式水果烘饼"},{"@type":"ListItem","position":35,"url":"https://bakememo.cn/recipes/croissant/","name":"可颂牛角包"},{"@type":"ListItem","position":36,"url":"https://bakememo.cn/recipes/choux-a-la-creme/","name":"经典奶油泡芙"},{"@type":"ListItem","position":37,"url":"https://bakememo.cn/recipes/burnt-basque-cheesecake/","name":"巴斯克芝士蛋糕"},{"@type":"ListItem","position":38,"url":"https://bakememo.cn/recipes/bread-pudding/","name":"面包布丁"},{"@type":"ListItem","position":39,"url":"https://bakememo.cn/recipes/french-toast/","name":"法式吐司"},{"@type":"ListItem","position":40,"url":"https://bakememo.cn/recipes/baked-rice-pudding/","name":"烤米布丁"},{"@type":"ListItem","position":41,"url":"https://bakememo.cn/recipes/baked-yogurt/","name":"烤酸奶"},{"@type":"ListItem","position":42,"url":"https://bakememo.cn/recipes/steamed-milk-custard/","name":"牛奶炖蛋"},{"@type":"ListItem","position":43,"url":"https://bakememo.cn/recipes/vanilla-custard-cup/","name":"香草卡仕达杯"},{"@type":"ListItem","position":44,"url":"https://bakememo.cn/recipes/chocolate-custard-cup/","name":"巧克力卡仕达杯"},{"@type":"ListItem","position":45,"url":"https://bakememo.cn/recipes/panna-cotta/","name":"意式奶冻"},{"@type":"ListItem","position":46,"url":"https://bakememo.cn/recipes/coconut-milk-jelly/","name":"椰奶冻"},{"@type":"ListItem","position":47,"url":"https://bakememo.cn/recipes/mango-pudding/","name":"芒果布丁"},{"@type":"ListItem","position":48,"url":"https://bakememo.cn/recipes/no-bake-cheesecake/","name":"冻芝士蛋糕"},{"@type":"ListItem","position":49,"url":"https://bakememo.cn/recipes/matcha-panna-cotta/","name":"抹茶奶冻"},{"@type":"ListItem","position":50,"url":"https://bakememo.cn/recipes/earl-grey-panna-cotta/","name":"伯爵茶奶冻"},{"@type":"ListItem","position":51,"url":"https://bakememo.cn/recipes/almond-tofu/","name":"杏仁豆腐"},{"@type":"ListItem","position":52,"url":"https://bakememo.cn/recipes/papaya-coconut-pudding/","name":"木瓜椰奶冻"},{"@type":"ListItem","position":53,"url":"https://bakememo.cn/recipes/coffee-mousse/","name":"咖啡慕斯"},{"@type":"ListItem","position":54,"url":"https://bakememo.cn/recipes/yogurt-mousse/","name":"酸奶慕斯"},{"@type":"ListItem","position":55,"url":"https://bakememo.cn/recipes/mango-mousse-cup/","name":"芒果慕斯杯"},{"@type":"ListItem","position":56,"url":"https://bakememo.cn/recipes/chestnut-mousse/","name":"栗子慕斯"},{"@type":"ListItem","position":57,"url":"https://bakememo.cn/recipes/coffee-jelly/","name":"咖啡冻"},{"@type":"ListItem","position":58,"url":"https://bakememo.cn/recipes/jasmine-tea-jelly/","name":"茉莉茶冻"},{"@type":"ListItem","position":59,"url":"https://bakememo.cn/recipes/osmanthus-jelly/","name":"桂花糕"},{"@type":"ListItem","position":60,"url":"https://bakememo.cn/recipes/red-bean-yokan/","name":"红豆羊羹"},{"@type":"ListItem","position":61,"url":"https://bakememo.cn/recipes/fresh-orange-jelly/","name":"鲜橙果冻"},{"@type":"ListItem","position":62,"url":"https://bakememo.cn/recipes/coconut-sago-jelly/","name":"椰汁西米冻"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"主页","item":"https://bakememo.cn/"},{"@type":"ListItem","position":2,"name":"食谱","item":"https://bakememo.cn/recipes/"}]}]}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="BakeMemo"><img src="/assets/img/icon.webp" alt="" width="34" height="34">焙可记 <small>BakeMemo</small></a>
+      <nav class="nav-links" aria-label="Main">
+        <a class="hide-s" href="/">主页</a>
+        <a href="/recipes/">食谱</a>
+        <a class="hide-s" href="/calculator/">计算器</a>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/cn/app/id6792324050?pt=129189349&amp;ct=web-rcp-zh-nav&amp;mt=8">免费下载</a>
+      </nav>
+      <details class="lang-menu"><summary aria-label="Language / 语言"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>简体中文</span></summary><div class="lang-list"><a href="/recipes/?lang=zh" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="/zh-hant/recipes/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/en/recipes/?lang=en" lang="en" hreflang="en">English</a><a href="/ja/recipes/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/recipes/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/de/recipes/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/fr/recipes/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/es/recipes/?lang=es" lang="es" hreflang="es">Español</a><a href="/ru/recipes/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/it/recipes/?lang=it" lang="it" hreflang="it">Italiano</a><a href="/pt-br/recipes/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/nl/recipes/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pl/recipes/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/tr/recipes/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/recipes/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/vi/recipes/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/th/recipes/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/id/recipes/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/sv/recipes/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/da/recipes/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/nb/recipes/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/uk/recipes/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/cs/recipes/?lang=cs" lang="cs" hreflang="cs">Čeština</a></div></details>
+    </div>
+  </header>
+
+  <main class="wrap help guide">
+    <article class="rc-hub">
+      <section class="help-hero">
+        <p class="eyebrow">BakeMemo · 食谱</p>
+        <h1>免费烘焙食谱</h1>
+      </section>
+      <section class="answer" aria-label="速览">
+        <p class="a"><strong>焙可记 App 内置的 62 道免费食谱：面包、蛋糕、饼干和甜点。每道都按克数给出配方，面包附烘焙百分比；每一步都写了「做到什么样」和「最容易错在哪」。</strong></p>
+        <p class="src">来源：焙可记 App 内置食谱库（免费食谱）。</p>
+      </section>
+      <h2>面包与发酵面团</h2>
+      <ul class="rc-list"><li><a href="/recipes/no-knead-rustic-boule/"><b>免揉乡村欧包</b><span>高水合免揉，铸铁锅扣出脆壳大气孔</span></a></li><li><a href="/recipes/whole-wheat-rustic-boule/"><b>乡村全麦圆包</b><span>一半全麦，麦香扎实，新手友好</span></a></li><li><a href="/recipes/butter-dinner-rolls/"><b>黄油软餐包</b><span>一掰即开、奶香松软的小圆包。入门级浓配，几乎不会失败</span></a></li><li><a href="/recipes/classic-focaccia/"><b>经典佛卡夏</b><span>橄榄油浸透，戳坑撒海盐迷迭香</span></a></li><li><a href="/recipes/pita-bread/"><b>中东皮塔口袋饼</b><span>高温鼓成空心口袋，30分钟出炉</span></a></li><li><a href="/recipes/naan/"><b>印度馕</b><span>酸奶让它柔软有嚼劲，平底锅煎出焦斑气泡，刷黄油蒜香四溢</span></a></li><li><a href="/recipes/steamed-buns-mantou/"><b>基础馒头</b><span>白胖松软、麦香清甜的中式主食。蒸制不上色，关键在揉透和二发</span></a></li><li><a href="/recipes/whole-wheat-sandwich-bread/"><b>全麦三明治吐司</b><span>全麦方包也松软，三明治刚好</span></a></li><li><a href="/recipes/burger-buns/"><b>美式汉堡包胚</b><span>柔软微甜圆包，撑得住肉饼酱汁</span></a></li></ul>
+      <h2>蛋糕与面糊</h2>
+      <ul class="rc-list"><li><a href="/recipes/classic-pound-cake/"><b>经典磅蛋糕</b><span>黄油糖蛋粉各等份，外酥内润</span></a></li><li><a href="/recipes/classic-cupcake/"><b>基础杯子蛋糕</b><span>缩小版磅蛋糕，纸杯一口一个</span></a></li><li><a href="/recipes/american-pancakes/"><b>美式松饼</b><span>泡打粉厚松饼，淋枫糖浆的周末</span></a></li><li><a href="/recipes/marble-pound-cake/"><b>大理石磅蛋糕</b><span>可可糊与黄面糊交替，每一刀不同纹路</span></a></li><li><a href="/recipes/banana-walnut-cake/"><b>香蕉核桃蛋糕</b><span>熟透香蕉打底，植物油搅拌法不用打发</span></a></li><li><a href="/recipes/carrot-walnut-cake/"><b>胡萝卜核桃蛋糕</b><span>胡萝卜丝自带湿润，肉桂核桃增香</span></a></li><li><a href="/recipes/brussels-waffles/"><b>布鲁塞尔华夫饼</b><span>酵母华夫外脆内软，珍珠糖化成焦糖粒</span></a></li><li><a href="/recipes/french-crepes/"><b>法式可丽饼</b><span>薄如纸有韧劲，配巧克力酱或柠檬糖</span></a></li><li><a href="/recipes/cherry-clafoutis/"><b>樱桃克拉芙缇</b><span>樱桃铺底倒稀面糊，介于布丁蛋糕之间</span></a></li><li><a href="/recipes/dutch-baby/"><b>荷兰宝贝松饼</b><span>稀面糊倒滚烫铁锅，高温冲出金色巨浪</span></a></li><li><a href="/recipes/dorayaki/"><b>铜锣烧</b><span>蜂蜜面糊烙蜜色圆饼夹红豆沙</span></a></li><li><a href="/recipes/banana-oat-pancake/"><b>香蕉燕麦松饼</b><span>熟香蕉出甜燕麦出香，低负担早餐</span></a></li></ul>
+      <h2>饼干与挞派</h2>
+      <ul class="rc-list"><li><a href="/recipes/chocolate-chip-cookies/"><b>巧克力碎曲奇</b><span>美式经典软曲奇。黄油红糖打底，嵌满半融化巧克力碎，外脆内软</span></a></li><li><a href="/recipes/cranberry-crunch-cookies/"><b>蔓越莓酥脆饼干</b><span>整条冷藏切片，蔓越莓酸甜酥脆</span></a></li><li><a href="/recipes/scottish-shortbread/"><b>苏格兰黄油酥饼</b><span>糖油面1:2:3，纯粹黄油酥香</span></a></li><li><a href="/recipes/oatmeal-raisin-cookies/"><b>燕麦葡萄干曲奇</b><span>燕麦葡萄干曲奇，有嚼劲麦香足</span></a></li><li><a href="/recipes/matcha-slice-cookies/"><b>抹茶切片饼干</b><span>抹茶冷藏切片，微苦平衡黄油甜</span></a></li><li><a href="/recipes/peanut-butter-cookies/"><b>花生酱曲奇</b><span>花生酱曲奇，叉子压十字纹，咸甜交织</span></a></li><li><a href="/recipes/chocolate-crinkle-cookies/"><b>巧克力裂纹曲奇</b><span>可可面团滚糖粉，烤出白色裂纹</span></a></li><li><a href="/recipes/double-chocolate-cookies/"><b>双重巧克力曲奇</b><span>可可面团嵌黑巧碎，双倍浓郁</span></a></li><li><a href="/recipes/chocolate-slice-cookies/"><b>巧克力切片饼干</b><span>可可面团冷藏切片，平整酥脆</span></a></li><li><a href="/recipes/thumbprint-jam-cookies/"><b>拇指果酱曲奇</b><span>黄油酥团压凹填果酱，酸甜搭档</span></a></li><li><a href="/recipes/snowball-cookies/"><b>雪球饼干</b><span>核桃入黄油酥，趁热滚糖粉雪白</span></a></li><li><a href="/recipes/coconut-macaroons/"><b>椰蓉蛋白饼</b><span>椰蓉蛋白糖三样极简，外酥内软</span></a></li><li><a href="/recipes/rustic-fruit-galette/"><b>法式水果烘饼</b><span>免模具免盲烤，手折水果派自由感</span></a></li></ul>
+      <h2>起酥类</h2>
+      <ul class="rc-list"><li><a href="/recipes/croissant/"><b>可颂牛角包</b><span>裹油开酥27层，耐心和低温换千层</span></a></li></ul>
+      <h2>泡芙类</h2>
+      <ul class="rc-list"><li><a href="/recipes/choux-a-la-creme/"><b>经典奶油泡芙</b><span>空心泡芙肚里填奶油，一口噗嗤</span></a></li></ul>
+      <h2>烤布丁与芝士蛋糕</h2>
+      <ul class="rc-list"><li><a href="/recipes/burnt-basque-cheesecake/"><b>巴斯克芝士蛋糕</b><span>西班牙名物，表焦里嫩零失败</span></a></li><li><a href="/recipes/bread-pudding/"><b>面包布丁</b><span>隔夜面包吸蛋奶烤到蓬松金黄</span></a></li><li><a href="/recipes/french-toast/"><b>法式吐司</b><span>厚吐司吸蛋奶肉桂，黄油煎到金黄</span></a></li><li><a href="/recipes/baked-rice-pudding/"><b>烤米布丁</b><span>生米牛奶慢烤两小时，顶上一层焦香奶皮</span></a></li><li><a href="/recipes/baked-yogurt/"><b>烤酸奶</b><span>酸奶奶油炼乳三样水浴烤，微酸布丁</span></a></li><li><a href="/recipes/steamed-milk-custard/"><b>牛奶炖蛋</b><span>蛋奶蒸出镜面嫩羹，广式糖水经典</span></a></li><li><a href="/recipes/vanilla-custard-cup/"><b>香草卡仕达杯</b><span>蛋黄玉米淀粉煮成浓滑卡仕达，冷藏像布丁</span></a></li><li><a href="/recipes/chocolate-custard-cup/"><b>巧克力卡仕达杯</b><span>热卡仕达融入黑巧，丝滑免烤布丁</span></a></li></ul>
+      <h2>免烤冷藏甜点</h2>
+      <ul class="rc-list"><li><a href="/recipes/panna-cotta/"><b>意式奶冻</b><span>牛奶、鲜奶油和吉利丁的简单冷凝固。丝滑不腻，配水果酱汁一绝</span></a></li><li><a href="/recipes/coconut-milk-jelly/"><b>椰奶冻</b><span>椰浆牛奶凝成Q弹清爽小方</span></a></li><li><a href="/recipes/mango-pudding/"><b>芒果布丁</b><span>芒果加奶凝成橙黄果香，港式常青款</span></a></li><li><a href="/recipes/no-bake-cheesecake/"><b>冻芝士蛋糕</b><span>吉利丁免烤版芝士蛋糕，冷藏轻盈</span></a></li><li><a href="/recipes/matcha-panna-cotta/"><b>抹茶奶冻</b><span>抹茶奶冻碧绿柔滑，配红豆日式</span></a></li><li><a href="/recipes/earl-grey-panna-cotta/"><b>伯爵茶奶冻</b><span>伯爵茶浸奶取香，佛手柑香的丝滑奶冻</span></a></li><li><a href="/recipes/almond-tofu/"><b>杏仁豆腐</b><span>杏仁奶冻泡冰糖水，清爽消暑</span></a></li><li><a href="/recipes/papaya-coconut-pudding/"><b>木瓜椰奶冻</b><span>椰浆奶冻嵌木瓜丁，热带果香配椰香</span></a></li><li><a href="/recipes/coffee-mousse/"><b>咖啡慕斯</b><span>浓缩咖啡裹进奶油，勺子吃的拿铁</span></a></li><li><a href="/recipes/yogurt-mousse/"><b>酸奶慕斯</b><span>酸奶替一半奶油微酸解腻，入门首选</span></a></li><li><a href="/recipes/mango-mousse-cup/"><b>芒果慕斯杯</b><span>芒果泥打底果冻封顶，双层口感</span></a></li><li><a href="/recipes/chestnut-mousse/"><b>栗子慕斯</b><span>栗子泥绵密甜香，加朗姆酒秋冬限定</span></a></li><li><a href="/recipes/coffee-jelly/"><b>咖啡冻</b><span>微苦咖啡冻切块淋奶油，日式喫茶店</span></a></li><li><a href="/recipes/jasmine-tea-jelly/"><b>茉莉茶冻</b><span>茉莉花茶现泡现凝，花香配蜂蜜</span></a></li><li><a href="/recipes/osmanthus-jelly/"><b>桂花糕</b><span>琼脂凝出透亮桂花糕，冰糖清甜</span></a></li><li><a href="/recipes/red-bean-yokan/"><b>红豆羊羹</b><span>红豆沙加琼脂熬成致密深红，配茶刚好</span></a></li><li><a href="/recipes/fresh-orange-jelly/"><b>鲜橙果冻</b><span>鲜榨橙汁低温融胶，装回橙壳宴客</span></a></li><li><a href="/recipes/coconut-sago-jelly/"><b>椰汁西米冻</b><span>西米嵌椰奶冻里，冰过暑气全消</span></a></li></ul>
+      <section class="inline-cta">
+        <h3>这道食谱就在焙可记里</h3>
+        <p>在焙可记里打开这道食谱，可以按目标重量缩放、照步骤计时，烤完记下结果；下一炉只改一个变量，再对比两次的评分。iPhone、iPad 和 Mac 可用，免费开始。</p>
+        <a class="btn btn-primary" href="https://apps.apple.com/cn/app/id6792324050?pt=129189349&amp;ct=web-rcp-zh-hub&amp;mt=8">App Store</a>
+      </section>
+      <p class="qa-meta">作者：Jiahui Xu（焙可记开发者）· 配方取自焙可记内置食谱 · 更新于 2026-12-10</p>
+    </article>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 Jiahui Xu · BakeMemo</span>
+      <a href="/">主页</a>
+      <a href="/recipes/">全部食谱</a>
+      <a href="/calculator/">烘焙百分比计算器</a>
+      <a href="/bakememo/support/">帮助</a>
+      <a href="/bakememo/privacy/">Privacy</a>
+      <a class="sp" href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2026075524号</a>
+      <nav class="langs" aria-label="Language"><a href="/recipes/?lang=zh" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a><a href="/zh-hant/recipes/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/en/recipes/?lang=en" lang="en" hreflang="en">English</a><a href="/ja/recipes/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/recipes/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/de/recipes/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/fr/recipes/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/es/recipes/?lang=es" lang="es" hreflang="es">Español</a><a href="/ru/recipes/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/it/recipes/?lang=it" lang="it" hreflang="it">Italiano</a><a href="/pt-br/recipes/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/nl/recipes/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pl/recipes/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/tr/recipes/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/ar/recipes/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/vi/recipes/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/th/recipes/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/id/recipes/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/sv/recipes/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/da/recipes/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/nb/recipes/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/uk/recipes/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/cs/recipes/?lang=cs" lang="cs" hreflang="cs">Čeština</a></nav>
+    </div>
+  </footer>
+
+  <div class="dock" role="complementary" aria-label="Download">
+    <img src="/assets/img/icon.webp" alt="" width="40" height="40">
+    <div class="t"><b>BakeMemo</b><span>iPhone · iPad · Mac</span></div>
+    <a class="btn btn-primary" href="https://apps.apple.com/cn/app/id6792324050?pt=129189349&amp;ct=web-rcp-zh-dock&amp;mt=8">App Store</a>
+  </div>
+<script src="/assets/a.js" defer></script>
+</body>
+</html>

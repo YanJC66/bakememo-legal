@@ -1,6 +1,12 @@
 /* bakememo.cn 语言：按系统语言打开对应版本，没有就用英文；爬虫不跳转。
-   页脚语言链接带 ?lang=xx，点过之后记住（localStorage "bm-lang"），以后优先用它。 */
+   右上角语言菜单 / 页脚语言链接带 ?lang=xx，点过之后记住（localStorage "bm-lang2"），以后优先用它。
+   旧版页头按钮存的 "bm-lang" 一律清掉（2026-12-10：它把中文系统的人锁在英文版）。 */
 (function () {
+  document.addEventListener("click", function (e) {
+    var open = document.querySelectorAll("details.lang-menu[open]");
+    for (var k = 0; k < open.length; k++) if (!open[k].contains(e.target)) open[k].removeAttribute("open");
+  });
+  try { localStorage.removeItem("bm-lang"); } catch (e) {}
   if (/bot|crawl|spider|slurp|mediapartners|google|baidu|bing|yandex|sogou|360spider|bytespider|petalbot|gptbot|claudebot|perplexitybot|oai-searchbot|applebot|duckduck/i.test(navigator.userAgent || "")) return;
   var alts = {}, xdef = null, links = document.querySelectorAll('link[rel="alternate"][hreflang]');
   for (var i = 0; i < links.length; i++) {
@@ -22,8 +28,8 @@
   }
   var m = location.search.match(/[?&]lang=([a-z-]+)/i), pref = null;
   try {
-    if (m) localStorage.setItem("bm-lang", m[1].toLowerCase());
-    pref = localStorage.getItem("bm-lang");
+    if (m) localStorage.setItem("bm-lang2", m[1].toLowerCase());
+    pref = localStorage.getItem("bm-lang2");
   } catch (e) {}
   if (m) return;  /* an explicit choice: stay on the page the link opened */
   var key = pick(pref), ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];

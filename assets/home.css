@@ -291,3 +291,15 @@ a { color: var(--brand); text-underline-offset: 3px; }
 /* 多语言主页 · 语言列表 */
 .langs { display: flex; flex-wrap: wrap; gap: 6px 16px; width: 100%; }
 .langs a[aria-current] { color: var(--ink); text-decoration: none; }
+
+/* 右上角语言菜单（lang_auto.py） */
+.lang-menu { position: relative; margin-left: 4px; }
+.lang-menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 5px; font-size: 14px; color: var(--ink-2); padding: 6px 8px; border-radius: 8px; white-space: nowrap; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary:hover, .lang-menu[open] summary { color: var(--brand); background: rgba(0,0,0,.04); }
+.lang-list { position: absolute; right: 0; top: calc(100% + 6px); z-index: 50; background: var(--paper, #fff); border: 1px solid var(--line, #e5ded3); border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.12); padding: 8px; display: grid; grid-template-columns: repeat(2, minmax(120px, 1fr)); gap: 2px; max-height: 70vh; overflow: auto; }
+.lang-list a { display: block; padding: 7px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: 14px; }
+.lang-list a:hover { background: rgba(0,0,0,.05); color: var(--brand); }
+.lang-list a[aria-current] { color: var(--ink); font-weight: 600; }
+[dir="rtl"] .lang-list { right: auto; left: 0; }
+@media (max-width: 640px) { .lang-menu summary span { display: none; } .lang-list { grid-template-columns: 1fr 1fr; width: min(78vw, 300px); } }
