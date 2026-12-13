@@ -5,8 +5,8 @@
   var E = 'https://stats.bakememo.cn/api/hit';
   function send(k) {
     try {
-      var u = (location.search.match(/[?&]utm_source=([^&]*)/) || [])[1] || '';
-      var b = JSON.stringify({ k: k, p: location.pathname, r: document.referrer, u: decodeURIComponent(u) });
+      var u = new URLSearchParams(location.search).get('utm_source') || '';
+      var b = JSON.stringify({ k: k, p: location.pathname, r: document.referrer ? new URL(document.referrer).origin : '', u: /^[a-z0-9._-]{1,64}$/i.test(u) ? u : '' });
       if (navigator.sendBeacon) navigator.sendBeacon(E, new Blob([b], { type: 'text/plain' }));
       else fetch(E, { method: 'POST', body: b, keepalive: true, mode: 'cors' });
     } catch (e) {}

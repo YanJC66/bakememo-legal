@@ -11,13 +11,30 @@
   <meta name="description" content="무료 반죽 온도 계산기. 목표 반죽 온도, 실온, 밀가루 온도, 반죽할 때 오르는 온도(르방을 쓰면 르방 온도까지)를 입력하면 쓸 물 온도를 알려 줘요. 계산은 브라우저 안에서만 해요.">
   <meta name="apple-itunes-app" content="app-id=6792324050">
   <link rel="canonical" href="https://bakememo.cn/ko/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="ar" href="https://bakememo.cn/ar/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="cs" href="https://bakememo.cn/cs/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="da" href="https://bakememo.cn/da/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="de" href="https://bakememo.cn/de/dough-temperature-calculator/">
   <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/dough-temperature-calculator/">
   <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/dough-temperature-calculator/">
-  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="fr" href="https://bakememo.cn/fr/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="id" href="https://bakememo.cn/id/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="it" href="https://bakememo.cn/it/dough-temperature-calculator/">
   <link rel="alternate" hreflang="ja" href="https://bakememo.cn/ja/dough-temperature-calculator/">
   <link rel="alternate" hreflang="ko" href="https://bakememo.cn/ko/dough-temperature-calculator/">
-  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/dough-temperature-calculator/">
-  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="nb" href="https://bakememo.cn/nb/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="nl" href="https://bakememo.cn/nl/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="pl" href="https://bakememo.cn/pl/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://bakememo.cn/pt-br/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="ru" href="https://bakememo.cn/ru/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="sv" href="https://bakememo.cn/sv/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="th" href="https://bakememo.cn/th/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="tr" href="https://bakememo.cn/tr/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="uk" href="https://bakememo.cn/uk/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="vi" href="https://bakememo.cn/vi/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/dough-temperature-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/en/dough-temperature-calculator/">
   <script src="/assets/lang.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
@@ -63,7 +80,7 @@
     @media (max-width: 640px) { .calc-opts.three { grid-template-columns: 1fr; } .calc.rows .calc-row { grid-template-columns: 1fr 1fr 2.2em; grid-template-areas: "name name del" "g sc sc"; } .calc.rows .calc-row .c-name { grid-area: name; } .calc.rows .calc-row .c-g { grid-area: g; } .calc.rows .calc-row .c-sc { grid-area: sc; text-align: left; align-self: end; padding-bottom: 10px; } .calc.rows .calc-row .del { grid-area: del; } }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"ko","url":"https://bakememo.cn/ko/dough-temperature-calculator/","name":"반죽 온도 계산기","description":"무료 반죽 온도 계산기. 목표 반죽 온도, 실온, 밀가루 온도, 반죽할 때 오르는 온도(르방을 쓰면 르방 온도까지)를 입력하면 쓸 물 온도를 알려 줘요. 계산은 브라우저 안에서만 해요.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bakememo.cn/ko/"},{"@type":"ListItem","position":2,"name":"반죽 온도 계산기","item":"https://bakememo.cn/ko/dough-temperature-calculator/"}]}]}</script>
-</head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -71,9 +88,9 @@
       <nav class="nav-links" aria-label="Main">
         <a href="/ko/">홈</a>
         <a href="/bakememo/support/#en">도움말</a>
-        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-ddt-ko-nav&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993">App Store</a>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-tools&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993">App Store</a>
       </nav>
-      <details class="lang-menu"><summary aria-label="Language / 语言"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>한국어</span></summary><div class="lang-list"><a href="/dough-temperature-calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/dough-temperature-calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/zh-hant/dough-temperature-calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/ja/dough-temperature-calculator/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/dough-temperature-calculator/?lang=ko" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="/es/dough-temperature-calculator/?lang=es" lang="es" hreflang="es">Español</a></div></details>
+      <details class="lang-menu"><summary aria-label="Language / 语言"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>한국어</span></summary><div class="lang-list"><a href="/ar/dough-temperature-calculator/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/cs/dough-temperature-calculator/?lang=cs" lang="cs" hreflang="cs">Čeština</a><a href="/da/dough-temperature-calculator/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/de/dough-temperature-calculator/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/dough-temperature-calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/dough-temperature-calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/es/dough-temperature-calculator/?lang=es" lang="es" hreflang="es">Español</a><a href="/fr/dough-temperature-calculator/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/id/dough-temperature-calculator/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/it/dough-temperature-calculator/?lang=it" lang="it" hreflang="it">Italiano</a><a href="/ja/dough-temperature-calculator/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/dough-temperature-calculator/?lang=ko" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="/nb/dough-temperature-calculator/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/nl/dough-temperature-calculator/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pl/dough-temperature-calculator/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/pt-br/dough-temperature-calculator/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/ru/dough-temperature-calculator/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/sv/dough-temperature-calculator/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/th/dough-temperature-calculator/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/tr/dough-temperature-calculator/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/uk/dough-temperature-calculator/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/vi/dough-temperature-calculator/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/zh-hant/dough-temperature-calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div></details>
     </div>
   </header>
 
@@ -96,7 +113,7 @@
         <dl class="calc-sum auto">
           <div><dt>쓸 물 온도</dt><dd id="o-water">–</dd></div>
           <div><dt>항목 수</dt><dd id="o-n">–</dd></div>
-        </dl>
+        </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">결과 복사</button><button type="button" data-action="share">링크 공유</button><button type="button" data-action="print">인쇄</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
       <noscript><p class="note">계산기를 쓰려면 JavaScript가 필요해요. 아래 공식으로 직접 계산할 수도 있어요.</p></noscript>
       <p class="note">모든 계산은 브라우저 안에서 하며 전송하거나 저장하지 않아요. 기본 예시는 스트레이트법: 25 × 3 − (22 + 22 + 6) = 25°C. 르방 온도에 24를 넣으면 25 × 4 − 74 = 26°C예요. 온도는 모두 섭씨로 입력하세요.</p>
@@ -113,11 +130,11 @@
       <section class="inline-cta">
         <h3>반죽 온도를 그 굽기와 함께 기록</h3>
         <p>BakeMemo의 굽기 후 복기는 기록한 반죽 온도, 1차 발효 부피, 시간을 바탕으로 다음 굽기에 해 볼 변화 하나를 제안하고, 그 대신 무엇이 달라지는지도 보여 줘요. 가능한 방향을 알려 줄 뿐 원인을 단정하지 않아요. 레시피 62개와 처음 3번의 굽기는 무료이고, 가입도 필요 없어요.</p>
-        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-ddt-ko-inline&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993"><span class="two"><small>다운로드</small>App Store</span></a>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-tools&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993"><span class="two"><small>다운로드</small>App Store</span></a>
       </section>
       <nav class="related tools" aria-label="다른 베이킹 도구"><h2>다른 베이킹 도구</h2><ul><li><a href="/ko/calculator/">베이커스 퍼센트 계산기</a></li><li><a href="/ko/starter-calculator/">르방 먹이 비율 계산기</a></li><li><a href="/ko/recipe-scaler/">레시피 분량 환산기</a></li><li><a href="/ko/pan-calculator/">케이크 틀 환산 계산기</a></li><li><a href="/ko/tools/">베이킹 계산기 전체</a></li></ul></nav>
     </article>
-  </main>
+  <!--bm:start--><nav class="bm-links"><a href="/ko/print/bake-log/">빵과 과자를 위한 베이킹 기록장 · 기록지</a><a href="/ko/tools/">베이킹 계산기</a><a href="/ko/qa/">베이킹 질문</a></nav><!--bm:end--></main>
 
   <footer class="foot">
     <div class="wrap">
@@ -128,14 +145,14 @@
       <a href="/bakememo/support/#en">도움말</a>
       <a href="/bakememo/privacy/#en">개인정보 처리방침</a>
       <a class="sp" href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2026075524号</a>
-      <nav class="langs" aria-label="Language"><a href="/dough-temperature-calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/dough-temperature-calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/zh-hant/dough-temperature-calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/ja/dough-temperature-calculator/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/dough-temperature-calculator/?lang=ko" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="/es/dough-temperature-calculator/?lang=es" lang="es" hreflang="es">Español</a></nav>
+      <nav class="langs" aria-label="Language"><a href="/ar/dough-temperature-calculator/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/cs/dough-temperature-calculator/?lang=cs" lang="cs" hreflang="cs">Čeština</a><a href="/da/dough-temperature-calculator/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/de/dough-temperature-calculator/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/dough-temperature-calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/dough-temperature-calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/es/dough-temperature-calculator/?lang=es" lang="es" hreflang="es">Español</a><a href="/fr/dough-temperature-calculator/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/id/dough-temperature-calculator/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/it/dough-temperature-calculator/?lang=it" lang="it" hreflang="it">Italiano</a><a href="/ja/dough-temperature-calculator/?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="/ko/dough-temperature-calculator/?lang=ko" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="/nb/dough-temperature-calculator/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/nl/dough-temperature-calculator/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pl/dough-temperature-calculator/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/pt-br/dough-temperature-calculator/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/ru/dough-temperature-calculator/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/sv/dough-temperature-calculator/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/th/dough-temperature-calculator/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/tr/dough-temperature-calculator/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/uk/dough-temperature-calculator/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/vi/dough-temperature-calculator/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/zh-hant/dough-temperature-calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></nav>
     </div>
   </footer>
 
   <div class="dock" role="complementary" aria-label="App Store">
     <img src="/assets/img/icon.webp" alt="BakeMemo" width="40" height="40">
     <div class="t"><b>BakeMemo</b><span>무료 · 다음에 해 볼 것 하나</span></div>
-    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-ddt-ko-dock&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993">App Store</a>
+    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-tools&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993">App Store</a>
   </div>
   <script>
     /* 只在本页计算，不发送、不保存任何数据。 */

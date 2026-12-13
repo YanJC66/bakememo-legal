@@ -31,9 +31,26 @@
     if (m) localStorage.setItem("bm-lang2", m[1].toLowerCase());
     pref = localStorage.getItem("bm-lang2");
   } catch (e) {}
+  document.addEventListener("DOMContentLoaded",function(){
+    var src=new URLSearchParams(location.search);
+    document.querySelectorAll('a[hreflang][href*="?lang="]').forEach(function(a){
+      var to=new URL(a.href);
+      ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){
+        if(src.has(k))to.searchParams.set(k,src.get(k));
+      });
+      a.href=to.href;
+    });
+  });
   if (m) return;  /* an explicit choice: stay on the page the link opened */
   var key = pick(pref), ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
   for (var j = 0; !key && j < ls.length; j++) key = pick(ls[j]);
   var dest = key ? alts[key] : (alts.en || xdef);
-  if (dest && dest !== location.pathname) location.replace(dest + location.hash);
+  if (dest && dest !== location.pathname) {
+    var to = new URL(dest, location.origin);
+    var src = new URLSearchParams(location.search);
+    ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){
+      if(src.has(k)) to.searchParams.set(k,src.get(k));
+    });
+    location.replace(to.pathname + to.search + location.hash);
+  }
 })();

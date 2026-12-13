@@ -11,13 +11,30 @@
   <meta name="description" content="無料のケーキ型換算ツール。元の型と新しい型のサイズ（丸型は直径、角型は縦横）を入れると、底面積から配合の倍率を出し、材料のグラムも換算します。計算はブラウザ内だけで行います。">
   <meta name="apple-itunes-app" content="app-id=6792324050">
   <link rel="canonical" href="https://bakememo.cn/ja/pan-calculator/">
-  <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/pan-calculator/">
+  <link rel="alternate" hreflang="ar" href="https://bakememo.cn/ar/pan-calculator/">
+  <link rel="alternate" hreflang="cs" href="https://bakememo.cn/cs/pan-calculator/">
+  <link rel="alternate" hreflang="da" href="https://bakememo.cn/da/pan-calculator/">
+  <link rel="alternate" hreflang="de" href="https://bakememo.cn/de/pan-calculator/">
   <link rel="alternate" hreflang="en" href="https://bakememo.cn/en/pan-calculator/">
-  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/pan-calculator/">
+  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/pan-calculator/">
+  <link rel="alternate" hreflang="fr" href="https://bakememo.cn/fr/pan-calculator/">
+  <link rel="alternate" hreflang="id" href="https://bakememo.cn/id/pan-calculator/">
+  <link rel="alternate" hreflang="it" href="https://bakememo.cn/it/pan-calculator/">
   <link rel="alternate" hreflang="ja" href="https://bakememo.cn/ja/pan-calculator/">
   <link rel="alternate" hreflang="ko" href="https://bakememo.cn/ko/pan-calculator/">
-  <link rel="alternate" hreflang="es" href="https://bakememo.cn/es/pan-calculator/">
-  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/pan-calculator/">
+  <link rel="alternate" hreflang="nb" href="https://bakememo.cn/nb/pan-calculator/">
+  <link rel="alternate" hreflang="nl" href="https://bakememo.cn/nl/pan-calculator/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://bakememo.cn/pan-calculator/">
+  <link rel="alternate" hreflang="pl" href="https://bakememo.cn/pl/pan-calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://bakememo.cn/pt-br/pan-calculator/">
+  <link rel="alternate" hreflang="ru" href="https://bakememo.cn/ru/pan-calculator/">
+  <link rel="alternate" hreflang="sv" href="https://bakememo.cn/sv/pan-calculator/">
+  <link rel="alternate" hreflang="th" href="https://bakememo.cn/th/pan-calculator/">
+  <link rel="alternate" hreflang="tr" href="https://bakememo.cn/tr/pan-calculator/">
+  <link rel="alternate" hreflang="uk" href="https://bakememo.cn/uk/pan-calculator/">
+  <link rel="alternate" hreflang="vi" href="https://bakememo.cn/vi/pan-calculator/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://bakememo.cn/zh-hant/pan-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://bakememo.cn/en/pan-calculator/">
   <script src="/assets/lang.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
@@ -63,7 +80,7 @@
     @media (max-width: 640px) { .calc-opts.three { grid-template-columns: 1fr; } .calc.rows .calc-row { grid-template-columns: 1fr 1fr 2.2em; grid-template-areas: "name name del" "g sc sc"; } .calc.rows .calc-row .c-name { grid-area: name; } .calc.rows .calc-row .c-g { grid-area: g; } .calc.rows .calc-row .c-sc { grid-area: sc; text-align: left; align-self: end; padding-bottom: 10px; } .calc.rows .calc-row .del { grid-area: del; } }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"ja","url":"https://bakememo.cn/ja/pan-calculator/","name":"ケーキ型の換算計算","description":"無料のケーキ型換算ツール。元の型と新しい型のサイズ（丸型は直径、角型は縦横）を入れると、底面積から配合の倍率を出し、材料のグラムも換算します。計算はブラウザ内だけで行います。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://bakememo.cn/ja/"},{"@type":"ListItem","position":2,"name":"ケーキ型の換算計算","item":"https://bakememo.cn/ja/pan-calculator/"}]}]}</script>
-</head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -71,9 +88,9 @@
       <nav class="nav-links" aria-label="Main">
         <a href="/ja/">ホーム</a>
         <a href="/bakememo/support/#en">ヘルプ</a>
-        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-pan-ja-nav&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993">App Store</a>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-tools&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993">App Store</a>
       </nav>
-      <details class="lang-menu"><summary aria-label="Language / 语言"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>日本語</span></summary><div class="lang-list"><a href="/pan-calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/pan-calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/zh-hant/pan-calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/ja/pan-calculator/?lang=ja" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="/ko/pan-calculator/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/es/pan-calculator/?lang=es" lang="es" hreflang="es">Español</a></div></details>
+      <details class="lang-menu"><summary aria-label="Language / 语言"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>日本語</span></summary><div class="lang-list"><a href="/ar/pan-calculator/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/cs/pan-calculator/?lang=cs" lang="cs" hreflang="cs">Čeština</a><a href="/da/pan-calculator/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/de/pan-calculator/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/en/pan-calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/es/pan-calculator/?lang=es" lang="es" hreflang="es">Español</a><a href="/fr/pan-calculator/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/id/pan-calculator/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/it/pan-calculator/?lang=it" lang="it" hreflang="it">Italiano</a><a href="/ja/pan-calculator/?lang=ja" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="/ko/pan-calculator/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/nb/pan-calculator/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/nl/pan-calculator/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pan-calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/pl/pan-calculator/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/pt-br/pan-calculator/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/ru/pan-calculator/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/sv/pan-calculator/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/th/pan-calculator/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/tr/pan-calculator/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/uk/pan-calculator/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/vi/pan-calculator/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/zh-hant/pan-calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div></details>
     </div>
   </header>
 
@@ -100,7 +117,7 @@
           <div><dt>新しい型の底面積</dt><dd id="o-a2">–</dd></div>
           <div><dt>配合の倍率</dt><dd id="o-f">–</dd></div>
           <div><dt>換算後の量</dt><dd id="o-conv">–</dd></div>
-        </dl>
+        </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">結果をコピー</button><button type="button" data-action="share">リンクを共有</button><button type="button" data-action="print">印刷</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
       <noscript><p class="note">計算ツールには JavaScript が必要です。下の式で手計算もできます。</p></noscript>
       <p class="note">計算はすべてブラウザ内で行い、送信も保存もしません。初期値の例：直径 15 の丸型から直径 20 の丸型へ。2 つの型は同じ単位（どちらも cm か、どちらもインチ）で入れてください。</p>
@@ -117,11 +134,11 @@
       <section class="inline-cta">
         <h3>換算した配合を、自分の版として残す</h3>
         <p>BakeMemo の配合表は、目標の総重量を決めるとすべての材料を一度に換算し、元に戻すこともできます。焼いた記録を残せば、次はその版から続けて調整できます。62 のレシピと最初の 3 回の記録は無料、登録も不要です。</p>
-        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-pan-ja-inline&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993"><span class="two"><small>ダウンロード</small>App Store</span></a>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-tools&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993"><span class="two"><small>ダウンロード</small>App Store</span></a>
       </section>
       <nav class="related tools" aria-label="ほかの計算ツール"><h2>ほかの計算ツール</h2><ul><li><a href="/ja/calculator/">ベーカーズパーセント計算</a></li><li><a href="/ja/dough-temperature-calculator/">生地温度の計算</a></li><li><a href="/ja/starter-calculator/">サワー種のえさやり計算</a></li><li><a href="/ja/recipe-scaler/">レシピの分量換算</a></li><li><a href="/ja/tools/">計算ツール一覧</a></li></ul></nav>
     </article>
-  </main>
+  <!--bm:start--><nav class="bm-links"><a href="/ja/print/bake-log/">パンとお菓子のベーキング記録 · 記録シート</a><a href="/ja/tools/">製菓・製パン計算ツール</a><a href="/ja/qa/">パン作りの疑問</a></nav><!--bm:end--></main>
 
   <footer class="foot">
     <div class="wrap">
@@ -132,14 +149,14 @@
       <a href="/bakememo/support/#en">ヘルプ</a>
       <a href="/bakememo/privacy/#en">プライバシーポリシー</a>
       <a class="sp" href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2026075524号</a>
-      <nav class="langs" aria-label="Language"><a href="/pan-calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/pan-calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/zh-hant/pan-calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/ja/pan-calculator/?lang=ja" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="/ko/pan-calculator/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/es/pan-calculator/?lang=es" lang="es" hreflang="es">Español</a></nav>
+      <nav class="langs" aria-label="Language"><a href="/ar/pan-calculator/?lang=ar" lang="ar" hreflang="ar">العربية</a><a href="/cs/pan-calculator/?lang=cs" lang="cs" hreflang="cs">Čeština</a><a href="/da/pan-calculator/?lang=da" lang="da" hreflang="da">Dansk</a><a href="/de/pan-calculator/?lang=de" lang="de" hreflang="de">Deutsch</a><a href="/en/pan-calculator/?lang=en" lang="en" hreflang="en">English</a><a href="/es/pan-calculator/?lang=es" lang="es" hreflang="es">Español</a><a href="/fr/pan-calculator/?lang=fr" lang="fr" hreflang="fr">Français</a><a href="/id/pan-calculator/?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/it/pan-calculator/?lang=it" lang="it" hreflang="it">Italiano</a><a href="/ja/pan-calculator/?lang=ja" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="/ko/pan-calculator/?lang=ko" lang="ko" hreflang="ko">한국어</a><a href="/nb/pan-calculator/?lang=nb" lang="nb" hreflang="nb">Norsk</a><a href="/nl/pan-calculator/?lang=nl" lang="nl" hreflang="nl">Nederlands</a><a href="/pan-calculator/?lang=zh" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/pl/pan-calculator/?lang=pl" lang="pl" hreflang="pl">Polski</a><a href="/pt-br/pan-calculator/?lang=pt-br" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/ru/pan-calculator/?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="/sv/pan-calculator/?lang=sv" lang="sv" hreflang="sv">Svenska</a><a href="/th/pan-calculator/?lang=th" lang="th" hreflang="th">ไทย</a><a href="/tr/pan-calculator/?lang=tr" lang="tr" hreflang="tr">Türkçe</a><a href="/uk/pan-calculator/?lang=uk" lang="uk" hreflang="uk">Українська</a><a href="/vi/pan-calculator/?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/zh-hant/pan-calculator/?lang=zh-hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></nav>
     </div>
   </footer>
 
   <div class="dock" role="complementary" aria-label="App Store">
     <img src="/assets/img/icon.webp" alt="BakeMemo" width="40" height="40">
     <div class="t"><b>BakeMemo</b><span>無料・総重量で換算</span></div>
-    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-pan-ja-dock&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993">App Store</a>
+    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-tools&amp;mt=8&amp;ppid=d89aa0a5-2992-4478-af47-1b195cda8993">App Store</a>
   </div>
   <script>
     /* 只在本页计算，不发送、不保存任何数据。 */

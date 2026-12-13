@@ -126,3 +126,27 @@
 - [Dutch Baby](https://bakememo.cn/en/recipes/dutch-baby/): Thin batter poured into a blazing-hot iron pan billows up in golden waves. Makes: 1 pan; Bake: 220°C, about 20 min; 5 steps, each with a done-check and a common mistake
 - [Dorayaki](https://bakememo.cn/en/recipes/dorayaki/): Honey batter cooked into golden rounds sandwiching red bean paste. Makes: 5 pancakes; 4 steps, each with a done-check and a common mistake
 - [Banana Oat Pancake](https://bakememo.cn/en/recipes/banana-oat-pancake/): Ripe banana for sweetness, oats for flavor — a light breakfast. Makes: 6 pancakes; 4 steps, each with a done-check and a common mistake
+
+## Tools and printable worksheets
+
+- [Baking calculators](https://bakememo.cn/en/tools/) · [Press kit](https://bakememo.cn/en/press/) · [Baking questions](https://bakememo.cn/en/qa/)
+- [Backrechner](https://bakememo.cn/de/tools/) · [Pressemappe](https://bakememo.cn/de/press/) · [Fragen zum Backen](https://bakememo.cn/de/qa/)
+- [Calculateurs de pâtisserie](https://bakememo.cn/fr/tools/) · [Dossier de presse](https://bakememo.cn/fr/press/) · [Questions de boulangerie](https://bakememo.cn/fr/qa/)
+- [Calculadoras de panadería](https://bakememo.cn/es/tools/) · [Kit de prensa](https://bakememo.cn/es/press/) · [Preguntas de panadería](https://bakememo.cn/es/qa/)
+- [Calcolatori per impasti](https://bakememo.cn/it/tools/) · [Kit stampa](https://bakememo.cn/it/press/) · [Domande sulla panificazione](https://bakememo.cn/it/qa/)
+- [Calculadoras de panificação](https://bakememo.cn/pt-br/tools/) · [Kit de imprensa](https://bakememo.cn/pt-br/press/) · [Dúvidas sobre panificação](https://bakememo.cn/pt-br/qa/)
+- [Bakcalculators](https://bakememo.cn/nl/tools/) · [Persmap](https://bakememo.cn/nl/press/) · [Bakvragen](https://bakememo.cn/nl/qa/)
+- [Kalkulatory piekarskie](https://bakememo.cn/pl/tools/) · [Materiały prasowe](https://bakememo.cn/pl/press/) · [Pytania o wypieki](https://bakememo.cn/pl/qa/)
+- [Fırıncılık hesaplayıcıları](https://bakememo.cn/tr/tools/) · [Basın kiti](https://bakememo.cn/tr/press/) · [Pişirme soruları](https://bakememo.cn/tr/qa/)
+- [Калькуляторы пекаря](https://bakememo.cn/ru/tools/) · [Для прессы](https://bakememo.cn/ru/press/) · [Вопросы о выпечке](https://bakememo.cn/ru/qa/)
+- [Калькулятори пекаря](https://bakememo.cn/uk/tools/) · [Для преси](https://bakememo.cn/uk/press/) · [Запитання про випічку](https://bakememo.cn/uk/qa/)
+- [Pekařské kalkulačky](https://bakememo.cn/cs/tools/) · [Pro média](https://bakememo.cn/cs/press/) · [Otázky k pečení](https://bakememo.cn/cs/qa/)
+- [Bakkalkylatorer](https://bakememo.cn/sv/tools/) · [Pressmaterial](https://bakememo.cn/sv/press/) · [Frågor om bakning](https://bakememo.cn/sv/qa/)
+- [Bageberegnere](https://bakememo.cn/da/tools/) · [Pressemateriale](https://bakememo.cn/da/press/) · [Spørgsmål om bagning](https://bakememo.cn/da/qa/)
+- [Bakekalkulatorer](https://bakememo.cn/nb/tools/) · [Pressemateriell](https://bakememo.cn/nb/press/) · [Spørsmål om baking](https://bakememo.cn/nb/qa/)
+- [Máy tính làm bánh](https://bakememo.cn/vi/tools/) · [Tài liệu báo chí](https://bakememo.cn/vi/press/) · [Hỏi đáp làm bánh](https://bakememo.cn/vi/qa/)
+- [Kalkulator roti dan kue](https://bakememo.cn/id/tools/) · [Kit pers](https://bakememo.cn/id/press/) · [Tanya jawab seputar roti](https://bakememo.cn/id/qa/)
+- [เครื่องคำนวณเบเกอรี](https://bakememo.cn/th/tools/) · [ชุดสื่อประชาสัมพันธ์](https://bakememo.cn/th/press/) · [คำถามเรื่องการอบ](https://bakememo.cn/th/qa/)
+- [製パン・製菓計算ツール](https://bakememo.cn/ja/tools/) · [プレスキット](https://bakememo.cn/ja/press/) · [パン作りの疑問](https://bakememo.cn/ja/qa/)
+- [베이킹 계산기](https://bakememo.cn/ko/tools/) · [보도 자료](https://bakememo.cn/ko/press/) · [베이킹 질문](https://bakememo.cn/ko/qa/)
+- [حاسبات الخَبز](https://bakememo.cn/ar/tools/) · [الملف الصحفي](https://bakememo.cn/ar/press/) · [أسئلة حول الخَبز](https://bakememo.cn/ar/qa/)
