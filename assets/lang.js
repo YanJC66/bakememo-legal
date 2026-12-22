@@ -1,5 +1,5 @@
 /* bakememo.cn 语言：按系统语言打开对应版本，没有就用英文；爬虫不跳转。
-   右上角语言菜单 / 页脚语言链接带 ?lang=xx，点过之后记住（localStorage "bm-lang2"），以后优先用它。
+   右上角语言菜单 / 页脚语言链接的 HTML 是干净网址（不让爬虫抓到 ?lang= 副本），访客按下时才补 ?lang=xx；打开后记住（localStorage "bm-lang2"），以后优先用它。
    旧版页头按钮存的 "bm-lang" 一律清掉（2026-12-10：它把中文系统的人锁在英文版）。 */
 (function () {
   document.addEventListener("click", function (e) {
@@ -31,15 +31,19 @@
     if (m) localStorage.setItem("bm-lang2", m[1].toLowerCase());
     pref = localStorage.getItem("bm-lang2");
   } catch (e) {}
-  document.addEventListener("DOMContentLoaded",function(){
-    var src=new URLSearchParams(location.search);
-    document.querySelectorAll('a[hreflang][href*="?lang="]').forEach(function(a){
-      var to=new URL(a.href);
-      ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){
-        if(src.has(k))to.searchParams.set(k,src.get(k));
-      });
-      a.href=to.href;
+  /* 2026-12-22：点、长按、右键、键盘聚焦时才把 ?lang=xx 和活动参数补进链接 */
+  function mark(e) {
+    var a = e.target && e.target.closest && e.target.closest("a[hreflang]");
+    if (!a) return;
+    var to = new URL(a.href), src = new URLSearchParams(location.search), h = a.getAttribute("hreflang").toLowerCase();
+    to.searchParams.set("lang", h === "zh-hans" ? "zh" : h);
+    ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){
+      if(src.has(k))to.searchParams.set(k,src.get(k));
     });
+    a.href = to.href;
+  }
+  ["pointerdown", "touchstart", "contextmenu", "focusin", "click"].forEach(function (t) {
+    document.addEventListener(t, mark, { capture: true, passive: true });
   });
   if (m) return;  /* an explicit choice: stay on the page the link opened */
   var key = pick(pref), ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
