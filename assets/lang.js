@@ -8,6 +8,7 @@
   });
   try { localStorage.removeItem("bm-lang"); } catch (e) {}
   if (/bot|crawl|spider|slurp|mediapartners|google|baidu|bing|yandex|sogou|360spider|bytespider|petalbot|gptbot|claudebot|perplexitybot|oai-searchbot|applebot|duckduck/i.test(navigator.userAgent || "")) return;
+  var SEARCH = /^(www\.)?google\.[a-z.]+$|^com\.google\.android\.googlequicksearchbox$|(^|\.)(bing|duckduckgo|ecosia|baidu|sogou|so|sm|naver|daum|yandex|ya|seznam|qwant|startpage|coccoc)\.[a-z.]+$|^search\.(brave\.com|yahoo\.[a-z.]+)$|\.search\.yahoo\.com$/;
   var alts = {}, xdef = null, links = document.querySelectorAll('link[rel="alternate"][hreflang]');
   for (var i = 0; i < links.length; i++) {
     var h = links[i].getAttribute("hreflang").toLowerCase(), p = new URL(links[i].href, location.href).pathname;
@@ -46,7 +47,17 @@
     document.addEventListener(t, mark, { capture: true, passive: true });
   });
   if (m) return;  /* an explicit choice: stay on the page the link opened */
-  var key = pick(pref), ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+  /* 2026-12-24：从搜索结果点进来的人，搜到哪种语言就留在哪种语言（Google 建议不要自动换语言版本），
+     同一标签页里继续看也不换；直接打开、别处链接进来的仍按系统语言。手动选过语言的始终优先。 */
+  var key = pick(pref), stay = null, from = "";
+  try { from = new URL(document.referrer).hostname; } catch (e) {}
+  try {
+    if (SEARCH.test(from)) sessionStorage.setItem("bm-stay", document.documentElement.lang);
+    stay = sessionStorage.getItem("bm-stay");
+  } catch (e) {}
+  if (!key && SEARCH.test(from)) return;
+  key = key || pick(stay);
+  var ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
   for (var j = 0; !key && j < ls.length; j++) key = pick(ls[j]);
   var dest = key ? alts[key] : (alts.en || xdef);
   if (dest && dest !== location.pathname) {

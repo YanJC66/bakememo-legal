@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://bakememo.cn/sitemap.xml
 Sitemap: https://bakememo.cn/sitemap-recipes.xml
+Sitemap: https://bakememo.cn/sitemap-more.xml
