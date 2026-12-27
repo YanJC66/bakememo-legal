@@ -1,55 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bakememo.cn/</loc></url>
-  <url><loc>https://bakememo.cn/ar/</loc></url>
-  <url><loc>https://bakememo.cn/ar/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/ar/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/ar/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/ar/guide/</loc></url>
-  <url><loc>https://bakememo.cn/ar/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/ar/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/ar/journal/</loc></url>
-  <url><loc>https://bakememo.cn/ar/mac/</loc></url>
-  <url><loc>https://bakememo.cn/ar/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/ar/qa/</loc></url>
-  <url><loc>https://bakememo.cn/ar/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/ar/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/ar/studio/</loc></url>
-  <url><loc>https://bakememo.cn/ar/tools/</loc></url>
   <url><loc>https://bakememo.cn/bakememo/privacy/</loc></url>
   <url><loc>https://bakememo.cn/bakememo/support/</loc></url>
   <url><loc>https://bakememo.cn/calculator/</loc></url>
   <url><loc>https://bakememo.cn/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/cs/</loc></url>
-  <url><loc>https://bakememo.cn/cs/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/cs/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/cs/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/cs/guide/</loc></url>
-  <url><loc>https://bakememo.cn/cs/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/cs/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/cs/journal/</loc></url>
-  <url><loc>https://bakememo.cn/cs/mac/</loc></url>
-  <url><loc>https://bakememo.cn/cs/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/cs/qa/</loc></url>
-  <url><loc>https://bakememo.cn/cs/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/cs/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/cs/studio/</loc></url>
-  <url><loc>https://bakememo.cn/cs/tools/</loc></url>
-  <url><loc>https://bakememo.cn/da/</loc></url>
-  <url><loc>https://bakememo.cn/da/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/da/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/da/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/da/guide/</loc></url>
-  <url><loc>https://bakememo.cn/da/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/da/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/da/journal/</loc></url>
-  <url><loc>https://bakememo.cn/da/mac/</loc></url>
-  <url><loc>https://bakememo.cn/da/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/da/qa/</loc></url>
-  <url><loc>https://bakememo.cn/da/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/da/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/da/studio/</loc></url>
-  <url><loc>https://bakememo.cn/da/tools/</loc></url>
   <url><loc>https://bakememo.cn/de/</loc></url>
   <url><loc>https://bakememo.cn/de/calculator/</loc></url>
   <url><loc>https://bakememo.cn/de/cost-calculator/</loc></url>
@@ -147,36 +102,6 @@
   <url><loc>https://bakememo.cn/guide/paper-recipes/</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://bakememo.cn/guide/sourdough-bread/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://bakememo.cn/guide/starter-feeding/</loc><lastmod>2026-10-08</lastmod></url>
-  <url><loc>https://bakememo.cn/id/</loc></url>
-  <url><loc>https://bakememo.cn/id/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/id/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/id/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/id/guide/</loc></url>
-  <url><loc>https://bakememo.cn/id/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/id/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/id/journal/</loc></url>
-  <url><loc>https://bakememo.cn/id/mac/</loc></url>
-  <url><loc>https://bakememo.cn/id/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/id/qa/</loc></url>
-  <url><loc>https://bakememo.cn/id/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/id/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/id/studio/</loc></url>
-  <url><loc>https://bakememo.cn/id/tools/</loc></url>
-  <url><loc>https://bakememo.cn/it/</loc></url>
-  <url><loc>https://bakememo.cn/it/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/it/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/it/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/it/guide/</loc></url>
-  <url><loc>https://bakememo.cn/it/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/it/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/it/journal/</loc></url>
-  <url><loc>https://bakememo.cn/it/mac/</loc></url>
-  <url><loc>https://bakememo.cn/it/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/it/qa/</loc></url>
-  <url><loc>https://bakememo.cn/it/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/it/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/it/studio/</loc></url>
-  <url><loc>https://bakememo.cn/it/tools/</loc></url>
   <url><loc>https://bakememo.cn/ja/</loc></url>
   <url><loc>https://bakememo.cn/ja/calculator/</loc></url>
   <url><loc>https://bakememo.cn/ja/cost-calculator/</loc></url>
@@ -208,67 +133,7 @@
   <url><loc>https://bakememo.cn/ko/studio/</loc></url>
   <url><loc>https://bakememo.cn/ko/tools/</loc></url>
   <url><loc>https://bakememo.cn/mac/</loc></url>
-  <url><loc>https://bakememo.cn/nb/</loc></url>
-  <url><loc>https://bakememo.cn/nb/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nb/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nb/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nb/guide/</loc></url>
-  <url><loc>https://bakememo.cn/nb/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/nb/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/nb/journal/</loc></url>
-  <url><loc>https://bakememo.cn/nb/mac/</loc></url>
-  <url><loc>https://bakememo.cn/nb/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nb/qa/</loc></url>
-  <url><loc>https://bakememo.cn/nb/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/nb/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nb/studio/</loc></url>
-  <url><loc>https://bakememo.cn/nb/tools/</loc></url>
-  <url><loc>https://bakememo.cn/nl/</loc></url>
-  <url><loc>https://bakememo.cn/nl/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nl/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nl/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nl/guide/</loc></url>
-  <url><loc>https://bakememo.cn/nl/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/nl/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/nl/journal/</loc></url>
-  <url><loc>https://bakememo.cn/nl/mac/</loc></url>
-  <url><loc>https://bakememo.cn/nl/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nl/qa/</loc></url>
-  <url><loc>https://bakememo.cn/nl/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/nl/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/nl/studio/</loc></url>
-  <url><loc>https://bakememo.cn/nl/tools/</loc></url>
   <url><loc>https://bakememo.cn/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pl/</loc></url>
-  <url><loc>https://bakememo.cn/pl/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pl/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pl/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pl/guide/</loc></url>
-  <url><loc>https://bakememo.cn/pl/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/pl/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/pl/journal/</loc></url>
-  <url><loc>https://bakememo.cn/pl/mac/</loc></url>
-  <url><loc>https://bakememo.cn/pl/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pl/qa/</loc></url>
-  <url><loc>https://bakememo.cn/pl/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/pl/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pl/studio/</loc></url>
-  <url><loc>https://bakememo.cn/pl/tools/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/guide/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/pt-br/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/pt-br/journal/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/mac/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/qa/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/studio/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/tools/</loc></url>
   <url><loc>https://bakememo.cn/qa/</loc></url>
   <url><loc>https://bakememo.cn/qa/best-bread-to-bake-first-for-beginners/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://bakememo.cn/qa/best-hydration-for-a-beginner-bread-dough/</loc><lastmod>2026-12-10</lastmod></url>
@@ -307,82 +172,7 @@
   <url><loc>https://bakememo.cn/ru/studio/</loc></url>
   <url><loc>https://bakememo.cn/ru/tools/</loc></url>
   <url><loc>https://bakememo.cn/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/sv/</loc></url>
-  <url><loc>https://bakememo.cn/sv/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/sv/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/sv/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/sv/guide/</loc></url>
-  <url><loc>https://bakememo.cn/sv/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/sv/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/sv/journal/</loc></url>
-  <url><loc>https://bakememo.cn/sv/mac/</loc></url>
-  <url><loc>https://bakememo.cn/sv/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/sv/qa/</loc></url>
-  <url><loc>https://bakememo.cn/sv/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/sv/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/sv/studio/</loc></url>
-  <url><loc>https://bakememo.cn/sv/tools/</loc></url>
-  <url><loc>https://bakememo.cn/th/</loc></url>
-  <url><loc>https://bakememo.cn/th/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/th/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/th/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/th/guide/</loc></url>
-  <url><loc>https://bakememo.cn/th/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/th/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/th/journal/</loc></url>
-  <url><loc>https://bakememo.cn/th/mac/</loc></url>
-  <url><loc>https://bakememo.cn/th/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/th/qa/</loc></url>
-  <url><loc>https://bakememo.cn/th/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/th/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/th/studio/</loc></url>
-  <url><loc>https://bakememo.cn/th/tools/</loc></url>
   <url><loc>https://bakememo.cn/tools/</loc></url>
-  <url><loc>https://bakememo.cn/tr/</loc></url>
-  <url><loc>https://bakememo.cn/tr/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/tr/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/tr/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/tr/guide/</loc></url>
-  <url><loc>https://bakememo.cn/tr/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/tr/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/tr/journal/</loc></url>
-  <url><loc>https://bakememo.cn/tr/mac/</loc></url>
-  <url><loc>https://bakememo.cn/tr/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/tr/qa/</loc></url>
-  <url><loc>https://bakememo.cn/tr/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/tr/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/tr/studio/</loc></url>
-  <url><loc>https://bakememo.cn/tr/tools/</loc></url>
-  <url><loc>https://bakememo.cn/uk/</loc></url>
-  <url><loc>https://bakememo.cn/uk/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/uk/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/uk/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/uk/guide/</loc></url>
-  <url><loc>https://bakememo.cn/uk/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/uk/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/uk/journal/</loc></url>
-  <url><loc>https://bakememo.cn/uk/mac/</loc></url>
-  <url><loc>https://bakememo.cn/uk/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/uk/qa/</loc></url>
-  <url><loc>https://bakememo.cn/uk/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/uk/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/uk/studio/</loc></url>
-  <url><loc>https://bakememo.cn/uk/tools/</loc></url>
-  <url><loc>https://bakememo.cn/vi/</loc></url>
-  <url><loc>https://bakememo.cn/vi/calculator/</loc></url>
-  <url><loc>https://bakememo.cn/vi/cost-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/vi/dough-temperature-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/vi/guide/</loc></url>
-  <url><loc>https://bakememo.cn/vi/guide/bakers-percentage/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/vi/guide/hydration/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bakememo.cn/vi/journal/</loc></url>
-  <url><loc>https://bakememo.cn/vi/mac/</loc></url>
-  <url><loc>https://bakememo.cn/vi/pan-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/vi/qa/</loc></url>
-  <url><loc>https://bakememo.cn/vi/recipe-scaler/</loc></url>
-  <url><loc>https://bakememo.cn/vi/starter-calculator/</loc></url>
-  <url><loc>https://bakememo.cn/vi/studio/</loc></url>
-  <url><loc>https://bakememo.cn/vi/tools/</loc></url>
   <url><loc>https://bakememo.cn/zh-hant/</loc></url>
   <url><loc>https://bakememo.cn/zh-hant/calculator/</loc></url>
   <url><loc>https://bakememo.cn/zh-hant/dough-temperature-calculator/</loc></url>

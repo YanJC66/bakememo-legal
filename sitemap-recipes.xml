@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bakememo.cn/ar/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/cs/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/da/recipes/</loc></url>
   <url><loc>https://bakememo.cn/de/recipes/</loc></url>
   <url><loc>https://bakememo.cn/en/recipes/</loc></url>
   <url><loc>https://bakememo.cn/en/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
@@ -69,8 +66,6 @@
   <url><loc>https://bakememo.cn/en/recipes/yogurt-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/es/recipes/</loc></url>
   <url><loc>https://bakememo.cn/fr/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/id/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/it/recipes/</loc></url>
   <url><loc>https://bakememo.cn/ja/recipes/</loc></url>
   <url><loc>https://bakememo.cn/ja/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod></url>
@@ -197,10 +192,6 @@
   <url><loc>https://bakememo.cn/ko/recipes/whole-wheat-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/yogurt-mousse/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/nb/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/nl/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/pl/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/pt-br/recipes/</loc></url>
   <url><loc>https://bakememo.cn/recipes/</loc></url>
   <url><loc>https://bakememo.cn/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod></url>
@@ -265,11 +256,6 @@
   <url><loc>https://bakememo.cn/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/yogurt-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ru/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/sv/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/th/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/tr/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/uk/recipes/</loc></url>
-  <url><loc>https://bakememo.cn/vi/recipes/</loc></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/</loc></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod></url>
