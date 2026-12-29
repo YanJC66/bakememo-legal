@@ -1,3 +1,41 @@
+/* Keep Apple universal links native. On mainland desktop web, Apple's unscoped
+   path can redirect to /cn and lose the app ID. Never infer store from page language. */
+(function () {
+  var ua = navigator.userAgent || "";
+  if (/iPhone|iPod|iPad|bot|spider|crawl|slurp/i.test(ua) ||
+      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) return;
+  var prefix = "https://apps.apple.com/app/id6792324050?";
+  var mainland = "https://apps.apple.com/cn/app/id6792324050?";
+  var useCN = false;
+  // Local fallback only: no signal is sent, persisted, or required to navigate.
+  try {
+    if (/^Asia\/(Shanghai|Chongqing|Chungking|Harbin|Kashgar|Urumqi)$/.test(
+          Intl.DateTimeFormat().resolvedOptions().timeZone)) useCN = true;
+  } catch (_) {}
+  function update(a) {
+    if (!a || !useCN) return;
+    var href = a.getAttribute("href") || "";
+    if (href.indexOf(prefix) === 0)
+      a.setAttribute("href", mainland + href.slice(prefix.length));
+  }
+  function refresh() {
+    if (useCN) document.querySelectorAll('a[href^="' + prefix + '"]').forEach(update);
+  }
+  // Split proxies can route stats abroad while Apple still uses the mainland store.
+  document.addEventListener("bm-store", function (event) {
+    if (event.detail !== "cn") return;
+    useCN = true;
+    refresh();
+  });
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", refresh);
+  else refresh();
+  function prepare(event) {
+    if (event.target && event.target.closest) update(event.target.closest("a[href]"));
+  }
+  ["pointerdown", "focusin", "contextmenu", "click", "auxclick"].forEach(function (name) {
+    document.addEventListener(name, prepare, {capture: true, passive: true});
+  });
+})();
 /* bakememo.cn 语言：按系统语言打开对应版本，没有就用英文；爬虫不跳转。
    右上角语言菜单 / 页脚语言链接的 HTML 是干净网址（不让爬虫抓到 ?lang= 副本），访客按下时才补 ?lang=xx；打开后记住（localStorage "bm-lang2"），以后优先用它。
    旧版页头按钮存的 "bm-lang" 一律清掉（2026-12-10：它把中文系统的人锁在英文版）。 */
