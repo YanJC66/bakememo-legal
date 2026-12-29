@@ -8,7 +8,7 @@
   <meta name="applicable-device" content="pc,mobile">
   <meta http-equiv="Cache-Control" content="no-transform">
   <title>Recipe Cost Calculator for Baking: Cost per Batch and per Piece · BakeMemo</title>
-  <meta name="description" content="Free baking recipe cost calculator: enter how much of each ingredient you use and what a pack costs to get ingredient cost per batch, per piece and per 100 g…">
+  <meta name="description" content="Estimate ingredient cost per batch or serving from pack prices and quantities used. Enter the finished weight for an estimate per 100 g.">
   <meta name="apple-itunes-app" content="app-id=6792324050">
   <link rel="canonical" href="https://bakememo.cn/en/cost-calculator/">
   <link rel="alternate" hreflang="ar" href="https://bakememo.cn/ar/cost-calculator/">
@@ -37,7 +37,7 @@
   <script src="/assets/lang.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Baking recipe cost calculator">
-  <meta property="og:description" content="Ingredient cost per batch, per piece and per 100 g, with a reference price.">
+  <meta property="og:description" content="Estimate ingredient cost per batch or serving from pack prices and quantities used. Enter the finished weight for an estimate per 100 g.">
   <meta property="og:url" content="https://bakememo.cn/en/cost-calculator/">
   <meta property="og:image" content="https://bakememo.cn/assets/img/og-en.png">
   <link rel="icon" href="/assets/img/favicon-64.png">
@@ -72,7 +72,7 @@
       .calc-opts { grid-template-columns: 1fr; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"en","url":"https://bakememo.cn/en/cost-calculator/","name":"Baking recipe cost calculator","description":"Free baking recipe cost calculator: enter how much of each ingredient you use and what a pack costs to get ingredient cost per batch, per piece and per 100 g, plus a reference price. Runs in your browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bakememo.cn/en/"},{"@type":"ListItem","position":2,"name":"Recipe cost calculator","item":"https://bakememo.cn/en/cost-calculator/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"en","url":"https://bakememo.cn/en/cost-calculator/","name":"Baking recipe cost calculator","description":"Estimate ingredient cost per batch or serving from pack prices and quantities used. Enter the finished weight for an estimate per 100 g.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bakememo.cn/en/"},{"@type":"ListItem","position":2,"name":"Recipe cost calculator","item":"https://bakememo.cn/en/cost-calculator/"}]}]}</script>
 <!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
 <body>
   <header class="nav">
@@ -82,7 +82,7 @@
         <a href="/en/">Home</a>
         <a class="hide-s" href="/en/guide/">Guides</a>
         <a href="/bakememo/support/#en">Help</a>
-        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-cost&amp;mt=8">Get it free</a>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-cost&amp;mt=8&amp;ppid=0fa3c815-11d2-42a7-8463-50fb8ad9e8d5">Get it free</a>
       </nav>
       <details class="lang-menu"><summary aria-label="Language / 语言"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>English</span></summary><div class="lang-list"><a href="/ar/cost-calculator/" lang="ar" hreflang="ar">العربية</a><a href="/cost-calculator/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/cs/cost-calculator/" lang="cs" hreflang="cs">Čeština</a><a href="/da/cost-calculator/" lang="da" hreflang="da">Dansk</a><a href="/de/cost-calculator/" lang="de" hreflang="de">Deutsch</a><a href="/en/cost-calculator/" lang="en" hreflang="en" aria-current="page">English</a><a href="/es/cost-calculator/" lang="es" hreflang="es">Español</a><a href="/fr/cost-calculator/" lang="fr" hreflang="fr">Français</a><a href="/id/cost-calculator/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/it/cost-calculator/" lang="it" hreflang="it">Italiano</a><a href="/ja/cost-calculator/" lang="ja" hreflang="ja">日本語</a><a href="/ko/cost-calculator/" lang="ko" hreflang="ko">한국어</a><a href="/nb/cost-calculator/" lang="nb" hreflang="nb">Norsk</a><a href="/nl/cost-calculator/" lang="nl" hreflang="nl">Nederlands</a><a href="/pl/cost-calculator/" lang="pl" hreflang="pl">Polski</a><a href="/pt-br/cost-calculator/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/ru/cost-calculator/" lang="ru" hreflang="ru">Русский</a><a href="/sv/cost-calculator/" lang="sv" hreflang="sv">Svenska</a><a href="/th/cost-calculator/" lang="th" hreflang="th">ไทย</a><a href="/tr/cost-calculator/" lang="tr" hreflang="tr">Türkçe</a><a href="/uk/cost-calculator/" lang="uk" hreflang="uk">Українська</a><a href="/vi/cost-calculator/" lang="vi" hreflang="vi">Tiếng Việt</a></div></details>
     </div>
@@ -140,7 +140,7 @@
       <section class="inline-cta">
         <h3>Keep the cost with every bake you log</h3>
         <p>BakeMemo estimates the ingredient cost of each bake you log from reference prices. With Pro you enter your own package prices in any of 28 currencies and see the estimate per serving and per 100 g. 77 recipes and your first three bakes are free, no sign-up.</p>
-        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-cost&amp;mt=8"><span class="two"><small>Download on the</small>App Store — free</span></a>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-cost&amp;mt=8&amp;ppid=0fa3c815-11d2-42a7-8463-50fb8ad9e8d5"><span class="two"><small>Download on the</small>App Store — free</span></a>
       </section>
       <nav class="related tools" aria-label="More baking tools"><h2>More baking tools</h2><ul><li><a href="/en/calculator/">Baker’s percentage calculator</a></li><li><a href="/en/dough-temperature-calculator/">Dough temperature calculator</a></li><li><a href="/en/starter-calculator/">Starter feeding calculator</a></li><li><a href="/en/recipe-scaler/">Recipe scaler</a></li><li><a href="/en/pan-calculator/">Pan conversion calculator</a></li><li><a href="/en/tools/">All baking calculators</a></li></ul></nav>
     </article>
@@ -166,7 +166,7 @@
   <div class="dock" role="complementary" aria-label="Download">
     <img src="/assets/img/icon.webp" alt="BakeMemo" width="40" height="40">
     <div class="t"><b>BakeMemo</b><span>Free to start · estimated cost per bake</span></div>
-    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-cost&amp;mt=8">Get</a>
+    <a class="btn btn-primary" href="https://apps.apple.com/app/id6792324050?pt=129189349&amp;ct=web-cost&amp;mt=8&amp;ppid=0fa3c815-11d2-42a7-8463-50fb8ad9e8d5">Get</a>
   </div>
   <script>
     /* 烘焙成本计算器：只在本页计算，不发送、不保存任何数据。 */
