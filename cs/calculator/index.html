@@ -72,7 +72,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"cs","url":"https://bakememo.cn/cs/calculator/","name":"Kalkulačka pekařských procent","description":"Bezplatná kalkulačka: zadejte gramy a získejte pekařská procenta, hydrataci a celkovou hydrataci s kváskem a přepočítejte na libovolnou hmotnost těsta.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domů","item":"https://bakememo.cn/cs/"},{"@type":"ListItem","position":2,"name":"Kalkulačka pekařských procent","item":"https://bakememo.cn/cs/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -109,7 +109,16 @@
           <div><dt>Celková hydratace (s kváskem)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Kopírovat výsledky</button><button type="button" data-action="share">Sdílet odkaz</button><button type="button" data-action="print">Tisk</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">Kalkulačka potřebuje JavaScript. Vzorce níže fungují i ručně.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">Kolik mouky je ve 100 g chleba?</h2>
+<p>Při pečení se voda odpařuje. Samotná hydratace nestačí. Zvažte všechen vychladlý chléb. Výpočet předpokládá rovnoměrné rozložení mouky.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Veškerá mouka včetně mouky v kvásku (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Všechen chléb po vychladnutí (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Porce chleba (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Odhad množství mouky v porci <output for="portion-flour portion-batch portion-size" dir="auto" data-error="Porce nemůže vážit více než všechen chléb." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/cs/recipes/classic-focaccia/">Klasická focaccia</a> · Předpokládejme, že vychladlý chléb váží 640 g</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">Kalkulačka potřebuje JavaScript. Vzorce níže fungují i ručně.</p></noscript>
       <p class="note">Vše se počítá ve vašem prohlížeči; nic se nenahrává ani neukládá. Příklad: 500 g mouky + 350 g vody + 100 g kvásku (ze základních lekcí v BakeMemo) a 10 g soli.</p>
 
       <h2>Jak se počítá</h2>

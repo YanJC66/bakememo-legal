@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://bakememo.cn/ar/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/ar/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/ar/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/ar/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ar/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ar/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/ar/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/ar/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/ar/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ar/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ar/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -38,7 +38,7 @@
   <url><loc>https://bakememo.cn/ar/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ar/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ar/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/ar/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ar/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ar/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ar/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ar/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -84,11 +84,11 @@
   <url><loc>https://bakememo.cn/ar/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ar/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/cs/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/cs/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/cs/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/cs/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/cs/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/cs/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/cs/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/cs/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/cs/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/cs/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/cs/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -121,7 +121,7 @@
   <url><loc>https://bakememo.cn/cs/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/cs/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/cs/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/cs/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/cs/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/cs/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/cs/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/cs/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -167,11 +167,11 @@
   <url><loc>https://bakememo.cn/cs/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/cs/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/da/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/da/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/da/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/da/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/da/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/da/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/da/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/da/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/da/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/da/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/da/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -204,7 +204,7 @@
   <url><loc>https://bakememo.cn/da/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/da/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/da/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/da/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/da/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/da/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/da/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/da/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -274,7 +274,7 @@
   <url><loc>https://bakememo.cn/de/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/de/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/de/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/de/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/de/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/de/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/de/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/de/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -345,7 +345,7 @@
   <url><loc>https://bakememo.cn/es/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/es/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/es/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/es/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/es/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/es/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/es/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/es/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -412,7 +412,7 @@
   <url><loc>https://bakememo.cn/fr/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/fr/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/fr/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/fr/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/fr/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/fr/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/fr/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/fr/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -455,11 +455,11 @@
   <url><loc>https://bakememo.cn/fr/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/whole-wheat-sandwich-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/fr/recipes/yogurt-mousse/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/id/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/id/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/id/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/id/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/id/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/id/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/id/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/id/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/id/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/id/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/id/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -492,7 +492,7 @@
   <url><loc>https://bakememo.cn/id/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/id/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/id/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/id/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/id/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/id/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/id/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/id/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -538,11 +538,11 @@
   <url><loc>https://bakememo.cn/id/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/id/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/it/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/it/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/it/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/it/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/it/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/it/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/it/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/it/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/it/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/it/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/it/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -575,7 +575,7 @@
   <url><loc>https://bakememo.cn/it/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/it/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/it/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/it/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/it/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/it/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/it/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/it/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -631,11 +631,11 @@
   <url><loc>https://bakememo.cn/ko/print/recipe-scaling/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ko/print/starter-feeding/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nb/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/nb/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/nb/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/nb/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nb/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nb/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/nb/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/nb/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/nb/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nb/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nb/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -668,7 +668,7 @@
   <url><loc>https://bakememo.cn/nb/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nb/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/nb/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/nb/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/nb/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/nb/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nb/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/nb/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -714,11 +714,11 @@
   <url><loc>https://bakememo.cn/nb/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nb/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nl/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/nl/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/nl/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/nl/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nl/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nl/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/nl/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/nl/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/nl/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nl/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nl/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -751,7 +751,7 @@
   <url><loc>https://bakememo.cn/nl/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nl/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/nl/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/nl/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/nl/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/nl/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nl/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/nl/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -797,11 +797,11 @@
   <url><loc>https://bakememo.cn/nl/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/nl/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pl/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/pl/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/pl/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/pl/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pl/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pl/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/pl/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/pl/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/pl/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pl/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pl/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -834,7 +834,7 @@
   <url><loc>https://bakememo.cn/pl/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pl/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/pl/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/pl/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/pl/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/pl/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pl/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/pl/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -880,11 +880,11 @@
   <url><loc>https://bakememo.cn/pl/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pl/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/pt-br/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/pt-br/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/pt-br/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/pt-br/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -917,7 +917,7 @@
   <url><loc>https://bakememo.cn/pt-br/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/pt-br/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/pt-br/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/pt-br/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/pt-br/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/pt-br/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/pt-br/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -987,7 +987,7 @@
   <url><loc>https://bakememo.cn/ru/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ru/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ru/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/ru/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ru/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ru/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/ru/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ru/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1030,11 +1030,11 @@
   <url><loc>https://bakememo.cn/ru/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/whole-wheat-sandwich-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ru/recipes/yogurt-mousse/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/sv/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/sv/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/sv/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/sv/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/sv/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/sv/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/sv/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/sv/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/sv/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/sv/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/sv/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1067,7 +1067,7 @@
   <url><loc>https://bakememo.cn/sv/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/sv/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/sv/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/sv/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/sv/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/sv/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/sv/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/sv/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1113,11 +1113,11 @@
   <url><loc>https://bakememo.cn/sv/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/sv/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/th/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/th/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/th/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/th/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/th/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/th/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/th/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/th/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/th/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/th/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/th/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1150,7 +1150,7 @@
   <url><loc>https://bakememo.cn/th/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/th/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/th/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/th/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/th/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/th/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/th/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/th/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1196,11 +1196,11 @@
   <url><loc>https://bakememo.cn/th/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/th/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/tr/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/tr/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/tr/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/tr/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/tr/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/tr/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/tr/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/tr/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/tr/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/tr/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/tr/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1233,7 +1233,7 @@
   <url><loc>https://bakememo.cn/tr/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/tr/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/tr/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/tr/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/tr/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/tr/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/tr/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/tr/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1279,11 +1279,11 @@
   <url><loc>https://bakememo.cn/tr/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/tr/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/uk/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/uk/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/uk/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/uk/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/uk/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/uk/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/uk/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/uk/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/uk/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/uk/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/uk/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1316,7 +1316,7 @@
   <url><loc>https://bakememo.cn/uk/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/uk/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/uk/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/uk/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/uk/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/uk/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/uk/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/uk/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1362,11 +1362,11 @@
   <url><loc>https://bakememo.cn/uk/studio/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/uk/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/vi/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/vi/calculator/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/vi/calculator/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/vi/cost-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/vi/dough-temperature-calculator/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/vi/guide/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bakememo.cn/vi/guide/bakers-percentage/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bakememo.cn/vi/guide/bakers-percentage/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://bakememo.cn/vi/guide/hydration/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/vi/journal/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/vi/mac/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1399,7 +1399,7 @@
   <url><loc>https://bakememo.cn/vi/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/vi/recipes/choux-a-la-creme/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/vi/recipes/classic-cupcake/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
-  <url><loc>https://bakememo.cn/vi/recipes/classic-focaccia/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/vi/recipes/classic-focaccia/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/vi/recipes/classic-pound-cake/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://bakememo.cn/vi/recipes/coconut-macaroons/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/vi/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-27</lastmod></url>

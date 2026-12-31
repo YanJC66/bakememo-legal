@@ -71,7 +71,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"ru","url":"https://bakememo.cn/ru/calculator/","name":"Калькулятор пекарских процентов","description":"Бесплатный калькулятор пекарских процентов: проценты, гидратация и общая гидратация с закваской по граммам, а также пересчёт на любой вес теста.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://bakememo.cn/ru/"},{"@type":"ListItem","position":2,"name":"Калькулятор пекарских процентов","item":"https://bakememo.cn/ru/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -108,7 +108,16 @@
           <div><dt>Общая гидратация (с закваской)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Копировать результат</button><button type="button" data-action="share">Поделиться ссылкой</button><button type="button" data-action="print">Печать</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">Для калькулятора нужен JavaScript. Формулы ниже можно посчитать вручную.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">Сколько муки в 100 г хлеба?</h2>
+<p>При выпечке вода испаряется, поэтому одной гидратации недостаточно. Взвесьте весь остывший хлеб. Расчёт предполагает равномерное распределение муки.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Вся мука, включая муку в закваске (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Весь хлеб после остывания (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Порция хлеба (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Примерное количество муки в порции <output for="portion-flour portion-batch portion-size" dir="auto" data-error="Порция не может весить больше всего хлеба." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/ru/recipes/classic-focaccia/">Классическая фокачча</a> · Допустим, остывший хлеб весит 640 г</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">Для калькулятора нужен JavaScript. Формулы ниже можно посчитать вручную.</p></noscript>
       <p class="note">Всё считается в вашем браузере; ничего не отправляется и не сохраняется. Пример по умолчанию: 500 г муки + 350 г воды + 100 г закваски (из основ выпечки в BakeMemo) и 10 г соли.</p>
 
       <h2>Как это считается</h2>

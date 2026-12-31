@@ -8,7 +8,7 @@
   <meta name="applicable-device" content="pc,mobile">
   <meta http-equiv="Cache-Control" content="no-transform">
   <title>Baker’s Percentage Calculator: Hydration and Dough Scaling · BakeMemo</title>
-  <meta name="description" content="Free baker’s percentage calculator: enter grams to get baker’s percentages, hydration and total hydration with starter, then scale to any dough weight.">
+  <meta name="description" content="Calculate baker’s percentages and hydration including starter, scale your dough and estimate the flour in a slice using the cooled loaf’s weight.">
   <meta name="apple-itunes-app" content="app-id=6792324050">
   <link rel="canonical" href="https://bakememo.cn/en/calculator/">
   <link rel="alternate" hreflang="ar" href="https://bakememo.cn/ar/calculator/">
@@ -38,7 +38,7 @@
   <script src="/assets/lang.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Baker’s percentage calculator">
-  <meta property="og:description" content="Baker’s percentages, hydration with starter, and dough scaling.">
+  <meta property="og:description" content="Calculate baker’s percentages and hydration including starter, scale your dough and estimate the flour in a slice using the cooled loaf’s weight.">
   <meta property="og:url" content="https://bakememo.cn/en/calculator/">
   <meta property="og:image" content="https://bakememo.cn/assets/img/og-en.png">
   <link rel="icon" href="/assets/img/favicon-64.png">
@@ -69,8 +69,8 @@
       .calc-opts, .calc-sum { grid-template-columns: 1fr 1fr; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"en","url":"https://bakememo.cn/en/calculator/","name":"Baker’s percentage calculator","description":"Free baker’s percentage calculator: enter grams to get baker’s percentages, hydration and total hydration with starter, then scale to any dough weight. Runs in your browser; nothing is uploaded.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bakememo.cn/en/"},{"@type":"ListItem","position":2,"name":"Baker’s percentage calculator","item":"https://bakememo.cn/en/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"en","url":"https://bakememo.cn/en/calculator/","name":"Baker’s percentage calculator","description":"Calculate baker’s percentages and hydration including starter, scale your dough and estimate the flour in a slice using the cooled loaf’s weight.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bakememo.cn/en/"},{"@type":"ListItem","position":2,"name":"Baker’s percentage calculator","item":"https://bakememo.cn/en/calculator/"}]}]}</script>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -108,7 +108,16 @@
           <div><dt>Total hydration (with starter)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Copy results</button><button type="button" data-action="share">Share link</button><button type="button" data-action="print">Print</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">The calculator needs JavaScript. The formulas below work by hand.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">How much flour is in 100 g of bread?</h2>
+<p>Hydration alone can’t tell you how much water baked off. Weigh the whole batch after cooling. This estimate assumes the flour is evenly distributed.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Total flour, including starter flour (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Whole batch after cooling (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Bread per serving (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Estimated flour per serving <output for="portion-flour portion-batch portion-size" dir="auto" data-error="A serving cannot weigh more than the whole batch." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/en/recipes/classic-focaccia/">Classic Focaccia</a> · Suppose the cooled batch weighs 640 g</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62.5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">The calculator needs JavaScript. The formulas below work by hand.</p></noscript>
       <p class="note">Everything is calculated in your browser; nothing is uploaded or saved. Default example: 500 g flour + 350 g water + 100 g starter (from lesson 2 of BakeMemo’s Baking basics), plus 10 g salt.</p>
 
       <h2>How it works</h2>

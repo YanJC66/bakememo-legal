@@ -1,0 +1,11 @@
+#flour-per-serving {scroll-margin-top:6rem;overflow-wrap:anywhere}
+#flour-per-serving .calc-opts {grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));align-items:end;margin:0}
+#flour-per-serving label {min-width:0}
+#flour-per-serving .portion-result {margin-block-start:1rem;padding:0.8rem;background:var(--paper);border-radius:12px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0.4rem}
+#flour-per-serving output {font-weight:650;font-size:1.15rem;text-align:start}
+#flour-per-serving [aria-invalid=true] {border-color:var(--brand);outline:1px solid var(--brand)}
+#flour-per-serving .formula {font-variant-numeric:tabular-nums;line-height:1.55}
+body:has(#calc:focus-within) .dock,
+body:has(#flour-per-serving:focus-within) .dock,
+body.portion-visible .dock {display:none}
+#flour-per-serving .formula bdi {display:inline-block;direction:ltr;unicode-bidi:isolate;text-align:left}

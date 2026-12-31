@@ -71,7 +71,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"fr","url":"https://bakememo.cn/fr/calculator/","name":"Calculateur de pourcentage du boulanger","description":"Saisissez les poids en grammes pour calculer les pourcentages du boulanger et l’hydratation totale, eau et farine du levain comprises.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://bakememo.cn/fr/"},{"@type":"ListItem","position":2,"name":"Calculateur de pourcentage du boulanger","item":"https://bakememo.cn/fr/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -108,7 +108,16 @@
           <div><dt>Hydratation totale (avec levain)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Copier le résultat</button><button type="button" data-action="share">Partager le lien</button><button type="button" data-action="print">Imprimer</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">Le calculateur nécessite JavaScript. Les formules ci-dessous fonctionnent aussi à la main.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">Combien de farine dans 100 g de pain ?</h2>
+<p>Une partie de l’eau s’évapore à la cuisson. L’hydratation seule ne suffit pas. Pesez toute la fournée refroidie. Le calcul suppose que la farine est répartie uniformément.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Farine totale, levain compris (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Poids de la fournée refroidie (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Pain par portion (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Farine estimée par portion <output for="portion-flour portion-batch portion-size" dir="auto" data-error="La portion ne peut pas dépasser le poids de la fournée." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/fr/recipes/classic-focaccia/">Focaccia classique</a> · Supposons que la fournée refroidie pèse 640 g</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">Le calculateur nécessite JavaScript. Les formules ci-dessous fonctionnent aussi à la main.</p></noscript>
       <p class="note">Tout est calculé dans votre navigateur ; rien n’est envoyé ni enregistré. Exemple par défaut : 500 g de farine + 350 g d’eau + 100 g de levain (tiré des bases de la boulangerie dans BakeMemo), plus 10 g de sel.</p>
 
       <h2>Comment ça marche</h2>

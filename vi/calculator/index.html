@@ -72,7 +72,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"vi","url":"https://bakememo.cn/vi/calculator/","name":"Máy tính phần trăm thợ làm bánh","description":"Máy tính miễn phí: nhập số gam để xem phần trăm thợ làm bánh, thủy phần và tổng thủy phần có men cái, rồi quy đổi theo bất kỳ khối lượng bột nào.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://bakememo.cn/vi/"},{"@type":"ListItem","position":2,"name":"Máy tính phần trăm thợ làm bánh","item":"https://bakememo.cn/vi/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -109,7 +109,16 @@
           <div><dt>Tổng thủy phần (tính cả men cái)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Sao chép kết quả</button><button type="button" data-action="share">Chia sẻ liên kết</button><button type="button" data-action="print">In</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">Máy tính cần JavaScript. Các công thức bên dưới cũng tính tay được.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">100 g bánh mì có bao nhiêu bột mì?</h2>
+<p>Nước bay hơi khi nướng nên chỉ biết tỷ lệ nước là chưa đủ. Hãy cân cả mẻ bánh sau khi để nguội. Phép tính giả định bột mì phân bố đều.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Tổng bột mì, kể cả bột trong men cái (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Cả mẻ bánh đã nguội (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Bánh mì mỗi phần (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Lượng bột mì ước tính mỗi phần <output for="portion-flour portion-batch portion-size" dir="auto" data-error="Một phần không thể nặng hơn cả mẻ." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/vi/recipes/classic-focaccia/">Bánh mì focaccia truyền thống</a> · Giả sử cả mẻ bánh đã nguội nặng 640 g</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">Máy tính cần JavaScript. Các công thức bên dưới cũng tính tay được.</p></noscript>
       <p class="note">Mọi phép tính diễn ra trong trình duyệt của bạn; không gì được tải lên hay lưu lại. Ví dụ: 500 g bột + 350 g nước + 100 g men cái (từ bài cơ bản trong BakeMemo) và 10 g muối.</p>
 
       <h2>Cách tính</h2>

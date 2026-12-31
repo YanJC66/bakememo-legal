@@ -72,7 +72,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"sv","url":"https://bakememo.cn/sv/calculator/","name":"Kalkylator för bagarprocent","description":"Gratis kalkylator: skriv in gram och få bagarprocent, hydrering och total hydrering med surdeg, och skala till valfri degvikt.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://bakememo.cn/sv/"},{"@type":"ListItem","position":2,"name":"Kalkylator för bagarprocent","item":"https://bakememo.cn/sv/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -109,7 +109,16 @@
           <div><dt>Total hydrering (med surdeg)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Kopiera resultat</button><button type="button" data-action="share">Dela länk</button><button type="button" data-action="print">Skriv ut</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">Kalkylatorn kräver JavaScript. Formlerna nedan fungerar också för hand.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">Hur mycket mjöl finns i 100 g bröd?</h2>
+<p>Vatten avdunstar i ugnen. Det räcker därför inte att känna till vätskehalten. Väg hela satsen när brödet svalnat. Beräkningen förutsätter att mjölet är jämnt fördelat.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Allt mjöl, även det i surdegen (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Hela satsen efter avsvalning (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Bröd per portion (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Uppskattad mängd mjöl per portion <output for="portion-flour portion-batch portion-size" dir="auto" data-error="Portionen får inte väga mer än hela satsen." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/sv/recipes/classic-focaccia/">Klassisk focaccia</a> · Anta att hela satsen väger 640 g när brödet svalnat</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">Kalkylatorn kräver JavaScript. Formlerna nedan fungerar också för hand.</p></noscript>
       <p class="note">Allt räknas i din webbläsare; inget laddas upp eller sparas. Exempel: 500 g mjöl + 350 g vatten + 100 g surdeg (från grundlektionerna i BakeMemo) plus 10 g salt.</p>
 
       <h2>Så räknas det</h2>

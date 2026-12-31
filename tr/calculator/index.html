@@ -72,7 +72,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"tr","url":"https://bakememo.cn/tr/calculator/","name":"Fırıncı yüzdesi hesaplayıcı","description":"Ücretsiz hesaplayıcı: gramları girin; fırıncı yüzdesi, hidrasyon ve ön maya dahil toplam hidrasyonu görün, istediğiniz hamur ağırlığına ölçekleyin.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://bakememo.cn/tr/"},{"@type":"ListItem","position":2,"name":"Fırıncı yüzdesi hesaplayıcı","item":"https://bakememo.cn/tr/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -109,7 +109,16 @@
           <div><dt>Toplam hidrasyon (ön maya dahil)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Sonuçları kopyala</button><button type="button" data-action="share">Bağlantıyı paylaş</button><button type="button" data-action="print">Yazdır</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">Hesaplayıcı JavaScript gerektirir. Aşağıdaki formüller elle de çalışır.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">100 g ekmekte ne kadar un var?</h2>
+<p>Pişerken su buharlaştığı için su oranı tek başına yeterli değildir. Soğuyan ekmeklerin tamamını tartın. Hesaplama, unun eşit dağıldığını varsayar.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Ekşi mayadaki un dahil toplam un (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Soğuyan ekmeklerin toplam ağırlığı (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Porsiyon başına ekmek (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Porsiyon başına tahmini un <output for="portion-flour portion-batch portion-size" dir="auto" data-error="Porsiyon toplam ağırlığı aşamaz." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/tr/recipes/classic-focaccia/">Klasik Focaccia</a> · Soğuyan ekmeklerin toplam ağırlığı 640 g olsun</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">Hesaplayıcı JavaScript gerektirir. Aşağıdaki formüller elle de çalışır.</p></noscript>
       <p class="note">Her şey tarayıcınızda hesaplanır; hiçbir şey yüklenmez veya saklanmaz. Örnek: 500 g un + 350 g su + 100 g ön maya (BakeMemo’nun temel derslerinden) ve 10 g tuz.</p>
 
       <h2>Nasıl hesaplanır</h2>

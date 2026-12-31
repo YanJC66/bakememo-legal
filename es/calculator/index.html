@@ -71,7 +71,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"es","url":"https://bakememo.cn/es/calculator/","name":"Calculadora de porcentaje panadero","description":"Calculadora gratuita de porcentaje panadero: porcentajes, hidratación e hidratación total con masa madre a partir de los gramos, y escalado a cualquier peso de masa.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://bakememo.cn/es/"},{"@type":"ListItem","position":2,"name":"Calculadora de porcentaje panadero","item":"https://bakememo.cn/es/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -108,7 +108,16 @@
           <div><dt>Hidratación total (con masa madre)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Copiar resultados</button><button type="button" data-action="share">Compartir enlace</button><button type="button" data-action="print">Imprimir</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">La calculadora necesita JavaScript. Las fórmulas de abajo también sirven a mano.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">¿Cuánta harina hay en 100 g de pan?</h2>
+<p>Al hornear se pierde agua. La hidratación por sí sola no basta. Pesa toda la hornada una vez fría. El cálculo supone que la harina se distribuye de manera uniforme.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Harina total, incluida la de la masa madre (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Peso de toda la hornada fría (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Pan por ración (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Harina estimada por ración <output for="portion-flour portion-batch portion-size" dir="auto" data-error="La ración no puede pesar más que toda la hornada." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/es/recipes/classic-focaccia/">Focaccia clásica</a> · Supongamos que la hornada fría pesa 640 g</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">La calculadora necesita JavaScript. Las fórmulas de abajo también sirven a mano.</p></noscript>
       <p class="note">Todo se calcula en tu navegador; no se sube ni se guarda nada. Ejemplo por defecto: 500 g de harina + 350 g de agua + 100 g de masa madre (de las nociones básicas de panadería en BakeMemo), más 10 g de sal.</p>
 
       <h2>Cómo funciona</h2>

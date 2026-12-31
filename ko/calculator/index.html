@@ -71,7 +71,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"ko","url":"https://bakememo.cn/ko/calculator/","name":"베이커스 퍼센트 계산기","description":"무료 베이커스 퍼센트 계산기. 그램을 입력하면 베이커스 퍼센트, 수화율, 르방을 포함한 총 수화율을 계산하고 원하는 반죽 무게로 환산해요. 계산은 브라우저 안에서만 하며 아무것도 전송하지 않아요.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bakememo.cn/ko/"},{"@type":"ListItem","position":2,"name":"베이커스 퍼센트 계산기","item":"https://bakememo.cn/ko/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -108,7 +108,16 @@
           <div><dt>총 수화율(르방 포함)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">결과 복사</button><button type="button" data-action="share">링크 공유</button><button type="button" data-action="print">인쇄</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">계산기를 쓰려면 JavaScript가 필요해요. 아래 공식으로 직접 계산할 수도 있어요.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">빵 100g에 밀가루가 얼마나 들어갈까요?</h2>
+<p>굽는 동안 수분이 증발하므로 수분율만으로는 알 수 없습니다. 빵을 식힌 뒤 전체 무게를 재세요. 밀가루가 고르게 분포한다고 가정한 추정치입니다.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>발효종 속 밀가루를 포함한 총 밀가루 (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>식힌 빵 전체 무게 (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>빵 1회분 무게 (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">1회분 밀가루 추정량 <output for="portion-flour portion-batch portion-size" dir="auto" data-error="1회분 무게는 빵 전체 무게를 넘을 수 없습니다." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/ko/recipes/classic-focaccia/">클래식 포카치아</a> · 식힌 빵 전체 무게가 640g이라고 가정하면</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62.5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">계산기를 쓰려면 JavaScript가 필요해요. 아래 공식으로 직접 계산할 수도 있어요.</p></noscript>
       <p class="note">모든 계산은 브라우저 안에서 이루어지며 전송하거나 저장하지 않아요. 기본 예시: 밀가루 500 g + 물 350 g + 르방 100 g(BakeMemo 앱의 기초 수업 예시), 소금 10 g.</p>
 
       <h2>계산 방법</h2>

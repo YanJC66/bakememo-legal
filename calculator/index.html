@@ -8,7 +8,7 @@
   <meta name="applicable-device" content="pc,mobile">
   <meta http-equiv="Cache-Control" content="no-transform">
   <title>烘焙百分比计算器：面包师百分比、水合率、按总重换算 · 焙可记</title>
-  <meta name="description" content="免费在线烘焙百分比计算器：输入克数自动算面包师百分比、水合率和含酵种的总水合，填目标面团总重即可按比例换算配方。只在浏览器里计算，不上传数据。">
+  <meta name="description" content="输入配方克数，算烘焙百分比、含酵种的总水合率，按目标面团重量换算用量。称好放凉后的整炉面包，还能估算每 100 克面包用了多少面粉。">
   <meta name="apple-itunes-app" content="app-id=6792324050">
   <link rel="canonical" href="https://bakememo.cn/calculator/">
   <link rel="alternate" hreflang="ar" href="https://bakememo.cn/ar/calculator/">
@@ -38,7 +38,7 @@
   <script src="/assets/lang.js"></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="烘焙百分比计算器">
-  <meta property="og:description" content="面包师百分比、水合率、含酵种总水合与按总重换算。">
+  <meta property="og:description" content="输入配方克数，算烘焙百分比、含酵种的总水合率，按目标面团重量换算用量。称好放凉后的整炉面包，还能估算每 100 克面包用了多少面粉。">
   <meta property="og:url" content="https://bakememo.cn/calculator/">
   <meta property="og:image" content="https://bakememo.cn/assets/img/og-zh.png">
   <link rel="icon" href="/assets/img/favicon-64.png">
@@ -69,8 +69,8 @@
       .calc-opts, .calc-sum { grid-template-columns: 1fr 1fr; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"zh-Hans","url":"https://bakememo.cn/calculator/","name":"烘焙百分比计算器","description":"免费在线烘焙百分比计算器：输入克数自动算面包师百分比、水合率和含酵种的总水合，填目标面团总重即可按比例换算配方。只在浏览器里计算，不上传数据。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"主页","item":"https://bakememo.cn/"},{"@type":"ListItem","position":2,"name":"烘焙百分比计算器","item":"https://bakememo.cn/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"zh-Hans","url":"https://bakememo.cn/calculator/","name":"烘焙百分比计算器","description":"输入配方克数，算烘焙百分比、含酵种的总水合率，按目标面团重量换算用量。称好放凉后的整炉面包，还能估算每 100 克面包用了多少面粉。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"主页","item":"https://bakememo.cn/"},{"@type":"ListItem","position":2,"name":"烘焙百分比计算器","item":"https://bakememo.cn/calculator/"}]}]}</script>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -108,7 +108,16 @@
           <div><dt>总水合（连酵种）</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">复制结果</button><button type="button" data-action="share">分享链接</button><button type="button" data-action="print">打印</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">计算器需要浏览器开启 JavaScript。下面的公式可以手算。</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">100 克面包里有多少面粉？</h2>
+<p>只知道水合率还不够。面包烤后会失水，请称整炉放凉后的重量。假设面粉分布均匀，按每份重量估算。</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>整炉面粉（含酵种中的粉） (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>整炉面包放凉后 (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>每份面包 (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">每份面粉预估 <output for="portion-flour portion-batch portion-size" dir="auto" data-error="每份重量不能超过整炉重量。" aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/recipes/classic-focaccia/">经典佛卡夏</a> · 假设这炉放凉后重 640 克</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62.5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">计算器需要浏览器开启 JavaScript。下面的公式可以手算。</p></noscript>
       <p class="note">计算只在你的浏览器里进行，不上传、不保存任何数据。默认例子：500 g 粉 + 350 g 水 + 100 g 酵种（来自焙可记「烘焙基础」第 2 课），再加 10 g 盐。</p>
 
       <h2>它是怎么算的</h2>

@@ -72,7 +72,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"pt-BR","url":"https://bakememo.cn/pt-br/calculator/","name":"Calculadora de porcentagem de padeiro","description":"Informe os pesos em gramas para calcular os percentuais do padeiro e a hidratação total, incluindo a farinha e a água do fermento natural.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://bakememo.cn/pt-br/"},{"@type":"ListItem","position":2,"name":"Calculadora de porcentagem de padeiro","item":"https://bakememo.cn/pt-br/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -109,7 +109,16 @@
           <div><dt>Hidratação total (com fermento natural)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Copiar resultados</button><button type="button" data-action="share">Compartilhar link</button><button type="button" data-action="print">Imprimir</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">A calculadora precisa de JavaScript. As fórmulas abaixo também funcionam à mão.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">Quanta farinha há em 100 g de pão?</h2>
+<p>Parte da água evapora no forno. Só a hidratação não basta. Pese toda a fornada depois de esfriar. A estimativa pressupõe que a farinha esteja distribuída por igual.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Farinha total, incluindo a do fermento natural (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Peso da fornada fria (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Pão por porção (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Farinha estimada por porção <output for="portion-flour portion-batch portion-size" dir="auto" data-error="A porção não pode pesar mais que a fornada." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/pt-br/recipes/classic-focaccia/">Focaccia clássica</a> · Suponha que a fornada fria pese 640 g</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">A calculadora precisa de JavaScript. As fórmulas abaixo também funcionam à mão.</p></noscript>
       <p class="note">Tudo é calculado no seu navegador; nada é enviado ou salvo. Exemplo: 500 g de farinha + 350 g de água + 100 g de fermento natural (das noções básicas do BakeMemo) mais 10 g de sal.</p>
 
       <h2>Como é calculado</h2>

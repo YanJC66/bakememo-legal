@@ -72,7 +72,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"ar","url":"https://bakememo.cn/ar/calculator/","name":"حاسبة نسب الخبّاز","description":"حاسبة مجانية: أدخل الغرامات لتحصل على نسب الخبّاز والترطيب والترطيب الكلي مع الخميرة الطبيعية، ثم حجّم الوصفة لأي وزن عجين.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://bakememo.cn/ar/"},{"@type":"ListItem","position":2,"name":"حاسبة نسب الخبّاز","item":"https://bakememo.cn/ar/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -109,7 +109,16 @@
           <div><dt>الترطيب الكلي (مع الخميرة الطبيعية)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">نسخ النتائج</button><button type="button" data-action="share">مشاركة الرابط</button><button type="button" data-action="print">طباعة</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">تحتاج الحاسبة إلى JavaScript. المعادلات أدناه تصلح للحساب اليدوي أيضاً.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">كم غرامًا من الدقيق في 100 غرام من الخبز؟</h2>
+<p>يتبخر الماء أثناء الخَبز، لذا لا تكفي نسبة الترطيب وحدها. زِن الخبز كله بعد أن يبرد. يفترض التقدير أن الدقيق موزّع بالتساوي.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>إجمالي الدقيق بما فيه دقيق الخميرة الطبيعية (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>وزن الخبز كله بعد أن يبرد (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>وزن حصة الخبز (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">كمية الدقيق التقديرية لكل حصة <output for="portion-flour portion-batch portion-size" dir="auto" data-error="لا يمكن أن يتجاوز وزن الحصة وزن الخبز كله." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/ar/recipes/classic-focaccia/">فوكاشيا كلاسيكية</a> · لنفترض أن وزن الخبز بعد أن يبرد 640 غرامًا</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62.5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">تحتاج الحاسبة إلى JavaScript. المعادلات أدناه تصلح للحساب اليدوي أيضاً.</p></noscript>
       <p class="note">يجري كل الحساب في متصفحك؛ لا يُرفع شيء ولا يُحفظ. المثال: 500 غ دقيق + 350 غ ماء + 100 غ خميرة طبيعية (من دروس الأساسيات في BakeMemo) و10 غ ملح.</p>
 
       <h2>طريقة الحساب</h2>

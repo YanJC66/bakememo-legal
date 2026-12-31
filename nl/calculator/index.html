@@ -72,7 +72,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","inLanguage":"nl","url":"https://bakememo.cn/nl/calculator/","name":"Bakkerspercentage-calculator","description":"Gratis calculator: vul grammen in en zie bakkerspercentages, hydratatie en totale hydratatie met desem, en schaal naar elk deeggewicht.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bakememo.cn/nl/"},{"@type":"ListItem","position":2,"name":"Bakkerspercentage-calculator","item":"https://bakememo.cn/nl/calculator/"}]}]}</script>
-<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--></head>
+<!--bm:start--><link rel="stylesheet" href="/assets/workbench.css"><script defer src="/assets/workbench.js"></script><!--bm:end--><!--portion--><link rel="stylesheet" href="/assets/portion.css"><!--/portion--></head>
 <body>
   <header class="nav">
     <div class="wrap">
@@ -109,7 +109,16 @@
           <div><dt>Totale hydratatie (met desem)</dt><dd id="o-thyd">–</dd></div>
         </dl><!--bm:start--><div class="bm-actions"><button type="button" data-action="copy">Resultaten kopiëren</button><button type="button" data-action="share">Link delen</button><button type="button" data-action="print">Afdrukken</button><output aria-live="polite"></output></div><!--bm:end-->
       </section>
-      <noscript><p class="note">De calculator heeft JavaScript nodig. De formules hieronder werken ook met de hand.</p></noscript>
+      <!--portion--><section id="flour-per-serving" aria-labelledby="portion-heading">
+<h2 id="portion-heading">Hoeveel bloem zit er in 100 g brood?</h2>
+<p>Tijdens het bakken verdampt water. Alleen de hydratatie is dus niet genoeg. Weeg al het afgekoelde brood. De schatting gaat uit van gelijkmatig verdeelde bloem.</p>
+<div class="calc portion-box" hidden>
+<div class="calc-opts"><label>Alle bloem, ook die in de desem (g)<input id="portion-flour" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Al het brood na afkoeling (g)<input id="portion-batch" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value=""></label><label>Brood per portie (g)<input id="portion-size" type="text" dir="ltr" inputmode="decimal" autocomplete="off" value="100"></label></div>
+<div class="portion-result">Geschatte hoeveelheid bloem per portie <output for="portion-flour portion-batch portion-size" dir="auto" data-error="Een portie mag niet zwaarder zijn dan al het brood samen." aria-live="polite">—</output></div>
+</div>
+<p class="note"><a href="/nl/recipes/classic-focaccia/">Klassieke focaccia</a> · Stel dat het afgekoelde brood 640 g weegt</p>
+<p class="formula"><bdi dir="ltr">400 g × 100 g ÷ 640 g ≈ 62,5 g</bdi></p>
+</section><script defer src="/assets/portion.js"></script><!--/portion--><noscript><p class="note">De calculator heeft JavaScript nodig. De formules hieronder werken ook met de hand.</p></noscript>
       <p class="note">Alles wordt in je browser berekend; er wordt niets geüpload of bewaard. Voorbeeld: 500 g bloem + 350 g water + 100 g desem (uit de basislessen in BakeMemo) plus 10 g zout.</p>
 
       <h2>Zo wordt het berekend</h2>
