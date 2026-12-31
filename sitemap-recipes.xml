@@ -1,322 +1,322 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://bakememo.cn/de/recipes/</loc></url>
   <url><loc>https://bakememo.cn/en/recipes/</loc></url>
   <url><loc>https://bakememo.cn/en/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/american-pancakes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/baked-rice-pudding-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/baked-yogurt/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/banana-oat-pancake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/banana-walnut-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/bread-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/brussels-waffles-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burger-buns-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burnt-basque-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/butter-dinner-rolls-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/carrot-walnut-cake-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/cherry-clafoutis/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/chestnut-mousse/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-chip-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-crinkle-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/chocolate-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/classic-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/coconut-sago-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/coffee-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/coffee-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/cranberry-crunch-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/croissant/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/croissant/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/croissant-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dorayaki-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/double-chocolate-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dutch-baby-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/earl-grey-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-crepes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-toast-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/fresh-orange-jelly-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/jasmine-tea-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/mango-mousse-cup/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/mango-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/marble-pound-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/matcha-panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/matcha-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/naan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/naan/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/naan-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-bake-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-knead-rustic-boule-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/oatmeal-raisin-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/osmanthus-jelly/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/papaya-coconut-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/peanut-butter-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/pita-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/red-bean-yokan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/rustic-fruit-galette-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/scottish-shortbread-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/snowball-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/en/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/steamed-buns-mantou-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/steamed-milk-custard/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/thumbprint-jam-cookies/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/vanilla-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/en/recipes/whole-wheat-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/en/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/en/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/whole-wheat-sandwich-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/en/recipes/yogurt-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/es/recipes/</loc></url>
   <url><loc>https://bakememo.cn/fr/recipes/</loc></url>
   <url><loc>https://bakememo.cn/ja/recipes/</loc></url>
   <url><loc>https://bakememo.cn/ja/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/american-pancakes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/baked-rice-pudding-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/baked-yogurt/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/banana-oat-pancake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/banana-walnut-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/bread-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/brussels-waffles-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burger-buns-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burnt-basque-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/butter-dinner-rolls-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/carrot-walnut-cake-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/cherry-clafoutis/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/chestnut-mousse/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-chip-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-crinkle-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/chocolate-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/classic-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/coconut-sago-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/coffee-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/coffee-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/cranberry-crunch-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/croissant/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/croissant/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/croissant-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dorayaki-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/double-chocolate-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dutch-baby-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/earl-grey-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-crepes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-toast-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/fresh-orange-jelly-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/jasmine-tea-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/mango-mousse-cup/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/mango-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/marble-pound-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/matcha-panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/matcha-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/naan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/naan/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/naan-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-bake-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-knead-rustic-boule-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/oatmeal-raisin-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/osmanthus-jelly/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/papaya-coconut-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/peanut-butter-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/pita-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/red-bean-yokan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/rustic-fruit-galette-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/scottish-shortbread-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/snowball-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ja/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/steamed-buns-mantou-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/steamed-milk-custard/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/thumbprint-jam-cookies/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/vanilla-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ja/recipes/whole-wheat-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ja/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ja/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/whole-wheat-sandwich-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ja/recipes/yogurt-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/</loc></url>
   <url><loc>https://bakememo.cn/ko/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/american-pancakes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/baked-rice-pudding-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/baked-yogurt/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/banana-oat-pancake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/banana-walnut-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/bread-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/brussels-waffles-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burger-buns-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burnt-basque-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/butter-dinner-rolls-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/carrot-walnut-cake-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/cherry-clafoutis/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/chestnut-mousse/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-chip-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-crinkle-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/chocolate-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/classic-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/coconut-sago-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/coffee-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/coffee-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/cranberry-crunch-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/croissant/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/croissant/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/croissant-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dorayaki-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/double-chocolate-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dutch-baby-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/earl-grey-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-crepes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-toast-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/fresh-orange-jelly-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/jasmine-tea-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/mango-mousse-cup/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/mango-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/marble-pound-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/matcha-panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/matcha-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/naan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/naan/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/naan-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-bake-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-knead-rustic-boule-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/oatmeal-raisin-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/osmanthus-jelly/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/papaya-coconut-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/peanut-butter-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/pita-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/red-bean-yokan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/rustic-fruit-galette-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/scottish-shortbread-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/snowball-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/ko/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/steamed-buns-mantou-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/steamed-milk-custard/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/thumbprint-jam-cookies/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/vanilla-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ko/recipes/whole-wheat-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/ko/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/ko/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/whole-wheat-sandwich-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/ko/recipes/yogurt-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/</loc></url>
   <url><loc>https://bakememo.cn/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/american-pancakes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/baked-rice-pudding-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/baked-yogurt/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/banana-oat-pancake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/banana-walnut-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/bread-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/brussels-waffles-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burger-buns-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burnt-basque-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/butter-dinner-rolls-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/carrot-walnut-cake-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/cherry-clafoutis/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/chestnut-mousse/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-chip-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-crinkle-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/chocolate-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/classic-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/coconut-sago-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/coffee-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/coffee-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/cranberry-crunch-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/croissant/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/croissant/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/croissant-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dorayaki-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/double-chocolate-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dutch-baby-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/earl-grey-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-crepes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-toast-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/fresh-orange-jelly-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/jasmine-tea-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/mango-mousse-cup/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/mango-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/marble-pound-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/matcha-panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/matcha-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/naan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/naan/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/naan-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-bake-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-knead-rustic-boule-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/oatmeal-raisin-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/osmanthus-jelly/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/papaya-coconut-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/peanut-butter-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/pita-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/red-bean-yokan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/rustic-fruit-galette-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/scottish-shortbread-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/snowball-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/steamed-buns-mantou-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/steamed-milk-custard/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/thumbprint-jam-cookies/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/vanilla-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/recipes/whole-wheat-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/whole-wheat-sandwich-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/recipes/yogurt-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/ru/recipes/</loc></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/</loc></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/almond-tofu/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/american-pancakes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/american-pancakes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/baked-rice-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/baked-rice-pudding-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/baked-yogurt/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/banana-oat-pancake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/banana-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/banana-walnut-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/bread-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/bread-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/brussels-waffles/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/brussels-waffles-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/burger-buns/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burger-buns-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/burnt-basque-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/burnt-basque-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/butter-dinner-rolls/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/butter-dinner-rolls-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/carrot-walnut-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/carrot-walnut-cake-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/cherry-clafoutis/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/chestnut-mousse/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/chocolate-chip-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-chip-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/chocolate-crinkle-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/chocolate-crinkle-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/chocolate-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/chocolate-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/choux-a-la-creme/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/choux-a-la-creme-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/classic-cupcake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-cupcake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/classic-focaccia/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/classic-focaccia-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/classic-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/coconut-macaroons/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/coconut-macaroons-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/coconut-milk-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/coconut-sago-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/coffee-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/coffee-mousse/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/cranberry-crunch-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/croissant/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/croissant/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/croissant-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/dorayaki/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dorayaki-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/double-chocolate-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/double-chocolate-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/dutch-baby/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/dutch-baby-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/earl-grey-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/french-crepes/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-crepes-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/french-toast/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/french-toast-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/fresh-orange-jelly/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/fresh-orange-jelly-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/jasmine-tea-jelly/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/mango-mousse-cup/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/mango-pudding/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/mango-pudding-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/marble-pound-cake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/marble-pound-cake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/matcha-panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/matcha-panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/matcha-slice-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/naan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/naan/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/naan-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/no-bake-cheesecake/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-bake-cheesecake-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/no-knead-rustic-boule/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/no-knead-rustic-boule-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/oatmeal-raisin-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/oatmeal-raisin-cookies-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/osmanthus-jelly/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/panna-cotta/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/panna-cotta-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/papaya-coconut-pudding/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/peanut-butter-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/peanut-butter-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/pita-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/pita-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/red-bean-yokan/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/rustic-fruit-galette/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/rustic-fruit-galette-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/scottish-shortbread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/scottish-shortbread-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/snowball-cookies/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/snowball-cookies-4x3.jpg</image:loc></image:image></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/steamed-buns-mantou/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/steamed-buns-mantou-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/steamed-milk-custard/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/thumbprint-jam-cookies/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/vanilla-custard-cup/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/whole-wheat-rustic-boule/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bakememo.cn/zh-hant/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bakememo.cn/zh-hant/recipes/whole-wheat-sandwich-bread/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://bakememo.cn/assets/img/recipes/whole-wheat-sandwich-bread-4x3.jpg</image:loc></image:image></url>
   <url><loc>https://bakememo.cn/zh-hant/recipes/yogurt-mousse/</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
